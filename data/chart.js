@@ -88,6 +88,20 @@ window.CELLS = {
    story:"Hossain's aid lab and Hassan and Khan's competitive clientelism explain why Bangladesh grew faster than Pakistan without better governance.",
    keys:["Garments, remittances and BRAC"]}
  },
+ world: {
+  raj: {s:"A frontier empire playing the Great Game: buffer states, the Durand Line, and a strategic mind that outlived the Raj.",
+   story:"Britain fought two Afghan wars, drew the Durand Line and ruled the frontier as a buffer against Russia. Officials such as Olaf Caroe carried that mindset into the Cold War, arguing that Pakistan was the West's natural partner for defending the Gulf's oil.",
+   keys:["The Durand Line","Caroe's Wells of Power"]},
+  india: {s:"Non-alignment, a Soviet treaty, then hedging among Washington, Moscow and Beijing; foreign policy stays with elected leaders.",
+   story:"Nehru refused the blocs; Indira Gandhi signed with Moscow in 1971; since 2000 India has partnered with Washington while insisting on strategic autonomy, which tariffs in 2025 and 2026 tested.",
+   keys:["Non-alignment and the Indo-Soviet Treaty","India's strategic autonomy under tariff pressure"]},
+  pakistan: {s:"A state that sells its geography: Western alliances, the Afghan jihad, CPEC, a Saudi pact and US–Iran mediation, brokered by the army.",
+   story:"Each wave of external patronage flowed through the army and spared the elite from taxation. Gilgit in 1947 is where the Great Game's shadow is clearest; the Islamabad talks of 2026 are its newest form.",
+   keys:["Pakistan joins the Western alliances","The China–Pakistan Economic Corridor","The Saudi pact and the Islamabad talks","Gilgit, November 1947"]},
+  bangladesh: {s:"Born of a war decided by great-power alignments; now balancing Delhi, Beijing and Washington again.",
+   story:"In 1971 India and the Soviet Union stood against Pakistan, the United States and China. After 2024 relations with India cooled and the new government must balance a dominant neighbour and a rising China.",
+   keys:["The refused election and the war of 1971","Bangladesh between Delhi and Beijing"]}
+ },
  periphery: {
   raj: {s:"Direct rule in the core, princes and tribal chiefs at the edges; a frontier governed by collective punishment.",
    story:"Naseemullah traces today's insurgencies to these patterns of uneven rule. Partition then cut Punjab and Bengal in two.",
@@ -130,6 +144,13 @@ window.ROUTES = [
    ["periphery","pakistan","Pakistan centralised, lost Bengal, and fights its fifth Baloch insurgency."],
    ["periphery","bangladesh","Bangladesh signed one accord and kept half of it."],
    ["society","bangladesh","The one secession that worked began as a language movement."]]},
+ {id:"game", title:"The Great Game, then and now", sub:"From the Durand Line to the Islamabad talks.", steps:[
+   ["world","raj","Start on the frontier: a buffer against Russia, a line through Pashtun lands, and a strategic mind that outlived the empire."],
+   ["periphery","raj","Inside the line, the tribes were ruled by allowances and collective punishment."],
+   ["world","pakistan","Pakistan learned to sell its geography, from Caroe's wells of power to the Islamabad talks."],
+   ["capital","pakistan","The rent spares the elite from taxation: the fiscal side of the same bargain."],
+   ["world","india","India refused a single patron and kept foreign policy under elected control."],
+   ["world","bangladesh","Bangladesh was born of a war decided by the great powers, and balances them again."]]},
  {id:"street", title:"From the street to the state", sub:"When protest changes rulers, and when it does not.", steps:[
    ["society","bangladesh","Students in Bangladesh have changed regimes twice."],
    ["military","bangladesh","Both times the army's refusal decided it."],
@@ -191,5 +212,14 @@ window.SHORT = {
  "The Baloch insurgencies":"Balochistan",
  "The tribal areas' merger and the Pashtun Tahafuz Movement":"FATA and PTM",
  "The Pakistani Taliban and the Afghan frontier":"TTP",
- "The Chittagong Hill Tracts Accord":"Hill Tracts"
+ "The Chittagong Hill Tracts Accord":"Hill Tracts",
+ "The Durand Line":"Durand Line",
+ "Gilgit, November 1947":"Gilgit 1947",
+ "Caroe's Wells of Power":"Wells of Power",
+ "Pakistan joins the Western alliances":"Alliances 1954",
+ "Non-alignment and the Indo-Soviet Treaty":"Non-alignment",
+ "The China–Pakistan Economic Corridor":"CPEC",
+ "The Saudi pact and the Islamabad talks":"Saudi pact 2025",
+ "India's strategic autonomy under tariff pressure":"Strategic autonomy",
+ "Bangladesh between Delhi and Beijing":"Delhi or Beijing"
 };

@@ -17,6 +17,8 @@ window.LIB_SECTIONS = [
   ["I", "Economic elites and the fisc", []],
   ["J", "Centre, periphery and insurgency", []],
   ["K", "Bangladesh", []],
+  ["M", "The Great Game and the geopolitics of Partition", []],
+  ["N", "Religion, caste and class", []],
   ["L", "Recent reports (checked December 2026)", []]
 ];
 window.LIB = [
@@ -130,5 +132,27 @@ window.LIB = [
 {s:"L", t:"Al Jazeera, \"What does BNP's landslide mean for Bangladesh's post-uprising order?\" (February 2026)", n:"https://www.aljazeera.com/features/2026/2/13/what-does-bnps-landslide-mean-for-bangladeshs-post-uprising-order", tier:"d", hy:["H6","H13"], m:"seen"},
 {s:"L", t:"Al Jazeera, \"Train bomb in Pakistan's Baloch region: why violence is on the rise\" (May 2026)", n:"https://www.aljazeera.com/amp/news/2026/5/25/train-bomb-in-pakistans-baloch-region-why-violence-is-on-the-rise", tier:"o", hy:["H3","H4"], m:"seen"},
 {s:"L", t:"Gulf News, \"Six anti-narcotics officers, 16 militants killed in Pakistan\" (December 2026), citing CRSS data", n:"https://gulfnews.com/world/asia/pakistan/six-anti-narcotics-officers-16-militants-killed-in-pakistan-1.500769029", tier:"o", hy:["H4"], m:"seen"},
-{s:"L", t:"Dawn, \"Tax-to-GDP ratio to stall over five years, IMF expects\" (December 2025)", n:"https://www.dawn.com/news/1962570", tier:"o", hy:["H5","H11"], m:"seen"}
+{s:"L", t:"Dawn, \"Tax-to-GDP ratio to stall over five years, IMF expects\" (December 2025)", n:"https://www.dawn.com/news/1962570", tier:"o", hy:["H5","H11"], m:"seen"},
+{s:"M", t:"Olaf Caroe, <i>Wells of Power: The Oilfields of South-Western Asia, a Regional and Global Study</i> (1951)", tier:"e", hy:["H16","H17"], m:"seen"},
+{s:"M", t:"Narendra Singh Sarila, <i>The Shadow of the Great Game: The Untold Story of India's Partition</i> (2005)", tier:"e", hy:["H16"], m:"seen"},
+{s:"M", t:"Ayesha Jalal, <i>The Sole Spokesman: Jinnah, the Muslim League and the Demand for Pakistan</i> (1985)", tier:"e", hy:["H16","H2"], m:"memory"},
+{s:"M", t:"Peter John Brobst, <i>The Future of the Great Game: Sir Olaf Caroe, India's Independence, and the Defense of Asia</i> (2005)", tier:"d", hy:["H16","H17"], m:"seen"},
+{s:"M", t:"Peter John Brobst, \"Kashmir 1947: Sir Olaf Caroe and the question of British 'Grand Design',\" <i>Commonwealth and Comparative Politics</i> (1998)", tier:"o", hy:["H16"], m:"seen"},
+{s:"M", t:"Philip Ziegler, \"Not so duplicitous as painted,\" review of Sarila, <i>The Spectator</i> (September 2006)", n:"https://www.spectator.co.uk/?p=212078", tier:"o", hy:["H16"], m:"seen"},
+{s:"M", t:"Olaf Caroe, <i>The Pathans, 550 B.C.–A.D. 1957</i> (1958)", tier:"o", hy:["H3","H16"], m:"memory"},
+{s:"M", t:"Peter Hopkirk, <i>The Great Game: On Secret Service in High Asia</i> (1990)", tier:"o", hy:["H16"], m:"memory"},
+{s:"M", t:"William Brown, <i>The Gilgit Rebellion: The Major Who Mutinied over Partition of India</i> (1998; 2014)", tier:"o", hy:["H16"], m:"seen"},
+{s:"M", t:"Dennis Kux, <i>The United States and Pakistan, 1947–2000: Disenchanted Allies</i> (2001)", tier:"d", hy:["H17"], m:"memory"},
+{s:"M", t:"Husain Haqqani, <i>Magnificent Delusions: Pakistan, the United States, and an Epic History of Misunderstanding</i> (2013)", tier:"d", hy:["H17","H12"], m:"memory"},
+{s:"M", t:"Andrew Small, <i>The China-Pakistan Axis: Asia's New Geopolitics</i> (2015)", tier:"d", hy:["H17"], m:"memory"},
+{s:"M", t:"Srinath Raghavan, <i>Fierce Enigmas: A History of the United States in South Asia</i> (2018)", tier:"d", hy:["H17","H16"], m:"memory"},
+{s:"N", t:"Venkat Dhulipala, <i>Creating a New Medina: State Power, Islam, and the Quest for Pakistan in Late Colonial North India</i> (2015)", tier:"d", hy:["H18","H16"], m:"memory"},
+{s:"N", t:"Thomas Blom Hansen, <i>The Saffron Wave: Democracy and Hindu Nationalism in Modern India</i> (1999)", tier:"o", hy:["H18"], m:"memory"},
+{s:"N", t:"Ali Riaz, <i>God Willing: The Politics of Islamism in Bangladesh</i> (2004)", tier:"o", hy:["H18"], m:"memory"},
+{s:"N", t:"Christophe Jaffrelot, <i>India's Silent Revolution: The Rise of the Lower Castes in North India</i> (2003)", tier:"d", hy:["H19"], m:"memory"},
+{s:"N", t:"B.R. Ambedkar, <i>Annihilation of Caste</i> (1936)", tier:"o", hy:["H19"], m:"memory"},
+{s:"L", t:"Al Jazeera, \"'Watershed': How Saudi-Pakistan defence pact reshapes region's geopolitics\" (September 2025)", n:"https://www.aljazeera.com/news/2025/9/18/watershed-how-saudi-pakistan-defence-pact-reshapes-regions-geopolitics", tier:"o", hy:["H17"], m:"seen"},
+{s:"L", t:"CSIS, \"Minerals Diplomacy Meets Market Reality: The Case of Pakistan\" (2026)", n:"https://www.csis.org/analysis/minerals-diplomacy-meets-market-reality-case-pakistan", tier:"o", hy:["H17"], m:"seen"},
+{s:"L", t:"Dawn, \"From spiralling war to ceasefire: How Pakistan emerged as peacemaker between US and Iran\" (April 2026)", n:"https://www.dawn.com/news/1989828", tier:"o", hy:["H17"], m:"seen"},
+{s:"L", t:"Chatham House, \"Despite reset in India–US relations, New Delhi retains commitment to strategic hedging\" (February 2026)", n:"https://www.chathamhouse.org/2026/02/despite-reset-india-us-relations-new-delhi-retains-commitment-strategic-hedging", tier:"o", hy:["H17"], m:"seen"}
 ];

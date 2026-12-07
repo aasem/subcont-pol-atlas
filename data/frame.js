@@ -112,6 +112,11 @@ window.LEVELS = [
    `<p>The state's fiscal base is where the theories in this atlas meet. Skocpol's revolutions began in fiscal crises that elites would not let the state solve. Mushtaq Khan's political settlements framework argues that institutions work only when they match the distribution of holding power among organized groups. Stefan Dercon asks whether elites have struck a bargain to pursue growth.</p>
    <p>The three states sit at different points. India built a broad, if inequitable, fiscal base and a dense business class whose interests are tied to national growth; its 1991 reforms followed a balance-of-payments crisis without any change of regime. Pakistan's tax-to-GDP ratio has hovered around 10 per cent, among the lowest in the world, because agricultural incomes, real estate, retail and military business are lightly taxed, and the gap is filled by IMF programmes and friendly governments. Bangladesh's tax ratio is lower still, but garments and remittances have generated foreign exchange and jobs, and the elite bargain, Mirza Hassan and Mushtaq Khan argue, rested on competitive clientelism in which both parties shared the rents of growth.</p>
    <p><b>Compare:</b> tax-to-GDP and who is exempt; the business class and its access to the state; military enterprise; dependence on the IMF and patrons; the role of remittances; who owns land.</p>`],
+  ["world", "The World Outside", "Who sponsors, who threatens, and at what price?",
+   "Great powers, patrons, rivals and the price each state charges for its geography.",
+   `<p>The Raj governed India's north-west as a frontier in a contest with Russia, and its successors inherited both the frontier and the habit of thinking about it strategically. Olaf Caroe's <i>Wells of Power</i> (1951) argued that Pakistan's location at the junction of South Asia, Central Asia and the Gulf made it the West's natural partner, and Pakistan's rulers made that location their chief asset. India, under Nehru, refused to join either bloc; under Indira Gandhi it signed a treaty with Moscow; since 2000 it has built a partnership with Washington while insisting on strategic autonomy. Bangladesh was born in 1971 in a war in which India and the Soviet Union stood on one side and the United States and China on the other.</p>
+   <p>The comparison yields the atlas's main geopolitical hypothesis (H17): external rent and military primacy reinforce each other. Each wave of patronage for Pakistan, American in the 1950s, 1980s and 2000s, Chinese from 2015, Saudi and American again in 2025 and 2026, flowed through the army and spared the state the need to tax its elites. India's refusal to depend on one patron, costly as it has been, kept foreign policy under elected control.</p>
+   <p><b>Compare:</b> who makes foreign policy; dependence on external finance; alliances and treaties; the role of the diaspora; how each state prices its geography; the effect of great-power rivalry (the United States, China, Russia, the Gulf) on civil-military relations.</p>`],
   ["periphery", "Centre and Periphery", "How does the centre hold its edges?",
    "Federalism, language, insurgency, accords and the frontier.",
    `<p>Adnan Naseemullah's <i>Patchwork States</i> argues that colonial rule governed South Asia unevenly: directly in the core, indirectly through princes and tribal chiefs in the frontier, and not at all in some hills. The successor states inherited those patterns, and today's insurgencies cluster where indirect rule lasted longest: Balochistan and the former tribal areas in Pakistan, the Northeast and the forest belt in India, the Chittagong Hill Tracts in Bangladesh.</p>
@@ -141,6 +146,11 @@ window.PARTS = {
     <p>The cases show that how a centre holds its periphery is a choice, made repeatedly, and that accommodation has worked more often than its critics expect. India's linguistic states and the Mizo accord, Pakistan's 18th Amendment and Bangladesh's Hill Tracts accord are the accommodations; Kashmir, Balochistan and the tribal areas are the coercions. The entries ask in each case what the centre offered, what it withheld, and why.</p>`]
 };
 
+window.PARTS.game = ["The Great Game, then and now", "1893–now", "The Great Game, Then and Now: Geography as Destiny and as Rent", `
+    <p>For a century before 1947 the British ran India's frontier as a theatre of rivalry with Russia, the contest later called the Great Game. They fought two Afghan wars, drew the Durand Line, governed the tribes through allowances and collective punishment, and trained a generation of officials, Olaf Caroe among them, to think of the subcontinent's north-west as the hinge of Asia. After 1947 Caroe argued in <i>Wells of Power</i> that the Gulf's oil was the prize of the next contest and that Pakistan, not Nehru's India, was the natural partner for defending it. Washington listened.</p>
+    <p>Two arguments follow, and this part keeps them apart. The first, made most forcefully by Narendra Singh Sarila in <i>The Shadow of the Great Game</i> (2005), is that strategic calculation shaped Partition itself: that Britain came to want a separate Pakistan as a reliable ally on the Soviet frontier. Critics such as Philip Ziegler answer that Mountbatten's instructions sought a united India, and Ayesha Jalal's account of Jinnah's bargaining and the Congress's choices explains Partition without a British design. The evidence supports a strategic mindset and its influence at the edges, in Gilgit and in the frontier, more than a plan for Partition (H16).</p>
+    <p>The second argument is stronger and matters more for the future: whatever Britain intended, Pakistan learned to sell its geography. American alliances in the 1950s, the Afghan jihad of the 1980s, the war on terror after 2001, the China–Pakistan corridor from 2015, the Saudi defence pact of 2025 and the US–Iran mediation of 2026 are versions of one bargain, in which the army brokers the country's location for external rent, and the rent sustains the army's primacy and spares the elite from taxation (H17). India's answer, from non-alignment to strategic autonomy, was to refuse a single patron; Bangladesh, born in a war decided by great-power alignments, is learning to balance again.</p>`];
+
 window.MAPREAD = {
   power: `The colonial executive dominates the first part. After 1947 the colours separate by country: parties in India, the army in Pakistan, and in Bangladesh a mix of leaders, the army and the street. The courts appear late and mostly in Pakistan.`,
   warrant: `Order and necessity run through the Raj and Pakistan's military regimes. The mandate dominates India. Faith appears in Pakistan's founding and under Zia; nation and liberation in Bangladesh and the peripheries.`,
@@ -160,6 +170,10 @@ window.QUARRELS = `
   <p>The claim that a poor, divided country needs strong executive power first and liberties later, made by Ayub, by Indira Gandhi in 1975 and by every military regime, against the claim that liberty and accountability are how order becomes legitimate. Huntington's <i>Political Order in Changing Societies</i> is the classic statement of the first view.</p>
   <h3>Centre or federation</h3>
   <p>One Unit against the provinces, the 18th Amendment against its critics, India's delimitation against the southern states. The quarrel is whether unity needs a strong centre or a generous federation.</p>
+  <h3>Design or drift in 1947</h3>
+  <p>Did Britain partition India by design, to keep a reliable ally on the Soviet frontier and near the Gulf's oil (Sarila, and in a different key Caroe's own writing), or did Partition follow from the failure of Congress and the League to agree, with Britain hurrying out (Jalal, Ziegler)? The quarrel matters because it shapes how each state tells its founding story, and how Pakistan understands its value to patrons.</p>
+  <h3>Patron or autonomy</h3>
+  <p>Pakistan's alliances with Washington, Beijing and Riyadh against India's non-alignment and strategic autonomy. The quarrel is whether a weak state should sell its geography or refuse to.</p>
   <h3>Courts as guardians or as players</h3>
   <p>Basic structure and public-interest litigation as protections of citizens, against the charge that unelected judges govern and, in Pakistan, that courts have served whichever power stood behind them.</p>
   <h3>Development or democracy</h3>
@@ -175,8 +189,12 @@ window.UNANSWERED = `
   <p>What the digital public sphere does to these states. Social media made the 2024 uprising possible and the 2023 crackdown visible, and it also carries disinformation and mobilization for majoritarian causes. Its net effect on democracy in the region is not yet known.</p>`;
 
 window.TIMELINE = [
+  ["1839–42", "First Anglo-Afghan War; the Great Game with Russia under way"],
   ["1857", "Uprising against Company rule; Crown rule from 1858"],
+  ["1878–80", "Second Anglo-Afghan War"],
   ["1885", "Indian National Congress founded"],
+  ["1893", "The Durand Line agreed with Afghanistan"],
+  ["1907", "Anglo-Russian Convention fixes spheres in Persia, Afghanistan and Tibet"],
   ["1906", "All-India Muslim League founded"],
   ["1909", "Morley-Minto reforms: separate electorates"],
   ["1919", "Montagu-Chelmsford reforms; Jallianwala Bagh massacre"],
@@ -184,7 +202,10 @@ window.TIMELINE = [
   ["1940", "Lahore Resolution"],
   ["1943", "Bengal famine"],
   ["1947", "Independence and Partition; first Kashmir war"],
+  ["1947 (November)", "Gilgit Scouts under Major William Brown depose the Dogra governor and declare for Pakistan"],
   ["1948", "Death of Jinnah; first Baloch insurgency"],
+  ["1951", "Olaf Caroe's Wells of Power"],
+  ["1954–55", "Pakistan's defence agreement with the United States; SEATO and the Baghdad Pact"],
   ["1949", "Objectives Resolution in Pakistan"],
   ["1950", "Indian Constitution in force"],
   ["1952", "Bengali Language Movement; India's first general election completed"],
@@ -194,10 +215,11 @@ window.TIMELINE = [
   ["1966", "Six Points of Sheikh Mujibur Rahman"],
   ["1969", "Mass uprising ends Ayub's rule; Yahya Khan takes power"],
   ["1970", "Awami League wins Pakistan's general election"],
-  ["1971", "Liberation war; Bangladesh independent"],
+  ["1971", "Indo-Soviet Treaty (August); liberation war; Bangladesh independent"],
   ["1973", "Pakistan's constitution; Kesavananda Bharati judgment in India; Baloch insurgency begins"],
   ["1975", "Emergency in India; BAKSAL and the assassination of Mujib"],
   ["1977", "Indira Gandhi defeated; Zia-ul-Haq's coup"],
+  ["1979", "Soviet invasion of Afghanistan; Pakistan becomes a frontline state"],
   ["1985", "Eighth Amendment in Pakistan; Punjab accord in India"],
   ["1986", "Mizo accord"],
   ["1988", "Death of Zia; Islam made Bangladesh's state religion"],
@@ -214,20 +236,21 @@ window.TIMELINE = [
   ["2010", "18th Amendment in Pakistan"],
   ["2011", "Bangladesh abolishes the caretaker system"],
   ["2014", "BJP wins a national majority; Bangladesh election boycotted by the opposition"],
+  ["2015", "China–Pakistan Economic Corridor launched"],
   ["2018", "PTI government; the hybrid arrangement"],
   ["2019", "Article 370 revoked; citizenship law protests"],
   ["2020–21", "Farmers' protests force repeal of three farm laws"],
   ["2022", "Imran Khan removed by a no-confidence vote"],
   ["2023", "9 May protests and crackdown in Pakistan"],
   ["2024", "Contested Pakistani election; July uprising in Bangladesh; 26th Amendment"],
-  ["2025", "Jaffar Express hijacking; India–Pakistan conflict; Indus Waters Treaty held in abeyance by India; 27th Amendment"],
-  ["2026", "Coordinated Baloch attacks; BNP wins Bangladesh election and July Charter referendum; BJP wins West Bengal"]
+  ["2025", "Jaffar Express hijacking; India–Pakistan conflict; Indus Waters Treaty held in abeyance by India; US tariffs on India raised to 50 per cent; Saudi–Pakistan defence pact (September); Pakistan–Afghanistan border war and Doha ceasefire (October); 27th Amendment"],
+  ["2026", "Coordinated Baloch attacks; BNP wins Bangladesh election and July Charter referendum; US–India interim trade framework; US–Israeli war on Iran and Pakistan-hosted Islamabad talks; BJP wins West Bengal"]
 ];
 
 window.ABOUT = `
   <p><b>What this atlas is.</b> A digital survey of politics and society in India, Pakistan and Bangladesh from the Raj to the present, built as a research instrument rather than a narrative. Its name pairs <i>siyāsat</i>, politics, with <i>samāj</i>, society, because the atlas reads the state through the society it governs and the history that made both. It is a companion to <a href="https://aasem.github.io/subcont-edu/" target="_blank" rel="noopener">Taʿlīm in the Subcontinent</a>, which reads the region's arguments about schooling, and shares its reader and its method: entries read through a fixed set of questions, set side by side, and met with their strongest objection.</p>
-  <p><b>How it is built.</b> Fifty-two entries, documents, institutions and episodes, are read through six questions: who held power, by what warrant, who paid, how the periphery was held, who could check power, and what became of it. Each entry is also placed at one of seven levels of comparison: the military, the bureaucracy, the political class, the judiciary, civil society and the press, economic elites and the fisc, and the centre and its periphery. <a href="#big">The Big Picture</a> compares the three states, and the Raj they inherited, at each level.</p>
-  <p><b>Hypotheses, not predictions.</b> The atlas states fifteen competing hypotheses about where the three states are going, each with its mechanism, the evidence for and against, its nuances, a provisional verdict and the signposts that would change it. The verdicts are judgements made in December 2026, and are meant to be revised. Each hypothesis opens research problems, listed on their own page.</p>
+  <p><b>How it is built.</b> Sixty-one entries, documents, institutions and episodes, are read through six questions: who held power, by what warrant, who paid, how the periphery was held, who could check power, and what became of it. Each entry is also placed at one of eight levels of comparison: the military, the bureaucracy, the political class, the judiciary, civil society and the press, economic elites and the fisc, the centre and its periphery, and the world outside. <a href="#big">The Big Picture</a> compares the three states, and the Raj they inherited, at each level.</p>
+  <p><b>Hypotheses, not predictions.</b> The atlas states nineteen competing hypotheses about where the three states are going, each with its mechanism, the evidence for and against, its nuances, a provisional verdict and the signposts that would change it. The verdicts are judgements made in December 2026, and are meant to be revised. Each hypothesis opens research problems, listed on their own page.</p>
   <p><b>On sources and verification.</b> Arguments are paraphrased rather than quoted. Recent events were checked against news reports in December 2026; older dates and attributions follow the standard histories, and each entry lists under <i>To verify</i> what should be checked before citing. In the library, items are graded <i>essential</i>, <i>desirable</i> or <i>optional</i>; unless marked otherwise, every item is cited from memory and must be checked before it is cited.</p>
   <p><b>On the readings.</b> Each entry ends with an empty reading under the reader's name. The readings are the reader's own; none has been written for you.</p>
   <p class="colophon">Compiled by <a href="https://mechanomorph.substack.com" target="_blank" rel="noopener">Asim D. Bakhshi</a> with Claude, Anthropic's AI model. Each <i>Reading</i> belongs to the reader named above it.</p>
@@ -265,6 +288,12 @@ window.WORDS = [
   ["political settlement", "", "Theory", "Mushtaq Khan's term for the distribution of holding power among organized groups that any set of institutions must match to survive.", ""],
   ["overdeveloped state", "", "Theory", "Hamza Alavi's term for a postcolonial state whose army and bureaucracy are stronger than any domestic class.", ""],
   ["protection pact", "", "Theory", "Dan Slater's term for a coalition of elites who back a strong state because they fear disorder from below.", ""],
+  ["Great Game", "", "English", "The nineteenth-century rivalry between Britain and Russia for influence in Central Asia, fought through Afghanistan and the frontier; by extension, any great-power contest over the region.", ""],
+  ["forward policy", "", "English", "The British school of frontier strategy that favoured pushing control up to the Hindu Kush, against the \"masterly inactivity\" of holding back.", ""],
+  ["Durand Line", "", "English", "The 1893 boundary between British India and Afghanistan, inherited by Pakistan and never formally accepted by Afghan governments.", ""],
+  ["CPEC", "", "English", "The China–Pakistan Economic Corridor, launched in 2015, linking Xinjiang to Gwadar through Gilgit-Baltistan and Balochistan.", ""],
+  ["strategic autonomy", "", "Indian English", "India's doctrine of keeping its options open among great powers; the successor to non-alignment.", ""],
+  ["geopolitical rent", "", "Theory", "Income a state earns from its location and alignment rather than from taxing its own economy.", ""],
   ["youth bulge", "", "Theory", "An unusually large share of young adults in a population, associated with a higher risk of unrest.", ""]
 ];
 

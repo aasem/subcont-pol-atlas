@@ -77,4 +77,15 @@ window.READINGS = {
   "The Baloch insurgencies": ``,
   "The tribal areas' merger and the Pashtun Tahafuz Movement": ``,
   "The Pakistani Taliban and the Afghan frontier": ``,
+
+  // game
+  "The Durand Line": ``,
+  "Gilgit, November 1947": ``,
+  "Caroe's Wells of Power": ``,
+  "Pakistan joins the Western alliances": ``,
+  "Non-alignment and the Indo-Soviet Treaty": ``,
+  "The China–Pakistan Economic Corridor": ``,
+  "Bangladesh between Delhi and Beijing": ``,
+  "The Saudi pact and the Islamabad talks": ``,
+  "India's strategic autonomy under tariff pressure": ``,
 };

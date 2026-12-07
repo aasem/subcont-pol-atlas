@@ -1,16 +1,16 @@
 # Siyāsat and Samāj: Politics and Society in the Subcontinent
 
-An atlas of politics and society in India, Pakistan and Bangladesh, from the Raj to the present, built as a research instrument. Fifty-two documents, institutions and episodes, in six parts, are each read through one governing question:
+An atlas of politics and society in India, Pakistan and Bangladesh, from the Raj to the present, built as a research instrument. Sixty-one documents, institutions and episodes, in seven parts, are each read through one governing question:
 
 > When the subcontinent's states were made and remade, who held power, by what claim, who paid, how the centre held its edges, who could call power to account, and what became of each settlement?
 
-Each entry answers six questions: power, warrant, who paid, periphery, check and fate. Each also sits at one of seven levels where the three states are compared directly: the military, the bureaucracy, the political class, the judiciary, civil society and the press, economic elites and the fisc, and the centre and its periphery. The Big Picture sets the Raj and its three successors against each other at every level.
+Each entry answers six questions: power, warrant, who paid, periphery, check and fate. Each also sits at one of eight levels where the three states are compared directly: the military, the bureaucracy, the political class, the judiciary, civil society and the press, economic elites and the fisc, the centre and its periphery, and the world outside. A seventh part reads the Great Game, then and now: the Durand Line, Caroe's Wells of Power, Gilgit in 1947, Pakistan's alliances and patrons, India's non-alignment and strategic autonomy, and Bangladesh's balancing. The Big Picture sets the Raj and its three successors against each other at every level.
 
 Around the entries the atlas builds a research canvas:
 
-- **Competing Hypotheses**: fifteen claims about where the three states are going, from Balkanization to dominance without hegemony, each with its mechanism, the evidence for and against, its nuances, a provisional verdict and the signposts that would change it
+- **Competing Hypotheses**: nineteen claims about where the three states are going, from Balkanization and the strategic-partition thesis to geopolitical rent, religion, caste and dominance without hegemony, each with its mechanism, the evidence for and against, its nuances, a provisional verdict and the signposts that would change it
 - **Futures**: scenarios for each state, with signposts
-- **Research Problems**: twenty-one questions the hypotheses open, with methods
+- **Research Problems**: twenty-five questions the hypotheses open, with methods
 - **Theoretical Lenses**: comparative, institutional and critical theory behind the hypotheses
 - **The Library**: sources graded essential, desirable and optional
 

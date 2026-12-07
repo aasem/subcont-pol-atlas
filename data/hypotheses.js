@@ -16,7 +16,8 @@ window.FAMILIES = {
   fiscal: "Fiscal and political-economic",
   critical: "Critical theory",
   mobilization: "Demographic and mobilization",
-  geopolitical: "Geopolitical and ecological"
+  geopolitical: "Geopolitical and ecological",
+  social: "Religion, caste and class"
 };
 
 window.HYP = [
@@ -168,7 +169,47 @@ window.HYP = [
  against:`Disasters have also produced cooperation and state capacity (Bangladesh's cyclone preparedness); water wars have rarely occurred historically.`,
  nuance:`Climate acts through existing institutions: it magnifies weak states' weaknesses. It is a multiplier, not a cause.`,
  sign:["Treaty status and river data sharing","Disaster losses as a share of GDP","Climate finance flows"],
- rp:["R19","R21"], lib:["unruly waters"]}
+ rp:["R19","R21"], lib:["unruly waters"]},
+
+{id:"H16", fam:"geopolitical", verdict:"contested", hz:"Historical",
+ t:"The strategic-partition thesis: Britain divided India with the Great Game in mind",
+ claim:`Britain came to favour a separate Pakistan because it expected a Muslim state on the Soviet frontier, near the Gulf's oil, to be a more reliable strategic partner than a Congress-led India; strategic calculation, not only communal deadlock, shaped Partition and its boundaries.`,
+ mech:`A century of Great Game thinking had trained British officials to see the north-west as the hinge of Asia. With the Soviet Union rising and Nehru committed to non-alignment, officials such as Caroe and Wavell, on Sarila's reading, preferred an arrangement that kept the frontier, Kashmir's north and the route to the Gulf in friendly hands.`,
+ forv:`Caroe's own writing, from the Round Table in 1949 to Wells of Power in 1951, argued exactly this logic and found an audience in Washington. Sarila, who served as Mountbatten's aide-de-camp, assembles British documents on strategic fears about the Soviet Union and the oil wells. In Gilgit a British officer led the coup that took the region to Pakistan in November 1947. Pakistan joined Western alliances within seven years.`,
+ against:`Mountbatten's instructions sought a unitary government, and the Cabinet Mission of 1946 tried to keep India united. Philip Ziegler's review judged Sarila's theory largely wrong: absence of strategic language in Mountbatten's minutes is read as duplicity, which cannot be falsified. Jalal's <i>The Sole Spokesman</i> explains Partition through Jinnah's bargaining and the Congress's refusal of a loose federation. The Radcliffe award gave India Gurdaspur, its road to Kashmir, which a pro-Pakistan design would not have done.`,
+ nuance:`Separate three claims: that a strategic mindset existed (well supported); that it shaped events at the edges, in Gilgit and in the treatment of the frontier (plausible); and that it caused Partition (not established). The thesis also risks denying Indian agency, Muslim and Congress alike.`,
+ sign:["Not a forecast. It matters for how each state tells its founding story, and for Pakistan's belief that its value lies in its location"],
+ rp:["R22"], lib:["the shadow of the great game","the sole spokesman","wells of power","the future of the great game"]},
+
+{id:"H17", fam:"geopolitical", verdict:"likely", hz:"Under way",
+ t:"Geopolitical rent: Pakistan's geography pays for its garrison",
+ claim:`Pakistan's military-led order survives because its location, between South Asia, Central Asia, Iran, China and the Gulf, earns external rent that the army brokers; each new great-power contest renews the rent and postpones the domestic bargain that would require taxing elites.`,
+ mech:`A rentier logic: external finance tied to alignment flows through the security establishment, strengthens it against civilians and makes elite taxation unnecessary. The Great Game, the Cold War, the Afghan jihad, the war on terror, China's Belt and Road and now US–China rivalry and the Iran war are successive markets for the same asset.`,
+ forv:`American alliances in 1954–55 preceded the 1958 coup; aid surges coincided with Zia's and Musharraf's rule; CPEC from 2015; the Saudi defence pact of September 2025; Washington's courting of Pakistan's army chief and minerals deals in 2025 and 2026; Pakistan's hosting of US–Iran talks in 2026. Throughout, the tax ratio stayed near 10 per cent.`,
+ against:`Rent has repeatedly dried up, after 1965, after 1990 and after 2011, without ending military primacy, which suggests the army's position rests on more than rent. China's investment has brought debt as well as cash. India, with no rent of this kind, also built a strong security state.`,
+ nuance:`Rent is a sustaining condition, not the origin, of military primacy. The hypothesis predicts that civilian control and elite taxation become likelier when geopolitical demand for Pakistan falls, and less likely when it rises, as it has since 2025.`,
+ sign:["New defence or minerals agreements with the United States, China or the Gulf","Whether external money comes with fiscal conditions","US–China rivalry and the Iran war's outcome","Baloch reaction to minerals deals in their province"],
+ rp:["R23","R9"], lib:["wells of power","disenchanted allies","magnificent delusions","the china-pakistan axis"]},
+
+{id:"H18", fam:"social", verdict:"plausible", hz:"10–25 years",
+ t:"Religion becomes the master variable",
+ claim:`Religious nationalism, not institutions or economics, will increasingly define politics in all three states: Hindu nationalism in India, an Islamic state identity contested by more radical movements in Pakistan, and a resurgent Islamist party in Bangladesh.`,
+ mech:`Each state's founding question, who the nation is, was never settled. Mass politics organized around religion since 1909 rewards parties that claim to speak for the majority faith, and social media amplifies it.`,
+ forv:`The BJP's dominance since 2014; the street power of religious parties such as the TLP in Pakistan and blasphemy politics; Jamaat-e-Islami's strong second place in Bangladesh's 2026 election, the best in its history.`,
+ against:`Voters in all three still respond to economics, caste, region and candidates; the BJP lost its majority in 2024; Pakistan's religious parties win few seats; Bangladesh's voters chose the BNP, not Jamaat.`,
+ nuance:`Religion works best as a framer of who belongs, rather than as a direct determinant of votes. Read with H9: religious nationalism is the main bid to turn dominance into hegemony.`,
+ sign:["Vote shares of religious parties","Laws on conversion, blasphemy and citizenship","Curricula and the treatment of minorities"],
+ rp:["R24","R15"], lib:["creating a new medina","the saffron wave","god willing"]},
+
+{id:"H19", fam:"social", verdict:"plausible", hz:"Explanatory and predictive",
+ t:"Revolution from below: caste and class decide democratic depth",
+ claim:`Democracy deepens where subordinate castes and classes gain political power through elections, as in India's "silent revolution" of lower-caste parties; it stays shallow where landed elites keep their hold, as in much of rural Pakistan.`,
+ mech:`Elections give numbers power only where the numerous are organized. In India, Ambedkar's legacy, reservations and caste-based parties turned votes into representation. In Pakistan, the absence of thorough land reform left landed families as the electable intermediaries whom the army and parties court.`,
+ forv:`Jaffrelot's account of the rise of lower castes in north Indian politics; the coalition era; the persistence of landed "electables" in Pakistan's parliaments; Bangladesh's comparatively flat agrarian structure and its NGO-mobilized poor.`,
+ against:`Lower-caste empowerment in India coexists with majoritarian consolidation, as the BJP has absorbed many lower-caste voters. Pakistan's urban middle class, not peasants, has driven its recent politics.`,
+ nuance:`The variable is organization, not numbers. India's caste count in the coming census will reopen the question of representation.`,
+ sign:["India's caste enumeration and any demand to lift the reservation ceiling","Land reform or agricultural taxation in Pakistan","Representation of the poor in Bangladesh's new parliament"],
+ rp:["R25","R16"], lib:["india's silent revolution","annihilation of caste","pakistan: the economy of an elitist state"]}
 ];
 
 window.RP = [
@@ -192,6 +233,10 @@ window.RP = [
  {id:"R18", t:"Political settlements mapped", q:"How has the distribution of holding power among the army, landed families, business groups, religious parties and the urban middle class shifted in Pakistan since 2008?", m:"Elite mapping and network analysis.", hy:["H11"]},
  {id:"R19", t:"Water and rivalry", q:"How will the Indus Waters Treaty's suspension affect Pakistan's agriculture, politics and civil-military balance?", m:"Hydrological and political-economic modelling.", hy:["H12","H15"]},
  {id:"R20", t:"The Bangladesh paradox", q:"Which explanation of Bangladesh's development, aid, garments, women's work, elite fear of disorder or competitive clientelism, carries the most weight?", m:"Subnational and temporal comparison with Pakistan and West Bengal.", hy:["H13"]},
+ {id:"R22", t:"Archives of strategic intent", q:"What do British, American and Pakistani archives show about how strategic thinking (the frontier, Kashmir's north, the Gulf) shaped decisions in 1946–48?", m:"Archival study of the India Office, Foreign Office and State Department records, including Caroe's papers.", hy:["H16"]},
+ {id:"R23", t:"Pricing geography", q:"How closely have external inflows to Pakistan tracked geopolitical events, and how did each surge affect civil-military balance and the tax ratio?", m:"Time series of aid, loans and deposits against alliances, wars and regime type, 1950–2026.", hy:["H17","H5"]},
+ {id:"R24", t:"Religion and the vote", q:"How much does religious identity explain voting in the three states once caste, class, region and candidate are controlled for?", m:"Comparable post-election surveys; analysis of Jamaat's 2026 vote and the TLP's.", hy:["H18"]},
+ {id:"R25", t:"Caste, class and representation", q:"How will India's caste enumeration change claims to representation, and why has nothing comparable happened with class in Pakistan?", m:"Census analysis; comparison of legislators' social backgrounds across the three parliaments.", hy:["H19"]},
  {id:"R21", t:"Disasters and legitimacy", q:"Do major disasters strengthen or weaken trust in the state and the army?", m:"Before-and-after surveys around the 2022 floods and cyclones in Bangladesh.", hy:["H15"]}
 ];
 
@@ -223,6 +268,8 @@ window.LENSES = `
   <p><b>Mushtaq Khan</b>: political settlements and holding power. <b>Dan Slater</b>: protection pacts and the elite collective action that builds strong states. <b>Stefan Dercon</b>: elite bargains for development. <b>Maya Tudor</b>: founding coalitions and parties.</p>
   <h3>Regimes and institutions</h3>
   <p><b>Steven Levitsky and Lucan Way</b>: competitive authoritarianism. <b>Daron Acemoglu and James Robinson</b>: the narrow corridor between a despotic and an absent state. <b>Steven Wilkinson</b>: how India coup-proofed its army. <b>Yasser Kureshi</b>: the pursuit of judicial power. <b>Paul Staniland</b>: how states order violence.</p>
+  <h3>Geopolitics</h3>
+  <p><b>Olaf Caroe</b>: the north-west as the hinge of Asia and Pakistan as the guardian of the Gulf's "wells of power". <b>Narendra Singh Sarila</b>: Partition in the shadow of the Great Game. <b>Peter Brobst</b>: Caroe and the future of the Great Game. <b>Andrew Small</b> and <b>Husain Haqqani</b>: Pakistan's patrons, Chinese and American. The rentier-state literature supplies the mechanism: external income weakens the need to tax, and so the need to bargain with society.</p>
   <h3>Critical theory</h3>
   <p><b>Ranajit Guha</b>: dominance without hegemony. <b>Partha Chatterjee</b>: passive revolution, and political society beside civil society. <b>Sudipta Kaviraj</b>: the trajectory of the Indian state. <b>Aasim Sajjad Akhtar</b>: the politics of common sense and the struggle for hegemony in Pakistan. <b>Frantz Fanon</b>: the pitfalls of a national bourgeoisie that inherits the colonial state. Critical theory asks whom the state serves and how consent is produced; it is strongest at explanation and weakest at forecasting.</p>
   <h3>Older resources</h3>
