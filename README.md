@@ -1,6 +1,6 @@
-# Siyāsat in the Subcontinent
+# Siyāsat and Samāj: Politics and Society in the Subcontinent
 
-An atlas of political power in India, Pakistan and Bangladesh, from the Raj to the present, built as a research instrument. Fifty-two documents, institutions and episodes, in six parts, are each read through one governing question:
+An atlas of politics and society in India, Pakistan and Bangladesh, from the Raj to the present, built as a research instrument. Fifty-two documents, institutions and episodes, in six parts, are each read through one governing question:
 
 > When the subcontinent's states were made and remade, who held power, by what claim, who paid, how the centre held its edges, who could call power to account, and what became of each settlement?
 

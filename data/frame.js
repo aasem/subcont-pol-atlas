@@ -225,7 +225,7 @@ window.TIMELINE = [
 ];
 
 window.ABOUT = `
-  <p><b>What this atlas is.</b> A digital survey of political power in India, Pakistan and Bangladesh from the Raj to the present, built as a research instrument rather than a narrative. It is a companion to <a href="https://aasem.github.io/subcont-edu/" target="_blank" rel="noopener">Taʿlīm in the Subcontinent</a>, which reads the region's arguments about schooling, and shares its reader and its method: entries read through a fixed set of questions, set side by side, and met with their strongest objection.</p>
+  <p><b>What this atlas is.</b> A digital survey of politics and society in India, Pakistan and Bangladesh from the Raj to the present, built as a research instrument rather than a narrative. Its name pairs <i>siyāsat</i>, politics, with <i>samāj</i>, society, because the atlas reads the state through the society it governs and the history that made both. It is a companion to <a href="https://aasem.github.io/subcont-edu/" target="_blank" rel="noopener">Taʿlīm in the Subcontinent</a>, which reads the region's arguments about schooling, and shares its reader and its method: entries read through a fixed set of questions, set side by side, and met with their strongest objection.</p>
   <p><b>How it is built.</b> Fifty-two entries, documents, institutions and episodes, are read through six questions: who held power, by what warrant, who paid, how the periphery was held, who could check power, and what became of it. Each entry is also placed at one of seven levels of comparison: the military, the bureaucracy, the political class, the judiciary, civil society and the press, economic elites and the fisc, and the centre and its periphery. <a href="#big">The Big Picture</a> compares the three states, and the Raj they inherited, at each level.</p>
   <p><b>Hypotheses, not predictions.</b> The atlas states fifteen competing hypotheses about where the three states are going, each with its mechanism, the evidence for and against, its nuances, a provisional verdict and the signposts that would change it. The verdicts are judgements made in December 2026, and are meant to be revised. Each hypothesis opens research problems, listed on their own page.</p>
   <p><b>On sources and verification.</b> Arguments are paraphrased rather than quoted. Recent events were checked against news reports in December 2026; older dates and attributions follow the standard histories, and each entry lists under <i>To verify</i> what should be checked before citing. In the library, items are graded <i>essential</i>, <i>desirable</i> or <i>optional</i>; unless marked otherwise, every item is cited from memory and must be checked before it is cited.</p>
@@ -235,7 +235,8 @@ window.ABOUT = `
 
 // [word, original script, language, definition, lang attribute]
 window.WORDS = [
-  ["siyāsat", "سیاست", "Urdu", "Politics, statecraft; from the Arabic for governing. The title of this atlas.", "ur"],
+  ["siyāsat", "سیاست", "Urdu", "Politics, statecraft; from the Arabic for governing. The first half of this atlas's name.", "ur"],
+  ["samāj", "سماج · समाज", "Urdu and Hindi, from Sanskrit", "Society, community; Bengali সমাজ. The second half of this atlas's name.", ""],
   ["riyāsat", "ریاست", "Urdu", "The state; also, historically, a princely state.", "ur"],
   ["iqtidār", "اقتدار", "Urdu", "Power, authority; the word for holding office in Urdu political speech.", "ur"],
   ["establishment", "", "Pakistani English", "The army high command and the intelligence services, with their allies in the bureaucracy; the usual euphemism for the military's political role.", ""],
