@@ -16,6 +16,10 @@ Around the entries the atlas builds a research canvas:
 
 The atlas is a companion to [Taʿlīm in the Subcontinent](https://github.com/aasem/subcont-edu) and shares its reader and method.
 
+## The non-paper
+
+`nonpaper.html` is the atlas's companion in prose: *South Asia's Three Trajectories*, a non-paper in progress. In diplomatic usage a non-paper is an informal text that floats ideas for discussion without committing its author to them; its verdicts are provisional and will change as the signposts move. The source is `nonpaper/nonpaper.md`; after editing it, rebuild the page with `python3 tools/build_nonpaper.py` (needs `pip install markdown`). Hypothesis numbers (H1–H19) and research problems (R1–R25) link to the atlas automatically.
+
 ## What is in the repository
 
 - `index.html` — the atlas: the reader, its styles and the page shell
@@ -24,6 +28,7 @@ The atlas is a companion to [Taʿlīm in the Subcontinent](https://github.com/aa
 - `data/entries-*.js` — the entries, one file per part
 - `data/chart.js` — the Big Picture's cells (levels × states), routes, and short names for tiles
 - `data/library.js` — the library, with tiers and the hypotheses each item bears on
+- `nonpaper.html`, `nonpaper/nonpaper.md`, `tools/build_nonpaper.py` — the non-paper, its markdown source and its build script
 - `readings.js` — the reader's own reading of each entry; write in it directly, or write on the page and use **Copy readings.js**
 
 ## Editing an entry
