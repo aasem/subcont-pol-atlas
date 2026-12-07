@@ -1,0 +1,56 @@
+# Siyāsat in the Subcontinent
+
+An atlas of political power in India, Pakistan and Bangladesh, from the Raj to the present, built as a research instrument. Fifty-two documents, institutions and episodes, in six parts, are each read through one governing question:
+
+> When the subcontinent's states were made and remade, who held power, by what claim, who paid, how the centre held its edges, who could call power to account, and what became of each settlement?
+
+Each entry answers six questions: power, warrant, who paid, periphery, check and fate. Each also sits at one of seven levels where the three states are compared directly: the military, the bureaucracy, the political class, the judiciary, civil society and the press, economic elites and the fisc, and the centre and its periphery. The Big Picture sets the Raj and its three successors against each other at every level.
+
+Around the entries the atlas builds a research canvas:
+
+- **Competing Hypotheses**: fifteen claims about where the three states are going, from Balkanization to dominance without hegemony, each with its mechanism, the evidence for and against, its nuances, a provisional verdict and the signposts that would change it
+- **Futures**: scenarios for each state, with signposts
+- **Research Problems**: twenty-one questions the hypotheses open, with methods
+- **Theoretical Lenses**: comparative, institutional and critical theory behind the hypotheses
+- **The Library**: sources graded essential, desirable and optional
+
+The atlas is a companion to [Taʿlīm in the Subcontinent](https://github.com/aasem/subcont-edu) and shares its reader and method.
+
+## What is in the repository
+
+- `index.html` — the atlas: the reader, its styles and the page shell
+- `data/frame.js` — the six questions and their classifications, the seven levels and their comparisons, the six parts and their essays, quarrels, open questions, timeline, key words and name links
+- `data/hypotheses.js` — the hypotheses, verdicts, research problems, scenarios and lenses
+- `data/entries-*.js` — the entries, one file per part
+- `data/chart.js` — the Big Picture's cells (levels × states), routes, and short names for tiles
+- `data/library.js` — the library, with tiers and the hypotheses each item bears on
+- `readings.js` — the reader's own reading of each entry; write in it directly, or write on the page and use **Copy readings.js**
+
+## Editing an entry
+
+Each entry is a JavaScript object. The fields are:
+
+| Field | Meaning |
+|---|---|
+| `n`, `by`, `d`, `yr`, `t` | name, actors, date as shown, year for sorting, part |
+| `c`, `lv` | country (`raj`, `india`, `pakistan`, `bangladesh`) and level of comparison |
+| `pw`, `wa`, `fi`, `pe`, `ch`, `fa` | the six classifications (codes listed in `data/frame.js`) |
+| `read`, `ed` | what to read, and where to begin |
+| `w`, `a` | the setting, and what it did |
+| `pwt`, `wat`, `fit`, `pet`, `cht`, `fat` | the six answers in prose; the first sentence of each appears on the question pages |
+| `o` | the strongest objection |
+| `hy` | hypotheses it bears on |
+| `lib` | phrases that match its sources in the library |
+| `v` | what still needs checking against the source |
+
+## Editing a hypothesis
+
+Each hypothesis in `data/hypotheses.js` has an `id`, a family, a verdict (`likely`, `plausible`, `contested`, `unlikely` or `interpretive`), a horizon, the claim, mechanism, evidence for and against, nuance, signposts, research problems and library phrases. Revise the verdict when the signposts move.
+
+The page reads the data files directly, so an edit appears on the next reload. No build step is needed.
+
+## Verification
+
+Recent events were checked against news reports and analyses in December 2026; those sources are marked *seen* in the library. Older dates and attributions follow the standard histories and are listed under *To verify* in each entry. Unless marked *seen*, library items are cited from memory and must be checked before citing.
+
+© 2026 Asim D. Bakhshi. Text and readings: CC BY 4.0. Code: MIT.

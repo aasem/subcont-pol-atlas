@@ -1,0 +1,1046 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Siyāsat in the Subcontinent</title>
+<meta name="description" content="An atlas of political power in India, Pakistan and Bangladesh from the Raj to the present: fifty-two entries read through six questions, seven institutions compared, and fifteen competing hypotheses about where the three states are going.">
+<meta name="author" content="Asim D. Bakhshi">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=GFS+Didot&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu&family=Noto+Naskh+Arabic&family=Noto+Serif+Devanagari&family=Noto+Serif+Bengali&display=swap">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%237A2E22'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='19' text-anchor='middle' fill='%23F7F6F3'%3ES%3C/text%3E%3C/svg%3E">
+<script>try{const t=localStorage.getItem("siyasatTheme");if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t)}catch(_){}</script>
+<style>
+/* Layout: a library reader, after Taʿlīm in the Subcontinent. A contents pane on the left lists every entry; the reading pane shows one at a time. */
+:root{
+  --bg:#EDEBE6; --surface:#F7F6F3; --fg:#22211F; --muted:#64605A; --rule:#D3CEC5;
+  --accent:#7A2E22; --ochre:#97661A; --obj:#8E3B28;
+  --c-purple:#5D4A86; --c-blue:#2E4A78; --c-gray:#6E6760; --c-red:#9A3E2B; --c-ochre:#97661A; --c-magenta:#8A3B5C; --c-teal:#22595E; --c-slate:#46586E; --c-green:#3E6B34;
+  --bp-mod:#E6E1DA; --li:#F7F6F3;
+  --scrim:rgba(24,22,20,.38);
+  --display:"GFS Didot","Didot","Bodoni 72",Georgia,serif;
+  --body:"Literata",Georgia,"Times New Roman",serif;
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+  --scripts:"Noto Nastaliq Urdu","Noto Naskh Arabic","Noto Serif Devanagari","Noto Serif Bengali",serif;
+  --top:env(safe-area-inset-top,0px);
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#161413; --surface:#1F1C1B; --fg:#E2E0DB; --muted:#9C978F; --rule:#363230;
+  --accent:#E59A86; --ochre:#D9A85A; --obj:#E5937C;
+  --c-purple:#B3A2E0; --c-blue:#9DB5E3; --c-gray:#ABA49C; --c-red:#E08A73; --c-ochre:#D9A85A; --c-magenta:#E09AB8; --c-teal:#7CC0BF; --c-slate:#A3B4C6; --c-green:#93C784;
+  --bp-mod:#25211F; --li:#161413;
+  --scrim:rgba(0,0,0,.55);
+  color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#161413; --surface:#1F1C1B; --fg:#E2E0DB; --muted:#9C978F; --rule:#363230;
+  --accent:#E59A86; --ochre:#D9A85A; --obj:#E5937C;
+  --c-purple:#B3A2E0; --c-blue:#9DB5E3; --c-gray:#ABA49C; --c-red:#E08A73; --c-ochre:#D9A85A; --c-magenta:#E09AB8; --c-teal:#7CC0BF; --c-slate:#A3B4C6; --c-green:#93C784;
+  --bp-mod:#25211F; --li:#161413;
+  --scrim:rgba(0,0,0,.55);
+  color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-padding-top:calc(var(--top) + 64px)}
+body{background:var(--bg);color:var(--fg);font-family:var(--body);font-size:16px;line-height:1.6;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:0}
+body::before{content:"";position:fixed;inset:0 0 auto;height:var(--top);z-index:30;background:var(--bg)}
+h1,h2,h3{font-family:var(--display);font-weight:400;text-wrap:balance;margin:0;line-height:1.15}
+p{margin:0}
+a{color:inherit;text-decoration:underline;text-decoration-color:var(--rule);text-underline-offset:3px;text-decoration-thickness:1px}
+a:hover{color:var(--accent);text-decoration-color:var(--accent)}
+a.gl{text-decoration-style:dotted;text-decoration-color:var(--muted)}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.eyebrow{font-family:var(--mono);font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.lab{font:500 11px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+
+/* Shell */
+.shell{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:300px minmax(0,1fr);gap:0 56px}
+.side{position:sticky;top:var(--top);height:calc(100dvh - var(--top));overflow-y:auto;overscroll-behavior:contain;padding-block:28px 40px;padding-right:18px;border-right:1px solid var(--rule);display:grid;align-content:start;gap:22px}
+.brand{font:400 25px/1.15 var(--display);text-decoration:none;color:var(--fg)}
+.bhead{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+.theme{flex:none;display:inline-flex;align-items:center;gap:6px;font:500 12px var(--mono);padding:5px 9px;border:1px solid var(--rule);border-radius:999px;background:var(--surface);color:var(--fg);cursor:pointer}
+.theme svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:1.6}
+.theme:hover{border-color:var(--accent);color:var(--accent)}
+.brand:hover{color:var(--accent)}
+.sgroup{display:grid;gap:2px}
+.sgroup>.lab{margin-bottom:6px}
+.side a.it{display:grid;grid-template-columns:10px minmax(0,1fr);gap:8px;align-items:baseline;padding:5px 8px;margin-left:-8px;border-radius:3px;text-decoration:none;font-size:14.5px;line-height:1.35;color:var(--fg)}
+.side a.it.plain{grid-template-columns:minmax(0,1fr)}
+.side a.it:hover{background:var(--surface);color:var(--accent)}
+.side a.it[aria-current="page"]{background:var(--surface);color:var(--accent);box-shadow:inset 2px 0 0 var(--accent)}
+.side a.it i{width:8px;height:8px;border-radius:50%;background:var(--c);transform:translateY(-1px)}
+.side a.it.essay{font-style:italic;color:var(--muted)}
+.side a.it.essay[aria-current="page"],.side a.it.essay:hover{color:var(--accent)}
+.find{display:flex;gap:6px;align-items:center}
+.search{flex:1 1 auto;min-width:0;font:14.5px var(--body);color:var(--fg);background:var(--surface);border:1px solid var(--rule);border-radius:4px;padding:6px 10px}
+.clear{font:500 12px var(--mono);border:1px solid var(--rule);background:transparent;color:var(--fg);border-radius:4px;padding:6px 8px;cursor:pointer}
+.tcount{font:12px/1.5 var(--mono);color:var(--muted)}
+.tcount a{color:inherit}
+.tools{position:sticky;top:-28px;z-index:2;background:var(--bg);display:grid;gap:8px;padding-block:6px 10px;margin-top:-6px;border-bottom:1px solid var(--rule)}
+.gh{display:flex;justify-content:space-between;gap:8px;font:500 11px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:14px 0 4px}
+.gh:first-child{margin-top:4px}
+.nohit{font-size:14px;color:var(--muted);font-style:italic}
+
+.main{min-width:0;padding-block:20px 72px}
+.mainbar{display:flex;justify-content:flex-end;margin-bottom:12px}
+.view{max-width:760px}
+.topbar{display:none}
+.scrim{display:none}
+
+/* Views */
+.view>.eyebrow{margin-bottom:10px}
+.view h1{font-size:clamp(32px,5vw,46px)}
+.go{color:var(--accent)}
+.go a{color:inherit;text-decoration-color:currentColor}
+.bp .bp-routes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px 10px}
+.bp .bp-rl{grid-column:1 / -1;margin:0}
+.glance{margin-top:44px;padding-top:28px;border-top:1px solid var(--rule)}
+.glance h2{font-size:30px}
+.view .sub{color:var(--muted);max-width:64ch;margin-block:10px 22px}
+.prose{max-width:66ch;display:grid;gap:12px}
+.prose h3{font-size:23px;margin-top:14px}
+.thesis{margin:6px 0;padding:14px 18px;border-left:3px solid var(--accent);background:var(--surface);font:400 19px/1.45 var(--display);max-width:62ch}
+.hero{display:grid;gap:14px;margin-bottom:34px;padding-bottom:28px;border-bottom:1px solid var(--rule)}
+.hero h1{font-size:clamp(38px,6vw,60px)}
+.hero .sc{display:flex;flex-wrap:wrap;gap:4px 16px;align-items:baseline;font-size:clamp(17px,2.4vw,24px);color:var(--accent)}
+.hero .sc span{white-space:nowrap}
+.hero .sc .s{font-family:var(--scripts)}
+.hero .sc .dot{color:var(--rule)}
+.gq{font-family:var(--display);font-size:clamp(22px,3.2vw,29px);line-height:1.3;max-width:30ch;margin-block:14px 22px;text-wrap:balance}
+.five{display:grid;gap:0;margin-top:22px;max-width:68ch}
+.five>div{display:grid;grid-template-columns:150px minmax(0,1fr);gap:18px;padding:12px 0;border-top:1px solid var(--rule)}
+.five b{font:500 11.5px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--accent);padding-top:4px}
+.howto{margin-top:28px;max-width:66ch;background:var(--surface);border:1px solid var(--rule);border-radius:4px;padding:16px 18px;display:grid;gap:8px;font-size:15px}
+
+/* The texts at a glance */
+.map{background:var(--surface);border:1px solid var(--rule);border-radius:4px;padding:20px;display:grid;gap:14px}
+#rows{display:grid;gap:12px}
+.mrow{display:grid;grid-template-columns:130px minmax(0,1fr);gap:14px;align-items:start;padding-top:12px;border-top:1px solid var(--rule)}
+.mrow:first-child{border-top:0;padding-top:0}
+.mrow .tl{font:500 11.5px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);padding-top:6px}
+.tiles{display:flex;flex-wrap:wrap;gap:6px}
+.tile{font:500 12.5px var(--mono);padding:5px 10px;border-radius:3px;border:0;cursor:pointer;color:var(--li);background:var(--c);text-decoration:none}
+.tile:hover{filter:brightness(1.08);color:var(--li)}
+.sorder{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.chip{font:500 12.5px var(--mono);padding:5px 10px;border-radius:999px;border:1px solid var(--rule);background:transparent;color:var(--fg);cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+.legend{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:13.5px}
+.legend i{display:inline-block;width:11px;height:11px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+.map .read{max-width:66ch;font-size:15px}
+
+/* A text */
+.crumb{display:flex;flex-wrap:wrap;gap:4px 14px;font:500 11.5px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:12px}
+.crumb a{color:var(--accent);text-decoration:none}
+.by{color:var(--muted);font-size:15.5px;margin-top:8px}
+.pills{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:12px}
+.pill{display:inline-flex;align-items:center;gap:6px;font:500 12px var(--mono);letter-spacing:.03em}
+.pill::before{content:"";width:9px;height:9px;border-radius:50%;background:currentColor;flex:none}
+.pill .pk{color:var(--muted);margin-right:2px}
+.rd{margin-top:20px;font-size:15px;max-width:66ch;background:var(--surface);border:1px solid var(--rule);border-radius:4px;padding:12px 16px;display:grid;gap:6px}
+.rd b{font:500 11px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--ochre);margin-right:8px}
+.rd .ol a{margin-right:14px}
+dl{display:grid;grid-template-columns:118px minmax(0,1fr);gap:12px 20px;margin:24px 0 0}
+dt a{text-decoration:none;color:inherit}
+dt a:hover{color:var(--accent)}
+dt{font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);padding-top:4px}
+dd{margin:0;max-width:64ch;min-width:0}
+dd.person{border-left:2px solid var(--accent);padding-left:12px}
+dd.obj{color:var(--obj)}
+dd.tr{font-size:14px;color:var(--muted)}
+.pager{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:36px;padding-top:20px;border-top:1px solid var(--rule)}
+.pager a{display:grid;gap:2px;padding:12px 14px;border:1px solid var(--rule);border-radius:4px;text-decoration:none;min-width:0}
+.pager a:hover{border-color:var(--accent)}
+.pager a.next{text-align:right;grid-column:2}
+.pager span{font:500 11px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.pager b{font-weight:400;font-family:var(--display);font-size:19px;line-height:1.2}
+.listin{margin-top:30px;padding-top:18px;border-top:1px solid var(--rule);display:grid;gap:8px}
+.listin ul{margin:0;padding:0;list-style:none;display:grid;gap:4px}
+.listin li{display:grid;grid-template-columns:10px minmax(0,1fr);gap:10px;align-items:baseline}
+.listin li i{width:8px;height:8px;border-radius:50%;background:var(--c)}
+.listin li span{color:var(--muted);font-size:14px}
+
+/* Reading */
+.mine{margin-top:28px;background:var(--surface);border:1px solid var(--rule);border-radius:4px;padding:14px 16px;display:grid;gap:8px}
+.mine .hd{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:baseline}
+.mine .hd b{font:500 11px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--ochre)}
+.mine .hd .local{font:500 11px var(--mono);color:var(--obj)}
+.mine .txt{display:grid;gap:8px;max-width:64ch}
+.mine .txt.empty{color:var(--muted);font-style:italic}
+.mine textarea{width:100%;min-height:140px;font:15px/1.55 var(--body);color:var(--fg);background:var(--bg);border:1px solid var(--rule);border-radius:3px;padding:10px;resize:vertical}
+.btns{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.btn{font:500 12px var(--mono);padding:5px 11px;border-radius:3px;border:1px solid var(--rule);background:transparent;color:var(--fg);cursor:pointer}
+.btn.pri{background:var(--accent);border-color:var(--accent);color:var(--bg)}
+.hint{font-size:13.5px;color:var(--muted)}
+.rform{display:grid;gap:14px;max-width:66ch}
+.rform .row{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center}
+.rform textarea{width:100%;min-height:200px;font:12px/1.5 var(--mono);color:var(--fg);background:var(--surface);border:1px solid var(--rule);border-radius:3px;padding:10px}
+
+/* Words */
+.words{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px}
+.word{padding:12px 0;border-top:1px solid var(--rule);display:grid;gap:3px}
+.word h4{margin:0;font:600 16px var(--body)}
+.word h4 .s{font-family:var(--scripts);font-weight:400;color:var(--accent);margin-left:8px}
+.word h4 .o{font:500 11px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-left:8px}
+.word p{font-size:15px}
+.note{display:grid;gap:12px;max-width:66ch}
+.colophon{padding-top:12px;border-top:1px solid var(--rule)}
+
+
+.arr{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px;align-items:center}
+#arrsel{min-width:0;font:500 13px var(--mono);color:var(--fg);background:var(--surface);border:1px solid var(--rule);border-radius:4px;padding:6px 8px}
+.side a.it.num{grid-template-columns:18px minmax(0,1fr)}
+.side a.it.num i{font:500 12px var(--mono);font-style:normal;color:var(--muted)}
+.view-wide{max-width:none}
+.five>div>b{display:grid;gap:4px;align-content:start}
+.five div>b span{font-size:20px;font-family:var(--display);letter-spacing:0;color:var(--muted)}
+.fq{font:400 19px/1.3 var(--display);margin-bottom:4px}
+.fq a{text-decoration-color:var(--rule)}
+.after5{max-width:66ch;margin-top:14px;color:var(--muted);font-size:15px}
+.qq{font:400 clamp(21px,3vw,27px)/1.3 var(--display);margin-top:12px;max-width:34ch}
+.view .qq+.sub{margin-top:6px}
+.qtable{margin-top:34px;display:grid;gap:0;border-top:1px solid var(--rule)}
+.qtable .qh{font:500 11px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);padding:18px 0 6px}
+.qtable .qr{display:grid;grid-template-columns:190px minmax(0,1fr);gap:16px;padding:9px 0;border-bottom:1px solid var(--rule);font-size:15px}
+.qtable .qr a{text-decoration-color:var(--rule)}
+.qtable .qr .tag{display:inline-flex;align-items:center;gap:5px;font:500 11.5px var(--mono);margin-right:8px;white-space:nowrap}
+.qtable .qr .tag::before{content:"";width:8px;height:8px;border-radius:50%;background:currentColor}
+.fwd{font:500 10.5px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);border:1px solid var(--rule);border-radius:3px;padding:1px 5px;margin-left:6px;white-space:nowrap}
+dt .n{color:var(--accent)}
+/* Big picture */
+.bp-scroll{overflow-x:auto;margin-top:24px;padding-bottom:6px}
+.bp{margin:0;min-width:1010px;background:var(--surface);border:1px solid var(--rule);border-radius:6px;padding:26px 26px 18px;display:grid;gap:20px}
+.bp-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:28px;align-items:end}
+.bp-title{font:400 30px/1.05 var(--display)}
+.bp-title span{display:block;font:500 11px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-top:8px}
+.bp-gq{font:italic 400 15px/1.45 var(--body);color:var(--muted);border-left:2px solid var(--accent);padding-left:14px}
+.bp-arc{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;counter-reset:arc}
+.bp-arc li{position:relative;padding:12px 26px 12px 16px;background:var(--bg);display:grid;gap:3px;font-size:13.5px;line-height:1.4;clip-path:polygon(0 0,calc(100% - 14px) 0,100% 50%,calc(100% - 14px) 100%,0 100%,14px 50%)}
+.bp-arc li:first-child{clip-path:polygon(0 0,calc(100% - 14px) 0,100% 50%,calc(100% - 14px) 100%,0 100%)}
+.bp-arc li+li{margin-left:-6px;padding-left:28px}
+.bp-arc li:nth-child(2){background:var(--bp-mod)}
+.bp-arc b{font:500 11px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+.bp-grid{display:grid;grid-template-columns:150px repeat(5,minmax(0,1fr)) 22px repeat(2,minmax(0,1.1fr));border-top:2px solid var(--fg)}
+.bp-c{padding:10px 10px 11px;border-bottom:1px solid var(--rule);font-size:12.5px;line-height:1.4;min-width:0}
+.bp-corner{display:flex;flex-direction:column;justify-content:space-between;gap:6px;font:500 10px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.bp-corner span:last-child{text-align:right}
+.bp-th{display:grid;gap:2px;align-content:end;border-bottom:1.5px solid var(--fg)}
+.bp-th b{font:400 16.5px/1.15 var(--display)}
+.bp-th span{font:11px var(--mono);color:var(--muted)}
+.bp-rh{display:grid;gap:2px;align-content:start;padding-left:0}
+.bp-rh .bp-n{font:400 26px/1 var(--display);color:var(--accent)}
+.bp-rh b{font:500 11px var(--mono);letter-spacing:.1em;text-transform:uppercase}
+.bp-rh span:last-child{font-style:italic;color:var(--muted);font-size:12px}
+.bp-td{border-left:1px solid var(--rule)}
+.bp-mod{background:var(--bp-mod)}
+.bp-foot{font-size:12.5px;color:var(--muted);font-style:italic}
+
+
+.bp-arc li a{display:grid;gap:3px;text-decoration:none;color:inherit}
+.bp-arc li a:hover span{color:var(--accent)}
+.bp-routes{display:flex;flex-wrap:wrap;gap:8px 10px;align-items:stretch}
+.bp-rl{font:500 10.5px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);align-self:center;margin-right:4px}
+.bp-routes a{display:grid;gap:1px;padding:7px 12px;border:1px solid var(--rule);border-radius:4px;text-decoration:none;background:var(--bg);min-width:0}
+.bp-routes a b{font:400 15px/1.2 var(--display)}
+.bp-routes a span{font-size:12px;color:var(--muted)}
+.bp-routes a:hover,.bp-routes a[aria-current="true"]{border-color:var(--accent)}
+.bp-routes a[aria-current="true"]{box-shadow:inset 0 -2px 0 var(--accent)}
+.bp-grid{grid-template-columns:150px repeat(5,minmax(0,1fr)) 22px repeat(2,minmax(0,1.1fr))}
+.bp-sp{border-bottom:1px solid transparent;background:repeating-linear-gradient(180deg,var(--fg) 0 6px,transparent 6px 11px) center/1.5px 100% no-repeat}
+.bp-sp.h{display:flex;align-items:flex-end;justify-content:center;padding-bottom:8px}
+.bp-sp.h span{writing-mode:vertical-rl;transform:rotate(180deg);font:500 9.5px var(--mono);letter-spacing:.14em;text-transform:uppercase;background:var(--surface);padding:6px 1px}
+.bp-th a,.bp-rh a{text-decoration:none;color:inherit;display:grid;gap:2px}
+.bp-th a:hover b,.bp-rh a:hover b{color:var(--accent)}
+.bp-th em{font:normal 10.5px var(--mono);color:var(--muted)}
+.bp-td{position:relative;display:grid;gap:8px;align-content:start;cursor:pointer;transition:background .15s}
+.bp-td:hover{background:color-mix(in srgb,var(--accent) 7%,transparent)}
+.bp-td.on{background:color-mix(in srgb,var(--accent) 14%,transparent);box-shadow:inset 0 0 0 1.5px var(--accent)}
+.bp-td.dim{opacity:.38}
+.bp-td .cs{color:var(--fg)}
+.bp-td button.cs{all:unset;cursor:pointer;display:block}
+.bp-td button.cs:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.bp-td .ks{display:flex;flex-wrap:wrap;gap:3px 8px}
+.bp-td .ks a{font:500 10.5px var(--mono);color:var(--accent);text-decoration:none;border-bottom:1px dotted var(--rule)}
+.bp-td .ks a:hover{border-bottom-color:var(--accent)}
+.bp-td:has(.st){padding-right:30px}
+.bp-td .st{position:absolute;top:6px;right:6px;width:19px;height:19px;border-radius:50%;background:var(--accent);color:var(--bg);font:500 11px/19px var(--mono);text-align:center}
+.bp-panel{grid-column:1 / -1;border:1.5px solid var(--accent);border-radius:4px;background:var(--bg);margin:6px 0 12px;padding:18px 20px;display:grid;gap:12px}
+#bppanel-narrow .bp-panel{margin-top:16px}
+.bp-panel .pe{display:flex;flex-wrap:wrap;gap:4px 14px;font:500 11px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.bp-panel .pe a{color:var(--accent);text-decoration:none}
+.bp-panel .rt{font:500 11px var(--mono);letter-spacing:.08em;color:var(--ochre);text-transform:uppercase}
+.bp-panel .rstep{font:400 18px/1.4 var(--display);border-left:3px solid var(--ochre);padding-left:12px;max-width:62ch}
+.bp-panel h3{font-size:22px;max-width:40ch}
+.bp-panel .story{max-width:66ch;font-size:15.5px}
+.bp-panel ul{list-style:none;margin:0;padding:0;display:grid;gap:0;border-top:1px solid var(--rule)}
+.bp-panel li{display:grid;grid-template-columns:200px minmax(0,1fr);gap:14px;padding:7px 0;border-bottom:1px solid var(--rule);font-size:14px}
+.bp-panel li.key a{font-weight:600}
+.bp-panel li .tag{display:inline-flex;align-items:center;gap:5px;font:500 11px var(--mono);margin-right:8px;white-space:nowrap}
+.bp-panel li .tag::before{content:"";width:8px;height:8px;border-radius:50%;background:currentColor}
+.bp-panel .lt{font:500 10.5px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.bp-nav{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;padding-top:4px}
+.bp-nav .grp{display:flex;flex-wrap:wrap;gap:6px}
+.bp-nav a{font:500 12px var(--mono);padding:5px 10px;border:1px solid var(--rule);border-radius:3px;text-decoration:none;background:var(--surface)}
+.bp-nav a:hover{border-color:var(--accent);color:var(--accent)}
+.bp-nav a.pri{background:var(--accent);border-color:var(--accent);color:var(--bg)}
+@media (max-width:900px){.bp-panel li{grid-template-columns:minmax(0,1fr);gap:2px}}
+
+/* Narrow screens: contents become a drawer */
+@media (max-width:900px){
+  .shell{grid-template-columns:minmax(0,1fr)}
+  .topbar{display:flex;align-items:center;gap:12px;position:sticky;top:var(--top);z-index:20;background:var(--bg);border-bottom:1px solid var(--rule);padding-block:10px;margin-inline:calc(-1 * max(16px,env(safe-area-inset-left,0px))) calc(-1 * max(16px,env(safe-area-inset-right,0px)));padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+  .topbar button{font:500 12.5px var(--mono);padding:6px 12px;border:1px solid var(--rule);border-radius:4px;background:var(--surface);color:var(--fg);cursor:pointer;flex:none}
+  .topbar .theme{margin-left:auto}
+  .mainbar{display:none}
+  .topbar .where{min-width:0;flex:1 1 auto;font:400 17px/1.2 var(--display);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .side{position:fixed;z-index:40;top:0;left:0;bottom:0;height:auto;width:min(340px,88vw);background:var(--bg);border-right:1px solid var(--rule);padding-top:calc(var(--top) + 20px);padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:16px;padding-bottom:calc(env(safe-area-inset-bottom,0px) + 32px);transform:translateX(-105%);transition:transform .22s ease;visibility:hidden}
+  body.open .side{transform:none;visibility:visible}
+  body.open .scrim{display:block;position:fixed;inset:0;z-index:35;background:var(--scrim)}
+  .main{padding-block:24px 56px}
+  .five>div,.mrow{grid-template-columns:minmax(0,1fr);gap:6px}
+  dl{grid-template-columns:minmax(0,1fr);gap:2px}
+  dd{margin-bottom:12px}
+  .words{grid-template-columns:minmax(0,1fr)}
+  .pager{grid-template-columns:minmax(0,1fr)}
+  .pager a.next{grid-column:1}
+  .qtable .qr{grid-template-columns:minmax(0,1fr);gap:4px}
+  .bp-head{grid-template-columns:minmax(0,1fr)}
+}
+@media (prefers-reduced-motion:reduce){.side{transition:none}}
+
+/* Additions for this atlas */
+.hero .sc .s{font-size:1.05em;line-height:1.9}
+.hero .sc .s[lang="ur"]{font-family:"Noto Nastaliq Urdu",var(--scripts);font-size:.95em}
+.word h4 .s[lang="ur"]{font-family:"Noto Nastaliq Urdu",var(--scripts);font-size:.95em;line-height:2}
+.es{display:flex;flex-wrap:wrap;gap:6px}
+.es a{font:500 11.5px var(--mono);padding:3px 8px;border:1px solid var(--rule);border-radius:999px;text-decoration:none;background:var(--surface)}
+.es a:hover{border-color:var(--accent);color:var(--accent)}
+dd.ver{font-size:14px;color:var(--muted);border-left:2px solid var(--ochre);padding-left:12px}
+dd.lib ul{margin:0;padding-left:18px;display:grid;gap:3px;font-size:14.5px}
+.mk{font:500 10.5px var(--mono);letter-spacing:.06em;text-transform:uppercase;border:1px solid var(--rule);border-radius:3px;padding:0 5px;margin-left:6px;white-space:nowrap;color:var(--muted)}
+.mk.seen{color:var(--c-green);border-color:currentColor}
+.mk.located{color:var(--ochre);border-color:currentColor}
+.mk.v{color:var(--obj);border-color:currentColor}
+.libtools{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:6px}
+.libtools .search{flex:1 1 260px}
+.libsec{margin-top:26px}
+.libsec h2{font-size:24px}
+.libsub{font:500 11px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:16px 0 4px}
+.libitem{display:grid;grid-template-columns:minmax(0,1fr);gap:3px;padding:8px 0;border-bottom:1px solid var(--rule);font-size:15px}
+.libitem .meta{display:flex;flex-wrap:wrap;gap:4px 10px;font-size:13px;color:var(--muted)}
+.libitem .meta a{color:var(--accent)}
+.libitem .note{display:inline;color:var(--obj);font-size:13.5px}
+.arcs{display:grid;gap:26px;margin-top:22px}
+.arc h2{font-size:25px}
+.arc .aq{color:var(--muted);font-style:italic;margin:4px 0 8px}
+.erow{display:grid;grid-template-columns:44px minmax(0,1fr);gap:12px;padding:9px 0;border-top:1px solid var(--rule)}
+.erow .en{font:400 22px/1 var(--display);color:var(--accent)}
+.erow b{font-weight:600}
+.erow .ents{display:flex;flex-wrap:wrap;gap:3px 12px;margin-top:3px;font-size:14px}
+.erow .ents a{text-decoration-color:var(--rule)}
+.erow .lc{font:12px var(--mono);color:var(--muted)}
+.xl{display:inline-block;margin-top:2px}
+.bp-panel li .tag,.qtable .qr .tag{white-space:normal}
+@media (max-width:900px){.erow{grid-template-columns:34px minmax(0,1fr)}}
+
+table.cnt{border-collapse:collapse;margin-top:12px;font-size:13.5px;width:100%;max-width:520px}
+table.cnt th,table.cnt td{text-align:left;padding:4px 10px 4px 0;border-bottom:1px solid var(--rule)}
+table.cnt th{font:500 10.5px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+table.cnt td:not(:first-child),table.cnt th:not(:first-child){text-align:right;font-family:var(--mono)}
+.bp .bp-routes{grid-template-columns:repeat(4,minmax(0,1fr))}
+.bp{min-width:960px}
+.bp-grid{grid-template-columns:118px repeat(5,minmax(0,1fr)) 22px repeat(2,minmax(0,1.1fr))}
+.arc .anote{font-size:14.5px;color:var(--muted);margin:-2px 0 8px}
+/* The Big Picture uses the whole width of the window */
+body.wide .shell{max-width:none}
+body.wide .main{padding-right:8px}
+body.wide .bp{min-width:1000px}
+@media (min-width:901px){body.wide .shell{grid-template-columns:250px minmax(0,1fr);gap:0 32px}}
+body.wide .bp-scroll{margin-right:0}
+
+
+
+/* Additions for this atlas */
+.bp .bp-routes{grid-template-columns:repeat(5,minmax(0,1fr))}
+.bp{min-width:900px}
+.bp-grid{grid-template-columns:132px minmax(0,0.9fr) 22px repeat(3,minmax(0,1.1fr))}
+body.wide .bp{min-width:940px}
+.vtag{display:inline-flex;align-items:center;gap:5px;font:500 11px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--c);border:1px solid currentColor;border-radius:3px;padding:1px 6px;white-space:nowrap}
+.hlist{display:grid;gap:0;margin-top:20px;border-top:1px solid var(--rule)}
+.hrow{display:grid;grid-template-columns:52px minmax(0,1fr) 150px;gap:14px;padding:12px 0;border-bottom:1px solid var(--rule);align-items:baseline}
+.hrow .hn{font:400 22px/1 var(--display);color:var(--accent)}
+.hrow a.ht{font:400 19px/1.3 var(--display);text-decoration-color:var(--rule)}
+.hrow p{font-size:14.5px;color:var(--muted);margin-top:4px}
+.hrow .hz{font:12px var(--mono);color:var(--muted);margin-top:4px}
+.hfam{font:500 11px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);padding:22px 0 6px}
+.hsec{display:grid;gap:10px;margin-top:22px;max-width:66ch}
+.hsec h3{font-size:21px}
+.claim{margin:14px 0 6px;padding:14px 18px;border-left:3px solid var(--accent);background:var(--surface);font:400 19px/1.45 var(--display);max-width:62ch}
+.sign{margin:0;padding-left:18px;display:grid;gap:4px}
+.tierbar{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.tier{font:500 10.5px var(--mono);letter-spacing:.06em;text-transform:uppercase;border:1px solid var(--rule);border-radius:3px;padding:0 5px;margin-left:6px;white-space:nowrap}
+.tier.e{color:var(--accent);border-color:currentColor}
+.tier.d{color:var(--c-teal);border-color:currentColor}
+.tier.o{color:var(--muted)}
+.hy{display:flex;flex-wrap:wrap;gap:6px}
+.hy a{font:500 11.5px var(--mono);padding:3px 8px;border:1px solid var(--rule);border-radius:999px;text-decoration:none;background:var(--surface)}
+.hy a:hover{border-color:var(--accent);color:var(--accent)}
+.rplist{display:grid;gap:0;margin-top:20px;border-top:1px solid var(--rule)}
+.rprow{display:grid;grid-template-columns:52px minmax(0,1fr);gap:12px;padding:12px 0;border-bottom:1px solid var(--rule)}
+.rprow .rn{font:400 20px/1 var(--display);color:var(--accent)}
+.rprow b{font-weight:600}
+.rprow p{font-size:15px;margin-top:3px}
+.rprow .m{color:var(--muted);font-size:14px}
+table.sc{border-collapse:collapse;width:100%;margin-top:14px;font-size:14.5px}
+table.sc th,table.sc td{text-align:left;vertical-align:top;padding:8px 10px 8px 0;border-bottom:1px solid var(--rule)}
+table.sc th{font:500 10.5px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+table.sc td:first-child{font-weight:600;width:22%}
+table.tl{border-collapse:collapse;width:100%;max-width:720px;margin-top:18px;font-size:15px}
+table.tl td{padding:6px 14px 6px 0;border-bottom:1px solid var(--rule);vertical-align:top}
+table.tl td:first-child{font:500 13px var(--mono);color:var(--accent);white-space:nowrap;width:90px}
+.lvtable .qr .ctry{font:500 11px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-right:8px}
+@media (max-width:900px){.hrow{grid-template-columns:40px minmax(0,1fr)}.hrow .vcol{grid-column:2}.rprow{grid-template-columns:40px minmax(0,1fr)}}
+</style>
+<style id="codecss"></style>
+</head>
+<body>
+<div class="topbar"><button type="button" id="menu" aria-controls="side" aria-expanded="false">Contents</button><span class="where" id="where"></span><button type="button" class="theme" data-theme-toggle></button></div>
+<div class="shell">
+  <nav class="side" id="side" aria-label="Contents">
+    <div class="bhead"><a class="brand" href="#question">Siyāsat in the Subcontinent</a></div>
+    <div class="sgroup">
+      <span class="lab">Begin here</span>
+      <a class="it plain" href="#question">The Governing Question</a>
+      <a class="it plain" href="#big">The Big Picture</a>
+      <a class="it plain" href="#hypotheses">Competing Hypotheses</a>
+      <a class="it plain" href="#futures">Futures</a>
+    </div>
+    <div class="sgroup">
+      <span class="lab">The entries</span>
+      <div class="tools">
+        <div class="arr"><label for="arrsel" class="lab">Arrange by</label><select id="arrsel"></select></div>
+        <div class="find"><label for="q" hidden>Find an entry</label><input id="q" class="search" type="search" placeholder="Find an episode, person or idea" autocomplete="off"><button type="button" class="clear" id="qclear" hidden>Clear</button></div>
+        <span class="tcount" id="tcount"></span>
+      </div>
+      <div id="tlist"></div>
+    </div>
+    <div class="sgroup" id="levelnav">
+      <span class="lab">The seven levels</span>
+    </div>
+    <div class="sgroup" id="qnav">
+      <span class="lab">The six questions</span>
+    </div>
+    <div class="sgroup">
+      <span class="lab">The research canvas</span>
+      <a class="it plain" href="#problems">Research Problems</a>
+      <a class="it plain" href="#lenses">Theoretical Lenses</a>
+      <a class="it plain" href="#quarrels">The Recurring Quarrels</a>
+      <a class="it plain" href="#unanswered">What Remains Unanswered</a>
+      <a class="it plain" href="#library">The Library</a>
+    </div>
+    <div class="sgroup">
+      <span class="lab">The survey</span>
+      <a class="it plain" href="#timeline">Timeline</a>
+      <a class="it plain" href="#words">Key Words</a>
+      <a class="it plain" href="#readings">Your Readings</a>
+      <a class="it plain" href="#about">About This Atlas</a>
+    </div>
+  </nav>
+  <div class="scrim" id="scrim"></div>
+  <main class="main" id="main">
+    <div class="mainbar"><button type="button" class="theme" data-theme-toggle></button></div>
+
+    <article class="view" data-view="question" hidden>
+      <header class="hero">
+        <div class="eyebrow">Six parts · <span id="ecount"></span> entries · six questions · seven levels · fifteen hypotheses</div>
+        <h1>Siyāsat in the Subcontinent
+          <span class="sc">
+            <span class="s" lang="ur" title="siyāsat: politics, statecraft (Urdu, from Arabic)">سیاست</span><span class="dot">·</span>
+            <span class="s" lang="hi" title="rājnīti: politics (Hindi)">राजनीति</span><span class="dot">·</span>
+            <span class="s" lang="bn" title="rājnīti: politics (Bengali)">রাজনীতি</span><span class="dot">·</span>
+            <span class="s" lang="ur" title="riyāsat: the state (Urdu)">ریاست</span><span class="dot">·</span>
+            <span class="s" lang="ur" title="iqtidār: power, authority (Urdu, from Arabic)">اقتدار</span>
+          </span>
+        </h1>
+      </header>
+      <div class="eyebrow">Begin here</div>
+      <h2 style="font-size:30px">The Governing Question</h2>
+      <p class="gq">When the subcontinent's states were made and remade, who held power, by what claim, who paid, how the centre held its edges, who could call power to account, and what became of each settlement?</p>
+      <div class="prose">
+        <p>India, Pakistan and Bangladesh came out of one colonial state. Nearly eight decades later they look like three different political worlds: a large, contested electoral democracy; a state in which the army has been the final arbiter since the 1950s; and a country that has swung between a founding party, the army, two dynasties and the street. This atlas asks what lies beneath the difference, and where each is going.</p>
+        <p>It works at two scales. Each of its fifty-two entries, a document, an institution or an episode, answers the same six questions, so that they can be read side by side. And each sits at one of seven levels where the three states can be compared directly: the military, the bureaucracy, the political class, the judiciary, civil society and the press, economic elites and the fisc, and the centre and its periphery. <a href="#big">The Big Picture</a> sets the Raj and its three successors against each other at every level.</p>
+        <blockquote class="thesis"><p>The three states inherited a state built to command and a politics built around identity. Who captured that state in 1947 set their paths. What will move them now is less the old question of breakup than the new ones of fiscal capacity, army cohesion, the courts and the young.</p></blockquote>
+        <p>That is a set of claims, and the atlas is built to test them. <a href="#hypotheses">Competing Hypotheses</a> sets out fifteen of them, from Balkanization to dominance without hegemony, each with its mechanism, the evidence for and against, its nuances, a provisional verdict and the signposts that would change it. <a href="#problems">Research Problems</a> lists the questions each hypothesis opens, and <a href="#library">The Library</a> grades its sources as essential, desirable or optional.</p>
+      </div>
+      <div class="five" id="fivebox" aria-label="The six questions"></div>
+      <div class="howto">
+        <p><b>How to read the atlas.</b> Each entry gives its setting and what it did, answers the six questions, meets its strongest objection, names the hypotheses it bears on and the library items behind it, and ends with a reading you can edit. <span class="go">Start from an entry in the contents, from a level or a question, from <a href="#big">the Big Picture</a>, or from <a href="#hypotheses">the hypotheses</a>.</span> The contents can be arranged by part, date, country, level, any of the six answers, or hypothesis.</p>
+      </div>
+    </article>
+
+    <article class="view view-wide" data-view="big" hidden>
+      <div class="eyebrow">Begin here</div>
+      <h1>The Big Picture</h1>
+      <p class="sub">The seven levels compared across the Raj and its three successor states. <span class="go">Choose a cell to read the comparison and go on to its entries, choose a level or a state to read its page, or follow one of the five routes.</span> On a small screen, scroll the chart sideways.</p>
+      <div class="bp-scroll"><figure class="bp" id="bp" aria-label="Seven levels compared across four states">
+        <div class="bp-head">
+          <div class="bp-title">Siyāsat in the Subcontinent<span>The big picture</span></div>
+          <p class="bp-gq">When the subcontinent's states were made and remade, who held power, by what claim, who paid, how the centre held its edges, who could call power to account, and what became of each settlement?</p>
+        </div>
+        <ol class="bp-arc">
+          <li><a href="#on-raj"><b>Command</b><span>A state built to rule cheaply and without consent, organizing politics by community.</span></a></li>
+          <li><a href="#on-founding"><b>Capture</b><span>A party captures the state in India, the army and bureaucracy in Pakistan; Bangladesh never settles who.</span></a></li>
+          <li><a href="#hypotheses"><b>Bargain</b><span>Today's paths turn on who pays, whether the army holds together, the courts, and the young.</span></a></li>
+        </ol>
+        <nav class="bp-routes" id="routenav" aria-label="Routes through the chart"><span class="bp-rl">Five ways through the chart</span></nav>
+        <div class="bp-grid" id="bpgrid"></div>
+        <figcaption class="bp-foot">Each cell compresses decades into a line, so every one is contestable. The entries stand behind the chart; the small names in each cell open them directly.</figcaption>
+      </figure></div>
+      <div id="bppanel-narrow"></div>
+      <section class="glance" id="glance">
+        <h2>The Entries at a Glance</h2>
+        <p class="sub">Every entry in its part. Colour the tiles by any of the six answers. <span class="go">Tap a tile to go to the entry.</span></p>
+        <div class="map">
+          <div class="sorder" role="group" aria-label="Colour the tiles by"><span class="lab">Colour by</span><span id="cOrder" class="frow"></span></div>
+          <div id="rows"></div>
+          <div class="legend" id="legend"></div>
+          <p class="read" id="mapread"></p>
+        </div>
+      </section>
+    </article>
+
+    <article class="view" data-view="hypotheses" hidden>
+      <div class="eyebrow">Begin here</div>
+      <h1>Competing Hypotheses</h1>
+      <p class="sub">Fifteen claims about where the three states are going and why, grouped by the kind of explanation they offer. Each is set out with its mechanism, the evidence for and against, its nuances, a provisional verdict and the signposts that would change it. <span class="go">The verdicts are judgements made in December 2026; the signposts say what would revise them.</span></p>
+      <div class="legend" id="vlegend"></div>
+      <div class="hlist" id="hbox"></div>
+    </article>
+
+    <article class="view" data-view="futures" hidden>
+      <div class="eyebrow">Begin here</div>
+      <h1>Futures</h1>
+      <p class="sub">Scenarios for each state over the next ten to twenty-five years, with the signposts that would show each arriving. They follow from the hypotheses, and the likelihoods are judgements, not probabilities.</p>
+      <div class="prose" id="futbox"></div>
+    </article>
+
+    <div id="partviews"></div>
+    <div id="qviews"></div>
+    <div id="lviews"></div>
+    <div id="hviews"></div>
+
+    <article class="view" data-view="problems" hidden>
+      <div class="eyebrow">The research canvas</div>
+      <h1>Research Problems</h1>
+      <p class="sub">Questions the hypotheses open, with a suggested method. Each is a thesis, a paper or a project; together they are a programme for studying the region.</p>
+      <div class="rplist" id="rpbox"></div>
+    </article>
+    <article class="view" data-view="lenses" hidden>
+      <div class="eyebrow">The research canvas</div>
+      <h1>Theoretical Lenses</h1>
+      <div class="prose" style="margin-top:22px" id="lenstext"></div>
+    </article>
+    <article class="view" data-view="quarrels" hidden>
+      <div class="eyebrow">The research canvas</div>
+      <h1>The Recurring Quarrels</h1>
+      <div class="prose" style="margin-top:22px" id="quarreltext"></div>
+    </article>
+    <article class="view" data-view="unanswered" hidden>
+      <div class="eyebrow">The research canvas</div>
+      <h1>What Remains Unanswered</h1>
+      <div class="prose" style="margin-top:22px" id="unansweredtext"></div>
+    </article>
+    <article class="view" data-view="library" hidden>
+      <div class="eyebrow">The research canvas</div>
+      <h1>The Library</h1>
+      <p class="sub">The sources behind the atlas, graded for a reader starting out. <span class="tier e">essential</span> read first; <span class="tier d">desirable</span> the main works on each level and country; <span class="tier o">optional</span> theory, classics and specialist works. <span class="go">Items marked <span class="mk seen">seen</span> were consulted for this atlas; all others are cited from memory and must be checked before citing; <span class="mk v">to verify</span> carries a specific doubt.</span></p>
+      <div class="libtools"><label for="lq" hidden>Find a source</label><input id="lq" class="search" type="search" placeholder="Find an author, title or hypothesis (H3)" autocomplete="off"><span class="tierbar" id="tierbar"></span><span class="tcount" id="lcount"></span></div>
+      <div id="libbox"></div>
+    </article>
+    <article class="view" data-view="timeline" hidden>
+      <div class="eyebrow">The survey</div>
+      <h1>Timeline</h1>
+      <table class="tl" id="tltable"></table>
+    </article>
+    <article class="view" data-view="words" hidden>
+      <div class="eyebrow">The survey</div>
+      <h1>Key Words</h1>
+      <p class="sub">Terms that recur in the entries and hypotheses, with the original word where it differs.</p>
+      <div class="words" id="wordlist"></div>
+    </article>
+    <article class="view" data-view="readings" hidden>
+      <div class="eyebrow">The survey</div>
+      <h1>Your Readings</h1>
+      <p class="sub">Each entry ends with a reading under your name. The readings live in the file <code>readings.js</code> in the repository. When you edit one on this page, the change is saved only in this browser. <span class="go">To keep it for good, copy the file here and replace <code>readings.js</code> on GitHub.</span></p>
+      <div class="rform" id="rbox"></div>
+    </article>
+    <article class="view" data-view="about" hidden>
+      <div class="eyebrow">The survey</div>
+      <h1>About This Atlas</h1>
+      <div class="note" style="margin-top:22px" id="abouttext"></div>
+    </article>
+    <article class="view" data-view="text" id="v-text" hidden></article>
+  </main>
+</div>
+
+<script src="data/frame.js"></script>
+<script src="data/hypotheses.js"></script>
+<script src="data/library.js"></script>
+<script src="data/entries-1-raj.js"></script>
+<script src="data/entries-2-founding.js"></script>
+<script src="data/entries-3-india.js"></script>
+<script src="data/entries-4-pakistan.js"></script>
+<script src="data/entries-5-bangladesh.js"></script>
+<script src="data/entries-6-periphery.js"></script>
+<script src="data/chart.js"></script>
+<script src="readings.js"></script>
+<script>
+/* Siyāsat in the Subcontinent — the reader. Data comes from data/*.js and readings.js. */
+const PART=window.PARTS, PKEY=Object.keys(PART);
+const E=window.E.sort((a,b)=>PKEY.indexOf(a.t)-PKEY.indexOf(b.t)||a.yr-b.yr);
+const C=window.CODES, QS=window.QUESTIONS, QK=QS.map(q=>q[0]), QN={};QS.forEach(q=>QN[q[0]]=q);
+const LV=window.LEVELS, LK=LV.map(l=>l[0]), LN={};LV.forEach(l=>LN[l[0]]=l);
+const HYP=window.HYP, HBY={};HYP.forEach(h=>HBY[h.id]=h);
+const RP=window.RP, RBY={};RP.forEach(r=>RBY[r.id]=r);
+const VER=window.VERDICTS, FAM=window.FAMILIES, CTRY=window.COUNTRY, COLS=window.COLS;
+const SITE="Siyāsat in the Subcontinent";
+const nm=(q,k)=>C[q].names[k][0];
+
+/* Colours for every classification, from the palette */
+let css="";
+QK.forEach(q=>{const c=C[q];Object.entries(c.names).forEach(([k,v])=>{css+=`--${c.tok}-${k}:var(--c-${v[1]});`})});
+Object.entries(VER).forEach(([k,v])=>{css+=`--v-${k}:var(--c-${v[1]});`});
+document.getElementById("codecss").textContent=`:root{${css}}`;
+
+const slug=s=>s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"").replace(/[ʿʾ’']/g,"").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
+const wiki=t=>"https://en.wikipedia.org/w/index.php?title=Special:Search&go=Go&search="+encodeURIComponent(t);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const strip_=x=>String(x).replace(/<[^>]+>/g," ");
+const short=n=>(window.SHORT||{})[n]||n.split(/[,:]/)[0];
+const BY_SLUG={},BYN={};E.forEach(d=>{d.s=slug(d.n);BY_SLUG[d.s]=d;BYN[d.n]=d});
+const vtag=v=>`<span class="vtag" style="--c:var(--v-${v})">${VER[v][0]}</span>`;
+const hlink=id=>`<a href="#h-${id}" title="${esc(HBY[id].t)}">${id} · ${esc(HBY[id].t)}</a>`;
+
+/* Library links: entries and hypotheses name library items by a distinctive phrase */
+const LIB=window.LIB||[];
+LIB.forEach((it,i)=>{it.i=i;it.en=[];it.plain=strip_(it.t).toLowerCase()});
+const findLib=(k,where)=>{const kk=k.toLowerCase();const hit=LIB.find(it=>it.plain.includes(kk));if(!hit)console.warn("No library item for",k,"in",where);return hit};
+E.forEach(d=>{d.libi=[];(d.lib||[]).forEach(k=>{const hit=findLib(k,d.n);if(hit){d.libi.push(hit.i);hit.en.push(d.n)}})});
+HYP.forEach(h=>{h.libi=[];(h.lib||[]).forEach(k=>{const hit=findLib(k,h.id);if(hit&&!h.libi.includes(hit.i))h.libi.push(hit.i)});
+  LIB.forEach(it=>{if((it.hy||[]).includes(h.id)&&!h.libi.includes(it.i))h.libi.push(it.i)})});
+E.forEach(d=>(d.hy||[]).forEach(h=>{if(!HBY[h])console.warn("Unknown hypothesis",h,"in",d.n)}));
+Object.values(window.CELLS).forEach(r=>Object.values(r).forEach(c=>c.keys.forEach(k=>{if(!BYN[k])console.warn("cell key",k)})));
+
+const TITLES={question:"The Governing Question",big:"The Big Picture",hypotheses:"Competing Hypotheses",futures:"Futures",problems:"Research Problems",lenses:"Theoretical Lenses",quarrels:"The Recurring Quarrels",unanswered:"What Remains Unanswered",library:"The Library",timeline:"Timeline",words:"Key Words",readings:"Your Readings",about:"About This Atlas"};
+PKEY.forEach(t=>TITLES["on-"+t]=PART[t][2]);
+QS.forEach(q=>TITLES["q-"+q[0]]=q[1]);
+LV.forEach(l=>TITLES["l-"+l[0]]=l[1]);
+HYP.forEach(h=>TITLES["h-"+h.id]=h.id+" · "+h.t);
+
+/* Linking names to encyclopedia searches */
+const TERMS=(window.TERMS||[]).map(t=>Array.isArray(t)?t:[t,t]);
+const TRE=TERMS.length?new RegExp("(^|[^\\p{L}])("+TERMS.map(t=>t[0].replace(/[.*+?^${}()|[\]\\]/g,"\\$&")).sort((a,b)=>b.length-a.length).join("|")+")(?![\\p{L}])","u"):null;
+function linkify(root){
+  if(!TRE)return;
+  const seen=new Set();
+  const walk=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.parentElement.closest("a,button,textarea,input,label,.mine,h1,h2,h3,h4,.eyebrow,.lab,.chip,.tag,.vtag")?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT});
+  const nodes=[];while(walk.nextNode())nodes.push(walk.currentNode);
+  nodes.forEach(node=>{
+    let txt=node.nodeValue,frag=null,guard=0;
+    while(guard++<30){const m=TRE.exec(txt);if(!m)break;
+      const term=m[2];const i=m.index+m[1].length;
+      frag=frag||document.createDocumentFragment();
+      if(seen.has(term)){frag.append(txt.slice(0,i+term.length));txt=txt.slice(i+term.length);continue}
+      seen.add(term);
+      frag.append(txt.slice(0,i));const a=document.createElement("a");a.className="gl";a.href=wiki(TERMS.find(t=>t[0]===term)[1]);a.target="_blank";a.rel="noopener";a.textContent=term;frag.append(a);txt=txt.slice(i+term.length)}
+    if(frag){frag.append(txt);node.replaceWith(frag)}
+  });
+}
+
+/* Readings: base text from readings.js, local edits on top */
+const BASE=Object.assign({},window.READINGS||{});
+const AUTHOR=(window.READINGS_AUTHOR||"").trim();
+let NAME=AUTHOR;try{const v=localStorage.getItem("siyasatName");if(v!==null)NAME=v}catch(_){}
+const poss=n=>n?(/s$/i.test(n)?n+"’":n+"’s")+" Reading":"My Reading";
+let LOCAL={};try{LOCAL=JSON.parse(localStorage.getItem("siyasatReadings")||"{}")||{}}catch(_){LOCAL={}}
+const cur=n=>(n in LOCAL)?LOCAL[n]:(BASE[n]||"");
+const isLocal=n=>(n in LOCAL)&&LOCAL[n]!==(BASE[n]||"");
+function saveLocal(){try{localStorage.setItem("siyasatReadings",JSON.stringify(LOCAL))}catch(_){}}
+let editing=false;
+
+/* Arrangement of the entries */
+const ARR=[["part","Part"],["year","Date"],["country","Country"],["level","Level"],...QK.map((q,i)=>[q,(i+1)+" · "+QN[q][1]]),["hyp","Hypothesis"]];
+const ARRK=ARR.map(a=>a[0]);
+document.getElementById("arrsel").innerHTML=ARR.map(([k,l])=>`<option value="${k}">${l}</option>`).join("");
+let arr="part";try{arr=localStorage.getItem("siyasatArr")||"part"}catch(_){}
+if(!ARRK.includes(arr))arr="part";
+let query="";
+const byYear=(a,b)=>a.yr-b.yr||a.n.localeCompare(b.n);
+function groups(){
+  if(arr==="part")return PKEY.map(t=>({k:t,label:PART[t][0],items:E.filter(d=>d.t===t)}));
+  if(arr==="year"){const dec=[["to 1946",-1e9,1947],["1947–1969",1947,1970],["1970–1989",1970,1990],["1990–2009",1990,2010],["2010 to now",2010,1e9]];
+    return dec.map(([l,a,b])=>({k:l,label:l,items:E.filter(d=>d.yr>=a&&d.yr<b).sort(byYear)}))}
+  if(arr==="country")return Object.keys(CTRY).map(k=>({k,label:CTRY[k],items:E.filter(d=>d.c===k).sort(byYear)}));
+  if(arr==="level")return LK.map(k=>({k,label:LN[k][1],items:E.filter(d=>d.lv===k).sort(byYear)}));
+  if(arr==="hyp")return HYP.map(h=>({k:h.id,label:h.id+" · "+h.t,items:E.filter(d=>(d.hy||[]).includes(h.id)).sort(byYear)}));
+  const c=C[arr];return Object.keys(c.names).map(k=>({k,label:c.label+": "+nm(arr,k),items:E.filter(d=>d[c.key]===k)}));
+}
+const ordered=()=>groups().flatMap(g=>g.items.map(d=>({d,g})));
+const FIELD={power:"pwt",warrant:"wat",fisc:"fit",periphery:"pet",check:"cht",fate:"fat"};
+const hay=d=>strip_([d.n,d.by,d.d,d.read,d.ed,d.w,d.a,...QK.map(q=>d[FIELD[q]]),d.o,d.v||"",PART[d.t][0],CTRY[d.c],LN[d.lv][1],...QK.map(q=>nm(q,d[C[q].key])),(d.hy||[]).join(" "),cur(d.n)].join(" ")).toLowerCase();
+const dot=d=>`style="--c:var(--p-${d.pw})"`;
+
+function drawList(){
+  document.getElementById("arrsel").value=arr;
+  const q=query.trim().toLowerCase();
+  const seen=new Set();
+  const html=groups().map(g=>{
+    const items=q?g.items.filter(d=>hay(d).includes(q)):g.items;
+    items.forEach(d=>seen.add(d.n));
+    if(!items.length)return "";
+    const essay=!q&&arr==="part"?`<a class="it essay plain" href="#on-${g.k}">On the period</a>`:!q&&arr==="level"?`<a class="it essay plain" href="#l-${g.k}">The comparison</a>`:!q&&arr==="hyp"?`<a class="it essay plain" href="#h-${g.k}">The hypothesis</a>`:"";
+    return `<div class="gh"><span>${esc(g.label)}</span><span>${items.length}</span></div>${essay}${items.map(d=>`<a class="it" href="#${d.s}"><i ${dot(d)}></i><span>${esc(d.n)}</span></a>`).join("")}`;
+  }).join("");
+  document.getElementById("tlist").innerHTML=html||`<p class="nohit">No entry matches “${esc(query)}”.</p>`;
+  document.getElementById("tcount").innerHTML=q?`${seen.size} of ${E.length} entries match`:`${E.length} entries. Dots mark <a href="#q-power">who held power</a>.${arr==="hyp"?" An entry bearing on several hypotheses appears under each.":""}`;
+  document.getElementById("qclear").hidden=!q;
+  markCurrent(false);
+}
+
+/* Side navigation for levels and questions */
+document.getElementById("levelnav").insertAdjacentHTML("beforeend",LV.map((l,i)=>`<a class="it num" href="#l-${l[0]}"><i>${i+1}</i><span>${l[1]}</span></a>`).join(""));
+document.getElementById("qnav").insertAdjacentHTML("beforeend",QS.map((q,i)=>`<a class="it num" href="#q-${q[0]}"><i>${i+1}</i><span>${q[1]}</span></a>`).join(""));
+document.getElementById("fivebox").innerHTML=QS.map((q,i)=>`<div><b><span>${i+1}</span>${q[1]}</b><div><p class="fq"><a href="#q-${q[0]}">${q[2]}</a></p><p>${q[3]}</p></div></div>`).join("");
+
+/* Views */
+let VIEW="question";
+function markCurrent(scroll){
+  let cur_=null;
+  document.querySelectorAll(".side a.it").forEach(a=>{const on=a.getAttribute("href")==="#"+VIEW;if(on&&!cur_){a.setAttribute("aria-current","page");cur_=a}else a.removeAttribute("aria-current")});
+  if(scroll&&cur_){const s=document.getElementById("side");const r=cur_.getBoundingClientRect(),sr=s.getBoundingClientRect();if(r.top<sr.top+60||r.bottom>sr.bottom-20)cur_.scrollIntoView({block:"center"})}
+}
+const pill=(q,d)=>{const c=C[q];const k=d[c.key];return `<span class="pill" style="color:var(--${c.tok}-${k})"><span class="pk">${c.short}</span>${nm(q,k)}</span>`};
+const mk=it=>(it.m==="seen"?`<span class="mk seen">seen</span>`:"")+(it.v?`<span class="mk v">to verify</span>`:"");
+const tierTag=it=>`<span class="tier ${it.tier}">${window.TIERS[it.tier]}</span>`;
+const libLine=it=>`${it.t}${it.n?` <a href="${esc(it.n)}" target="_blank" rel="noopener">link</a>`:""}${tierTag(it)}${mk(it)}`;
+function textView(d){
+  const list=ordered();let i=list.findIndex(x=>x.d===d);if(i<0)i=0;
+  const g=list[i].g;const inG=g.items.indexOf(d)+1;
+  const prev=list[i-1],next=list[i+1];
+  const hy=(d.hy||[]).map(h=>hlink(h)).join("");
+  const libs=d.libi.length?`<dt>In the library</dt><dd class="lib"><ul>${d.libi.map(j=>`<li>${libLine(LIB[j])}</li>`).join("")}</ul></dd>`:"";
+  const dt=(q,label)=>`<dt><a href="#q-${q}"><span class="n">${QK.indexOf(q)+1}</span> · ${label}</a></dt>`;
+  return `
+    <div class="crumb"><a href="#on-${d.t}">${PART[d.t][0]}</a><a href="#l-${d.lv}">${LN[d.lv][1]}</a><span>${CTRY[d.c]}</span><span>${d.d}</span><span>${arr==="part"?`${inG} of ${g.items.length} in this part`:`${esc(g.label)} · ${inG} of ${g.items.length}`}</span></div>
+    <h1><a href="${wiki(d.wk||d.n)}" target="_blank" rel="noopener" title="Look this up" style="text-decoration-color:var(--rule)">${d.n}</a></h1>
+    <p class="by">${d.by}</p>
+    <div class="pills">${QK.map(q=>pill(q,d)).join("")}</div>
+    <div class="rd"><p><b>Read</b>${d.read}</p><p><b>Begin with</b>${d.ed}</p></div>
+    <dl>
+      <dt>The setting</dt><dd>${d.w}</dd>
+      <dt>What it did</dt><dd class="person">${d.a}</dd>
+      ${QK.map(q=>dt(q,QN[q][1])+`<dd>${d[FIELD[q]]}</dd>`).join("")}
+      <dt>Objection</dt><dd class="obj">${d.o}</dd>
+      ${hy?`<dt>Bears on</dt><dd><div class="hy">${hy}</div></dd>`:""}
+      ${libs}
+      ${d.v?`<dt>To verify</dt><dd class="ver">${d.v}</dd>`:""}
+    </dl>
+    <div id="mine">${mineHTML(d.n)}</div>
+    <nav class="pager" aria-label="Previous and next entry">
+      ${prev?`<a class="prev" href="#${prev.d.s}"><span>← Previous</span><b>${prev.d.n}</b></a>`:""}
+      ${next?`<a class="next" href="#${next.d.s}"><span>Next →</span><b>${next.d.n}</b></a>`:""}
+    </nav>`;
+}
+function mineHTML(n){
+  const t=cur(n);
+  if(editing)return `<div class="mine"><div class="hd"><b>${esc(poss(NAME))}</b></div>
+    <label for="rdtxt" hidden>${esc(poss(NAME))} of ${esc(n)}</label>
+    <textarea id="rdtxt">${esc(t)}</textarea>
+    <div class="btns"><button class="btn pri" data-act="save">Save</button><button class="btn" data-act="cancel">Cancel</button><span class="hint">A blank line starts a new paragraph.</span></div></div>`;
+  const paras=t.trim()?t.trim().split(/\n\s*\n/).map(p=>`<p>${esc(p)}</p>`).join(""):"<p>No reading yet.</p>";
+  return `<div class="mine"><div class="hd"><b>${esc(poss(NAME))}</b>${isLocal(n)?`<span class="local">edited on this device</span>`:""}</div>
+    <div class="txt${t.trim()?"":" empty"}">${paras}</div>
+    <div class="btns"><button class="btn" data-act="edit">${t.trim()?"Edit":"Write a reading"}</button>${isLocal(n)?`<button class="btn" data-act="revert">Revert to file</button><span class="hint go">Saved in this browser only. <a href="#readings">Copy readings.js</a> to keep it.</span>`:""}</div></div>`;
+}
+function wireMine(n){
+  const box=document.getElementById("mine");
+  box.querySelectorAll(".btn").forEach(b=>b.onclick=()=>{
+    const a=b.dataset.act;
+    if(a==="edit")editing=true;
+    if(a==="cancel")editing=false;
+    if(a==="save"){const v=document.getElementById("rdtxt").value;if(v===(BASE[n]||""))delete LOCAL[n];else LOCAL[n]=v;saveLocal();editing=false}
+    if(a==="revert"){delete LOCAL[n];saveLocal()}
+    box.innerHTML=mineHTML(n);wireMine(n);
+    if(a==="edit")document.getElementById("rdtxt")?.focus();
+  });
+}
+
+function show(id,{scroll=true}={}){
+  let sub=null;
+  if(/^(cell|route)-/.test(id)||id==="glance"){sub=id;id="big"}
+  if(!(id in BY_SLUG)&&!document.querySelector(`.view[data-view="${CSS.escape(id)}"]`))id="question";
+  VIEW=id;editing=false;
+  document.body.classList.toggle("wide",id==="big");
+  document.querySelectorAll(".view").forEach(v=>v.hidden=true);
+  let title;
+  if(id in BY_SLUG){
+    const d=BY_SLUG[id];const v=document.getElementById("v-text");
+    v.innerHTML=textView(d);v.hidden=false;wireMine(d.n);
+    v.querySelectorAll("dl>dd:not(.lib):not(.ver), .by").forEach(el=>linkify(el));
+    title=d.n;
+  }else{
+    const v=document.querySelector(`.view[data-view="${id}"]`);v.hidden=false;
+    if(id==="readings")drawReadings();
+    if(id==="big")openBig(sub||"");
+    if(id==="library")drawLib();
+    title=TITLES[id];
+  }
+  document.getElementById("where").textContent=title;
+  document.title=(id==="question"?"":title+" · ")+SITE;
+  closeMenu();markCurrent(true);
+  if(sub==="glance"){document.getElementById("glance").scrollIntoView();}
+  else if(sub){const p=document.getElementById("bppanel");if(p){const r=p.getBoundingClientRect();if(r.top<70||r.top>innerHeight*0.6)window.scrollTo({top:scrollY+r.top-(narrow()?70:120),behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth"})}}
+  else if(scroll)window.scrollTo(0,0);
+}
+function route(){show(decodeURIComponent(location.hash.slice(1))||"question")}
+window.addEventListener("hashchange",route);
+
+/* Part essays */
+document.getElementById("partviews").outerHTML=PKEY.map((t,i)=>`<article class="view" data-view="on-${t}" hidden>
+  <div class="eyebrow">Part ${i+1} of ${PKEY.length} · ${PART[t][1]}</div>
+  <h1>${PART[t][2]}</h1>
+  <div class="prose" style="margin-top:22px">${PART[t][3]}</div>
+  <div class="listin"><span class="lab">Entries in this part</span><ul>${E.filter(d=>d.t===t).map(d=>`<li><i ${dot(d)}></i><div><a href="#${d.s}">${d.n}</a> <span>${CTRY[d.c]} · ${d.d}</span></div></li>`).join("")}</ul></div>
+  <nav class="pager" aria-label="Previous and next part">${i>0?`<a class="prev" href="#on-${PKEY[i-1]}"><span>← Part ${i}</span><b>${PART[PKEY[i-1]][0]}</b></a>`:""}${i<PKEY.length-1?`<a class="next" href="#on-${PKEY[i+1]}"><span>Part ${i+2} →</span><b>${PART[PKEY[i+1]][0]}</b></a>`:""}</nav>
+</article>`).join("");
+
+/* Question pages */
+const first=t=>{t=String(t);const m=t.match(/^.*?[a-z0-9)’”>]\.(?=\s+[A-Z‘<])/s);return m?m[0]:t};
+const tag=(q,d)=>{const c=C[q];const k=d[c.key];return `<span class="tag" style="color:var(--${c.tok}-${k})">${nm(q,k)}</span>`};
+const ANS={};QK.forEach(q=>ANS[q]=d=>tag(q,d)+first(d[FIELD[q]]));
+document.getElementById("qviews").outerHTML=QS.map(([k,label,qq,sub,prose],i)=>`<article class="view" data-view="q-${k}" hidden>
+  <div class="eyebrow">Question ${i+1} of ${QS.length}</div>
+  <h1>${label}</h1>
+  <p class="qq">${qq}</p>
+  <p class="sub">${sub}</p>
+  <div class="prose">${prose}</div>
+  <div class="qtable" data-q="${k}">${PKEY.map(t=>`<div class="qh">${PART[t][0]}</div>`+E.filter(d=>d.t===t).map(d=>`<div class="qr"><a href="#${d.s}">${d.n}</a><div>${ANS[k](d)}</div></div>`).join("")).join("")}</div>
+  <nav class="pager" aria-label="Previous and next question">${i>0?`<a class="prev" href="#q-${QK[i-1]}"><span>← Question ${i}</span><b>${QN[QK[i-1]][1]}</b></a>`:""}${i<QK.length-1?`<a class="next" href="#q-${QK[i+1]}"><span>Question ${i+2} →</span><b>${QN[QK[i+1]][1]}</b></a>`:""}</nav>
+</article>`).join("");
+
+/* Level pages: the comparison essay, the four cells, and the entries by country */
+const CELLS=window.CELLS, ROUTES=window.ROUTES;
+document.getElementById("lviews").outerHTML=LV.map(([k,label,qq,sub,prose],i)=>`<article class="view" data-view="l-${k}" hidden>
+  <div class="eyebrow">Level ${i+1} of ${LV.length}</div>
+  <h1>${label}</h1>
+  <p class="qq">${qq}</p>
+  <p class="sub">${sub}</p>
+  <div class="prose">${prose}</div>
+  <table class="sc"><thead><tr><th></th><th>In a line</th></tr></thead><tbody>${COLS.map(c=>`<tr><td><a href="#cell-${k}-${c}">${CTRY[c]}</a></td><td>${CELLS[k][c].s}</td></tr>`).join("")}</tbody></table>
+  <div class="qtable lvtable">${COLS.map(c=>{const it=E.filter(d=>d.lv===k&&d.c===c).sort(byYear);return it.length?`<div class="qh">${CTRY[c]}</div>`+it.map(d=>`<div class="qr"><a href="#${d.s}">${d.n}</a><div><span class="ctry">${d.d}</span>${first(d.a)}</div></div>`).join(""):""}).join("")}</div>
+  <nav class="pager" aria-label="Previous and next level">${i>0?`<a class="prev" href="#l-${LK[i-1]}"><span>← Level ${i}</span><b>${LN[LK[i-1]][1]}</b></a>`:""}${i<LK.length-1?`<a class="next" href="#l-${LK[i+1]}"><span>Level ${i+2} →</span><b>${LN[LK[i+1]][1]}</b></a>`:""}</nav>
+</article>`).join("");
+
+/* Hypotheses */
+const famOrder=Object.keys(FAM);
+document.getElementById("vlegend").innerHTML=Object.keys(VER).map(v=>`<span>${vtag(v)}</span>`).join("");
+document.getElementById("hbox").innerHTML=famOrder.map(f=>{const hs=HYP.filter(h=>h.fam===f);if(!hs.length)return "";
+  return `<div class="hfam">${FAM[f]}</div>`+hs.map(h=>`<div class="hrow"><span class="hn">${h.id}</span><div><a class="ht" href="#h-${h.id}">${h.t}</a><p>${first(h.claim)}</p></div><div class="vcol">${vtag(h.verdict)}<div class="hz">${h.hz}</div></div></div>`).join("")}).join("");
+const libByTier=ids=>["e","d","o"].map(t=>{const its=ids.map(j=>LIB[j]).filter(it=>it.tier===t);return its.length?`<p class="lab" style="margin-top:6px">${window.TIERS[t]}</p><ul style="margin:0;padding-left:18px;display:grid;gap:3px">${its.map(it=>`<li>${libLine(it)}</li>`).join("")}</ul>`:""}).join("");
+document.getElementById("hviews").outerHTML=HYP.map((h,i)=>{const ents=E.filter(d=>(d.hy||[]).includes(h.id)).sort(byYear);
+  return `<article class="view" data-view="h-${h.id}" hidden>
+  <div class="eyebrow">Hypothesis ${i+1} of ${HYP.length} · ${FAM[h.fam]}</div>
+  <h1>${h.id} · ${h.t}</h1>
+  <div style="display:flex;gap:12px;align-items:center;margin-top:12px">${vtag(h.verdict)}<span class="lab">Horizon: ${h.hz}</span></div>
+  <p class="claim">${h.claim}</p>
+  <div class="hsec"><h3>Mechanism</h3><p>${h.mech}</p></div>
+  <div class="hsec"><h3>Evidence for</h3><p>${h.forv}</p></div>
+  <div class="hsec"><h3>Evidence against</h3><p class="obj" style="color:var(--obj)">${h.against}</p></div>
+  <div class="hsec"><h3>Nuance and verdict</h3><p>${h.nuance}</p></div>
+  <div class="hsec"><h3>Signposts to watch</h3><ul class="sign">${h.sign.map(s=>`<li>${s}</li>`).join("")}</ul></div>
+  <div class="hsec"><h3>Research problems it opens</h3><ul class="sign">${h.rp.map(r=>`<li><a href="#problems">${r}</a> · ${RBY[r].t}: ${RBY[r].q}</li>`).join("")}</ul></div>
+  <div class="hsec"><h3>Readings</h3>${libByTier(h.libi)}</div>
+  ${ents.length?`<div class="listin"><span class="lab">Entries that bear on it</span><ul>${ents.map(d=>`<li><i ${dot(d)}></i><div><a href="#${d.s}">${d.n}</a> <span>${CTRY[d.c]} · ${d.d}</span></div></li>`).join("")}</ul></div>`:""}
+  <nav class="pager" aria-label="Previous and next hypothesis">${i>0?`<a class="prev" href="#h-${HYP[i-1].id}"><span>← ${HYP[i-1].id}</span><b>${HYP[i-1].t}</b></a>`:""}${i<HYP.length-1?`<a class="next" href="#h-${HYP[i+1].id}"><span>${HYP[i+1].id} →</span><b>${HYP[i+1].t}</b></a>`:""}</nav>
+</article>`}).join("");
+
+/* Futures */
+document.getElementById("futbox").innerHTML=["india","pakistan","bangladesh"].map(k=>{const s=window.SCEN[k];
+  return `<h3>${CTRY[k]}</h3><p>${s.lead}</p><table class="sc"><thead><tr><th>Scenario</th><th>What it looks like</th><th>Signposts</th><th>Judgement</th></tr></thead><tbody>${s.rows.map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td><td>${r[2]}</td><td>${vtag(r[3])}</td></tr>`).join("")}</tbody></table>`}).join("")+
+  `<h3>The regional variable</h3><p>India–Pakistan hostility keeps military budgets high and civilian space narrow, and gives Pakistan's army its central warrant. Even modest normalization would be one of the strongest forces for civilian rule in Pakistan (<a href="#h-H12">H12</a>). The May 2025 conflict and the suspension of the Indus Waters Treaty moved the region the other way, and water may become the next great source of hostility (<a href="#h-H15">H15</a>).</p>`;
+
+/* Research problems */
+document.getElementById("rpbox").innerHTML=RP.map(r=>`<div class="rprow" id="rp-${r.id}"><span class="rn">${r.id}</span><div><b>${r.t}</b><p>${r.q}</p><p class="m">Method: ${r.m}</p><div class="hy" style="margin-top:6px">${r.hy.map(h=>hlink(h)).join("")}</div></div></div>`).join("");
+
+document.getElementById("lenstext").innerHTML=window.LENSES;
+document.getElementById("quarreltext").innerHTML=window.QUARRELS;
+document.getElementById("unansweredtext").innerHTML=window.UNANSWERED;
+document.getElementById("abouttext").innerHTML=window.ABOUT;
+document.getElementById("tltable").innerHTML=window.TIMELINE.map(([y,e])=>`<tr><td>${y}</td><td>${e}</td></tr>`).join("");
+document.getElementById("ecount").textContent=E.length;
+
+/* The big picture as a switchboard */
+let CELL=null,RT=null;
+document.getElementById("routenav").insertAdjacentHTML("beforeend",ROUTES.map(r=>`<a href="#route-${r.id}-1" data-route="${r.id}"><b>${r.title}</b><span>${r.sub} ${r.steps.length} steps</span></a>`).join(""));
+function drawGrid(){
+  const g=document.getElementById("bpgrid");if(!g)return;
+  const route=RT?ROUTES.find(r=>r.id===RT.id):null;
+  const stepOf=(l,c)=>route?route.steps.findIndex(x=>x[0]===l&&x[1]===c)+1:0;
+  let h=`<div class="bp-c bp-corner"><span>The seven levels</span><span>The four states</span></div>`;
+  COLS.forEach(c=>{if(c==="india")h+=`<div class="bp-sp h" aria-hidden="true"><span>1947</span></div>`;
+    h+=`<div class="bp-c bp-th${c==="raj"?" bp-mod":""}"><a href="#on-${c==="raj"?"raj":c}" title="Read the part"><b>${CTRY[c]}</b><span>${c==="raj"?"The inheritance":"Since 1947"}</span><em>${E.filter(d=>d.c===c).length} entries</em></a></div>`});
+  LK.forEach(l=>{
+    h+=`<div class="bp-c bp-rh"><a href="#l-${l}" title="Read the comparison at this level"><span class="bp-n">${LK.indexOf(l)+1}</span><b>${LN[l][1].replace(/^The /,"")}</b><span>${LN[l][2]}</span></a></div>`;
+    COLS.forEach(c=>{const cell=CELLS[l][c];const n=stepOf(l,c);const on=CELL&&CELL[0]===l&&CELL[1]===c;
+      if(c==="india")h+=`<div class="bp-sp" aria-hidden="true"></div>`;
+      h+=`<div class="bp-c bp-td${c==="raj"?" bp-mod":""}${on?" on":""}${route&&!n?" dim":""}" data-l="${l}" data-c="${c}">${n?`<span class="st">${n}</span>`:""}<button class="cs" type="button" aria-label="${LN[l][1]} in ${CTRY[c]}: open">${cell.s}</button><span class="ks">${cell.keys.map(k=>BYN[k]?`<a href="#${BYN[k].s}">${esc(short(k))}</a>`:"").join("")}</span></div>`;
+    });
+    if(CELL&&CELL[0]===l&&!narrow())h+=`<div class="bp-panel" id="bppanel">${panelHTML(CELL[0],CELL[1])}</div>`;
+  });
+  g.innerHTML=h;
+  g.querySelectorAll(".bp-td").forEach(el=>{el.addEventListener("click",e=>{if(e.target.closest(".ks a"))return;const l=el.dataset.l,c=el.dataset.c;
+    location.hash=(CELL&&CELL[0]===l&&CELL[1]===c&&!RT)?"big":`cell-${l}-${c}`})});
+  const nb=document.getElementById("bppanel-narrow");nb.innerHTML=CELL&&narrow()?`<div class="bp-panel" id="bppanel">${panelHTML(CELL[0],CELL[1])}</div>`:"";
+  document.querySelectorAll(".bp-routes a").forEach(a=>a.setAttribute("aria-current",String(!!RT&&a.dataset.route===RT.id)));
+  const p=document.getElementById("bppanel");if(p)p.querySelectorAll(".story,.rstep").forEach(el=>linkify(el));
+}
+const narrow=()=>matchMedia("(max-width:900px)").matches;
+function panelHTML(l,c){
+  const cell=CELLS[l][c];const li=LK.indexOf(l),ci=COLS.indexOf(c);
+  const ents=E.filter(d=>d.c===c&&d.lv===l);const keys=new Set(cell.keys);
+  const order=[...cell.keys.map(k=>BYN[k]).filter(Boolean),...ents.filter(d=>!keys.has(d.n))];
+  let top="";
+  if(RT){const r=ROUTES.find(x=>x.id===RT.id);const st=r.steps[RT.n-1];
+    top=`<div class="rt">${r.title} · step ${RT.n} of ${r.steps.length}</div><p class="rstep">${st[2]}</p>`;}
+  const cellLink=(ll,cc,label)=>`<a href="#cell-${ll}-${cc}">${label}</a>`;
+  let nav;
+  if(RT){const r=ROUTES.find(x=>x.id===RT.id);
+    nav=`<div class="grp">${RT.n>1?`<a href="#route-${r.id}-${RT.n-1}">← Step ${RT.n-1}</a>`:""}${RT.n<r.steps.length?`<a class="pri" href="#route-${r.id}-${RT.n+1}">Step ${RT.n+1} →</a>`:`<a class="pri" href="#big">End of route</a>`}</div><div class="grp"><a href="#cell-${l}-${c}">Leave the route</a></div>`;
+  }else{
+    nav=`<div class="grp">${ci>0?cellLink(l,COLS[ci-1],"← "+CTRY[COLS[ci-1]]):""}${ci<COLS.length-1?cellLink(l,COLS[ci+1],CTRY[COLS[ci+1]]+" →"):""}</div><div class="grp">${li>0?cellLink(LK[li-1],c,"↑ "+LN[LK[li-1]][1]):""}${li<LK.length-1?cellLink(LK[li+1],c,"↓ "+LN[LK[li+1]][1]):""}<a href="#big">Close</a></div>`;
+  }
+  return `${top}<div class="pe"><a href="#l-${l}">${li+1} · ${LN[l][1]}</a><span>${CTRY[c]}</span></div>
+    <h3>${cell.s}</h3>
+    <p class="story">${cell.story}</p>
+    <span class="lt">The entries, key entries first</span>
+    <ul>${order.map(d=>`<li class="${keys.has(d.n)?"key":""}"><a href="#${d.s}">${d.n}</a><div><span class="tag" style="color:var(--p-${d.pw})">${nm("power",d.pw)}</span>${first(d.a)}</div></li>`).join("")}</ul>
+    <div class="bp-nav">${nav}</div>
+    <div class="bp-nav"><div class="grp"><a href="#l-${l}">The full comparison: ${LN[l][1]} →</a></div></div>`;
+}
+function openBig(id){
+  CELL=null;RT=null;
+  let m=id.match(/^cell-([a-z]+)-([a-z]+)$/);
+  if(m&&CELLS[m[1]]&&CELLS[m[1]][m[2]])CELL=[m[1],m[2]];
+  m=id.match(/^route-([a-z]+)-(\d+)$/);
+  if(m){const r=ROUTES.find(x=>x.id===m[1]);const n=Math.max(1,Math.min(r?r.steps.length:1,+m[2]));if(r){RT={id:r.id,n};CELL=[r.steps[n-1][0],r.steps[n-1][1]]}}
+  drawGrid();
+}
+let lastNarrow=narrow();
+window.addEventListener("resize",()=>{if(narrow()!==lastNarrow){lastNarrow=narrow();if(VIEW==="big")drawGrid()}});
+
+/* The entries at a glance */
+let colourBy="power";
+try{colourBy=localStorage.getItem("siyasatColour")||"power"}catch(_){}
+if(!QK.includes(colourBy))colourBy="power";
+function countRead(q){
+  const c=C[q];const by=k=>E.filter(d=>d.c===k);
+  const cnt=(a,k)=>a.filter(d=>d[c.key]===k).length;
+  const cs=["raj","india","pakistan","bangladesh"];
+  const rows=Object.keys(c.names).map(k=>`<tr><td><i style="background:var(--${c.tok}-${k});display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px"></i>${nm(q,k)}</td>${cs.map(x=>`<td>${cnt(by(x),k)}</td>`).join("")}</tr>`).join("");
+  return `<table class="cnt"><thead><tr><th></th>${cs.map(x=>`<th>${CTRY[x]} (${by(x).length})</th>`).join("")}</tr></thead><tbody>${rows}</tbody></table>`;
+}
+function drawMap(){
+  const co=document.getElementById("cOrder");co.innerHTML="";
+  QK.forEach((k,i)=>{const c=document.createElement("button");c.className="chip";c.textContent=(i+1)+" · "+QN[k][1];c.setAttribute("aria-pressed",String(colourBy===k));
+    c.onclick=()=>{colourBy=k;try{localStorage.setItem("siyasatColour",k)}catch(_){};drawMap()};co.appendChild(c)});
+  const c=C[colourBy];
+  document.getElementById("rows").innerHTML=PKEY.map(t=>`<div class="mrow"><div class="tl">${PART[t][0]}</div><div class="tiles">${E.filter(d=>d.t===t).map(d=>`<a class="tile" style="--c:var(--${c.tok}-${d[c.key]})" href="#${d.s}" title="${esc(d.n)}: ${esc(nm(colourBy,d[c.key]))}">${esc(short(d.n))}</a>`).join("")}</div></div>`).join("");
+  document.getElementById("legend").innerHTML=Object.keys(c.names).map(k=>`<span><i style="background:var(--${c.tok}-${k})"></i>${nm(colourBy,k)}</span>`).join("");
+  document.getElementById("mapread").innerHTML=(window.MAPREAD[colourBy]||"")+countRead(colourBy);
+}
+drawMap();
+
+/* The library */
+let lq="",ltier="";
+function drawLib(){
+  const q=lq.trim().toLowerCase();
+  const isH=/^h\d+$/.test(q);
+  const match=it=>(!ltier||it.tier===ltier)&&(!q||(isH?(it.hy||[]).map(x=>x.toLowerCase()).includes(q):(it.plain+" "+it.en.join(" ")+" "+(it.hy||[]).join(" ")).toLowerCase().includes(q)));
+  let n=0;
+  const html=window.LIB_SECTIONS.map(([s,title])=>{
+    const items=LIB.filter(it=>it.s===s&&match(it)).sort((a,b)=>"edo".indexOf(a.tier)-"edo".indexOf(b.tier));n+=items.length;if(!items.length)return "";
+    return `<section class="libsec"><h2>${s}. ${title}</h2>`+items.map(it=>`<div class="libitem"><div>${libLine(it)}</div><div class="meta">${(it.hy||[]).length?`<span>Bears on ${it.hy.map(h=>`<a href="#h-${h}" title="${esc(HBY[h].t)}">${h}</a>`).join(", ")}</span>`:""}${it.en.length?`<span>In this atlas: ${it.en.map(e=>`<a href="#${BYN[e].s}">${esc(short(e))}</a>`).join(", ")}</span>`:""}</div></div>`).join("")+`</section>`;
+  }).join("");
+  document.getElementById("libbox").innerHTML=html||`<p class="nohit">No source matches.</p>`;
+  document.getElementById("lcount").textContent=(q||ltier)?`${n} of ${LIB.length} sources`:`${LIB.length} sources`;
+  document.getElementById("tierbar").innerHTML=[["","All"],["e","Essential"],["d","Desirable"],["o","Optional"]].map(([k,l])=>`<button class="chip" data-t="${k}" aria-pressed="${ltier===k}">${l}</button>`).join("");
+  document.querySelectorAll("#tierbar .chip").forEach(b=>b.onclick=()=>{ltier=b.dataset.t;drawLib()});
+}
+const lqi=document.getElementById("lq");
+lqi.addEventListener("input",()=>{lq=lqi.value;drawLib()});
+
+/* Your readings page */
+function fileText(){
+  const bt=s=>"`"+String(s).replace(/\\/g,"\\\\").replace(/`/g,"\\`").replace(/\$\{/g,"\\${")+"`";
+  const lines=E.map(d=>`  ${JSON.stringify(d.n)}: ${bt(cur(d.n))},`).join("\n\n");
+  return `// READINGS: the one part of the atlas that is the reader's own opinion.\n// READINGS_AUTHOR is the name shown above each reading ("Bakhshi" shows as "Bakhshi’s Reading").\n// Edit the text between the backticks. A blank line starts a new paragraph.\n// Keep the entry names exactly as they are.\n\nwindow.READINGS_AUTHOR = ${bt(NAME)};\n\nwindow.READINGS = {\n${lines}\n};\n`;
+}
+let showFile=false,sure=false;
+function drawReadings(){
+  const edited=E.filter(d=>isLocal(d.n));
+  const k=edited.length+(NAME!==AUTHOR?1:0);
+  const filled=E.filter(d=>cur(d.n).trim()).length;
+  document.getElementById("rbox").innerHTML=`
+    <div class="row"><label for="rname" class="lab">Your name</label><input id="rname" class="search" style="flex:0 1 240px" value="${esc(NAME)}" placeholder="Your name" autocomplete="off"></div>
+    <p>${filled} of ${E.length} entries have a reading. ${k?`You have changed ${edited.length===1?"one reading":edited.length+" readings"}${NAME!==AUTHOR?(edited.length?" and your name":"your name"):""} in this browser. To keep the changes, copy the file and replace <code>readings.js</code> in the repository.`:`Nothing has been changed in this browser. The readings shown come from <code>readings.js</code> in the repository.`}</p>
+    ${edited.length?`<ul>${edited.map(d=>`<li><a href="#${d.s}">${d.n}</a></li>`).join("")}</ul>`:""}
+    <div class="btns"><button class="btn pri" id="cpy">Copy readings.js</button>${k?`<button class="btn" id="dsc">${sure?"Click again to discard":"Discard changes in this browser"}</button>`:""}</div>
+    ${showFile?`<textarea id="filetxt" readonly aria-label="readings.js contents">${esc(fileText())}</textarea>`:""}`;
+  document.getElementById("cpy").onclick=e=>{
+    const txt=fileText(),btn=e.currentTarget;
+    const fallback=()=>{showFile=true;drawReadings();const ta=document.getElementById("filetxt");ta.focus();ta.select()};
+    try{navigator.clipboard.writeText(txt).then(()=>{btn.textContent="Copied";setTimeout(()=>{btn.textContent="Copy readings.js"},1600)},fallback)}catch(_){fallback()}
+  };
+  const d=document.getElementById("dsc");if(d)d.onclick=()=>{if(sure){LOCAL={};saveLocal();NAME=AUTHOR;try{localStorage.removeItem("siyasatName")}catch(_){};sure=false}else sure=true;drawReadings()};
+  const rn=document.getElementById("rname");rn.onchange=()=>{NAME=rn.value.trim();try{if(NAME===AUTHOR)localStorage.removeItem("siyasatName");else localStorage.setItem("siyasatName",NAME)}catch(_){};drawReadings()};
+  rn.onkeydown=e=>{if(e.key==="Enter")rn.blur()};
+}
+
+/* Words */
+document.getElementById("wordlist").innerHTML=window.WORDS.map(([w,s,o,def,lang])=>`<div class="word"><h4>${w}${s?`<span class="s"${lang?` lang="${lang}"`:""}>${s}</span>`:""}<span class="o">${o}</span></h4><p>${def}</p></div>`).join("");
+document.querySelectorAll(".view .prose p, .qtable .qr>div, .hsec p").forEach(el=>linkify(el));
+
+/* Controls */
+document.getElementById("arrsel").onchange=e=>{arr=e.target.value;try{localStorage.setItem("siyasatArr",arr)}catch(_){};drawList();if(VIEW in BY_SLUG)show(VIEW,{scroll:false})};
+const qi=document.getElementById("q");
+qi.addEventListener("input",()=>{query=qi.value;drawList()});
+qi.addEventListener("keydown",e=>{if(e.key==="Enter"){const f=document.querySelector("#tlist a.it:not(.essay)");if(f)location.hash=f.getAttribute("href")}if(e.key==="Escape"){qi.value="";query="";drawList()}});
+document.getElementById("qclear").onclick=()=>{qi.value="";query="";drawList();qi.focus()};
+const menu=document.getElementById("menu");
+function closeMenu(){document.body.classList.remove("open");menu.setAttribute("aria-expanded","false")}
+menu.onclick=()=>{const o=!document.body.classList.contains("open");document.body.classList.toggle("open",o);menu.setAttribute("aria-expanded",String(o));if(o)markCurrent(true)};
+document.getElementById("scrim").onclick=closeMenu;
+document.addEventListener("keydown",e=>{
+  if(e.key==="Escape"&&document.body.classList.contains("open")){closeMenu();menu.focus();return}
+  if(e.altKey||e.ctrlKey||e.metaKey||e.target.closest("input,textarea,select"))return;
+  if(!(VIEW in BY_SLUG)&&!/^(h|l|q|on)-/.test(VIEW))return;
+  if(e.key==="ArrowRight"){const a=document.querySelector(".view:not([hidden]) .pager a.next");if(a)location.hash=a.getAttribute("href")}
+  if(e.key==="ArrowLeft"){const a=document.querySelector(".view:not([hidden]) .pager a.prev");if(a)location.hash=a.getAttribute("href")}
+});
+
+/* Theme */
+const MOON='<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M13.5 9.8A5.8 5.8 0 0 1 6.2 2.5a5.8 5.8 0 1 0 7.3 7.3z"/></svg>';
+const SUN='<svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="3"/><path d="M8 1v1.6M8 13.4V15M1 8h1.6M13.4 8H15M3 3l1.1 1.1M11.9 11.9 13 13M3 13l1.1-1.1M11.9 4.1 13 3"/></svg>';
+const sysDark=matchMedia("(prefers-color-scheme: dark)");
+const isDark=()=>{const t=document.documentElement.getAttribute("data-theme");return t?t==="dark":sysDark.matches};
+function drawTheme(){const d=isDark();document.querySelectorAll("[data-theme-toggle]").forEach(b=>{b.innerHTML=(d?SUN:MOON)+`<span>${d?"Light":"Dark"}</span>`;b.setAttribute("aria-label",d?"Switch to light theme":"Switch to dark theme");b.title=b.getAttribute("aria-label")})}
+document.querySelectorAll("[data-theme-toggle]").forEach(b=>b.onclick=()=>{const t=isDark()?"light":"dark";document.documentElement.setAttribute("data-theme",t);try{localStorage.setItem("siyasatTheme",t)}catch(_){};drawTheme()});
+sysDark.addEventListener?.("change",drawTheme);
+drawTheme();
+
+drawList();
+route();
+</script>
+</body>
+</html>

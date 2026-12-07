@@ -1,0 +1,229 @@
+// Competing hypotheses about where the three states are going, the research problems they open,
+// scenarios by country, and the theoretical lenses behind them.
+// Verdicts are judgements made in December 2026, meant to be revised as the signposts move.
+
+window.VERDICTS = {
+  likely: ["Likely", "green"],
+  plausible: ["Plausible", "teal"],
+  contested: ["Contested", "ochre"],
+  unlikely: ["Unlikely", "red"],
+  interpretive: ["Interpretive lens", "purple"]
+};
+
+window.FAMILIES = {
+  structural: "Structural and historical",
+  institutional: "Institutional",
+  fiscal: "Fiscal and political-economic",
+  critical: "Critical theory",
+  mobilization: "Demographic and mobilization",
+  geopolitical: "Geopolitical and ecological"
+};
+
+window.HYP = [
+{id:"H1", fam:"structural", verdict:"likely", hz:"Explanatory",
+ t:"One inheritance, three variations",
+ claim:`India's formal democracy and Pakistan's and Bangladesh's authoritarian episodes are variations on one structural tension, inherited from the Raj: a strong executive state built for control, and a mass politics organized by identity.`,
+ mech:`The colonial state left powerful unelected institutions and weak representative ones. Whichever force captured the state at independence, a party or the army and bureaucracy, set the path, but neither could escape the tension, so authoritarian practices recur even in India and democratic pressures recur even in Pakistan.`,
+ forv:`Emergency laws, preventive detention and Section 144 survive in all three. Executive aggrandizement recurs in India (1975, and critics argue since 2014). Pakistan's civilian governments and Bangladesh's elected ones have repeatedly used the same coercive tools as military rulers.`,
+ against:`The hypothesis risks explaining everything and predicting nothing. India's seventy years of turnover are a difference of kind, not degree, and Tudor shows that party strength and class coalitions at independence, not the inheritance alone, made the difference. Naseemullah adds that the inheritance was itself uneven across regions.`,
+ nuance:`Best read as a statement about the range of possibilities, not about outcomes. The inheritance sets the repertoire; politics chooses from it.`,
+ sign:["Use of colonial-era laws (sedition, preventive detention, Section 144) by elected governments","Whether new constitutional amendments strengthen or weaken executive power"],
+ rp:["R1","R2"], lib:["democracy and authoritarianism in south asia","the state in post-colonial societies","patchwork states"]},
+
+{id:"H2", fam:"institutional", verdict:"likely", hz:"Explanatory",
+ t:"The founding coalition decides the regime",
+ claim:`Regimes in the region were set by the strength of the party that captured the state at independence and by the class coalition behind it.`,
+ mech:`A disciplined party with a cross-class coalition (Congress) could subordinate the army and bureaucracy; a weak party of landlords (the Muslim League in the Pakistan areas) could not. Early choices then locked in through institutions and expectations.`,
+ forv:`Tudor's comparison of India and Pakistan; the speed of Pakistan's slide (dissolution in 1954, coup in 1958); the Awami League's dominance and quick collapse into one-party rule in Bangladesh, which fits a strong party with a weak commitment to competition.`,
+ against:`Bangladesh began with a strong founding party and still fell to the army within four years, which suggests the party's commitment to rules matters as much as its strength. Threat environment (Jalal) and leaders' deaths (Jinnah, Liaquat) are alternative explanations for Pakistan.`,
+ nuance:`Strength without commitment to losing is not enough. The variable is a party strong enough to control the state and committed enough to competition to share it.`,
+ sign:["Not predictive in itself; it frames how new founding moments, such as Bangladesh after 2024, might settle"],
+ rp:["R3"], lib:["the promise of power","the state of martial rule"]},
+
+{id:"H3", fam:"structural", verdict:"unlikely", hz:"10–25 years",
+ t:"Balkanization: India or Pakistan will break apart",
+ claim:`Pakistan, India or both will lose territory to secession in the medium term, as Pakistan did in 1971.`,
+ mech:`Peripheral grievance, insurgency, economic crisis and an overstretched centre combine until a region breaks away, as East Pakistan did and as the USSR and Yugoslavia did.`,
+ forv:`Pakistan's Baloch insurgency is the longest and most violent yet, with coordinated attacks across the province in 2026; the TTP operates from Afghanistan; Khyber Pakhtunkhwa and Balochistan account for nearly all of Pakistan's violence-related deaths. India faces north-south tension over delimitation and fiscal transfers.`,
+ against:`Since 1945 successful secessions have needed an intervening outside power (Bangladesh, Kosovo, East Timor) or a centre that dissolved itself (USSR, Yugoslavia). No neighbour will sponsor Baloch secession: Iran has its own Baloch, China has heavy investments, and no power will partition a nuclear state. Balochistan holds about 6 per cent of Pakistan's population. India has absorbed secessionist pressure repeatedly, through linguistic states and accords.`,
+ nuance:`The hypothesis confuses state weakness with state breakdown. The likelier failure is hollowing out (H4), and fragmentation would require specific signposts that are absent.`,
+ sign:["Ethnic splits in Pakistan's army or a failure to pay soldiers","Open sponsorship of separatists by a major power","The Punjabi elite concluding a periphery costs more than it is worth","In India, a southern political consensus that the union is extractive, combined with economic crisis"],
+ rp:["R4","R5","R6"], lib:["patchwork states","pakistan: a hard country","remapping india","networks of rebellion"]},
+
+{id:"H4", fam:"structural", verdict:"likely", hz:"Under way",
+ t:"Decay in place: Pakistan hollows out without breaking",
+ claim:`Pakistan's borders will hold while the state's authority retreats from its peripheries, insurgency becomes chronic, growth stays low and the educated leave.`,
+ mech:`A narrow fiscal base, a security-first state and an elite bargain that resists reform leave the state unable to deliver in its peripheries, while external rescues and emigration prevent crisis from becoming collapse.`,
+ forv:`Rising insurgent violence in two provinces since 2021; record emigration of graduates; tax-to-GDP near 10 per cent and IMF expectations of stagnation; the state's reliance on military operations in Balochistan and Khyber Pakhtunkhwa.`,
+ against:`Lieven argues kinship networks and patronage make Pakistan resilient, and its core, Punjab and urban Sindh, keeps functioning. The army's improved standing after May 2025 and renewed external support may buy time and investment.`,
+ nuance:`Decay and resilience can coexist: too resilient to collapse, too captured to reform. The question is the trend at the edges, not the core.`,
+ sign:["Territory or highways the state cannot secure","Fiscal transfers to provinces cut or delayed","Emigration figures","Investment projects in Balochistan stalled"],
+ rp:["R6","R7","R8"], lib:["pakistan: a hard country","pakistan: the economy of an elitist state","military inc"]},
+
+{id:"H5", fam:"fiscal", verdict:"likely", hz:"10 years",
+ t:"The garrison holds while patrons pay",
+ claim:`Pakistan's military-led order will remain stable as long as external finance (IMF, Gulf, China, the United States) covers the gap left by a narrow tax base.`,
+ mech:`Skocpol's conditions for regime collapse are external pressure, fiscal crisis, elite split and mobilization from below. Pakistan has the first; external money prevents the second; the army's cohesion prevents the third; and Punjab's demobilization limits the fourth.`,
+ forv:`Every past crisis ended in a rescue. The 27th Amendment shows the high command united and entrenched. The crackdown after May 2023 broke mass mobilization.`,
+ against:`Patrons' willingness is not guaranteed: geopolitical shifts, US-China rivalry or Gulf priorities could end it. Debt service is rising. A severe climate disaster or war could overwhelm rescues.`,
+ nuance:`The hypothesis implies that reform will come, if at all, only through a crisis that patrons refuse to fund, the route by which South Korea and Indonesia changed course.`,
+ sign:["Size and conditions of IMF programmes","Gulf and Chinese deposits and rollovers","Debt service as a share of revenue","Any public division in the high command"],
+ rp:["R7","R9"], lib:["states and social revolutions","gambling on development","pakistan: the economy of an elitist state"]},
+
+{id:"H6", fam:"institutional", verdict:"contested", hz:"10–15 years",
+ t:"Convergence: the three states drift toward competitive authoritarianism",
+ claim:`India's democratic exception is eroding while Pakistan entrenches military primacy and Bangladesh rebuilds a dominant-party system, so that the three converge on regimes with elections but a tilted field.`,
+ mech:`Majoritarian mandates, captured institutions and pressure on courts, press and opposition, in Levitsky and Way's sense, under the pressure of populist and security politics common to the region.`,
+ forv:`V-Dem and Freedom House downgraded India after 2014; the 26th and 27th Amendments in Pakistan; the Awami League's exclusion from Bangladesh's 2026 election and a new supermajority.`,
+ against:`India's ruling party still loses state elections (Kerala and Tamil Nadu in 2026, Karnataka and Himachal earlier) and lost its single-party majority in 2024. Bangladesh's 2026 election was judged credible by EU observers. Classification by indices is disputed.`,
+ nuance:`Convergence in direction is not convergence in kind. India remains competitive; the question is whether competition survives a long period of one-party dominance.`,
+ sign:["Defeat of the ruling party in a national election and a peaceful handover (India)","Treatment of the Awami League and the press (Bangladesh)","Judicial independence after the 27th Amendment (Pakistan)"],
+ rp:["R10","R11"], lib:["competitive authoritarianism","killing a constitution","voting in a hybrid regime"]},
+
+{id:"H7", fam:"institutional", verdict:"plausible", hz:"5–10 years",
+ t:"India's federal bargain will be renegotiated, painfully",
+ claim:`The end of the freeze on parliamentary seats after the next census, together with disputes over tax devolution and language, will force a new federal bargain between the populous north and the richer south.`,
+ mech:`Seat allocation by population shifts power to slower-developing northern states, which southern parties see as a penalty for success; at the same time a dominant national party wins in the east (West Bengal 2026) while regional parties hold the south.`,
+ forv:`Southern chief ministers' coordinated objections to delimitation; disputes over GST and Finance Commission transfers; the 2026 state results, which an ISAS brief read as a further sign of centralisation.`,
+ against:`India has renegotiated federal bargains before, through linguistic states and coalition governments, and the freeze can be extended, as it was in 2001. Seat numbers can be expanded rather than redistributed.`,
+ nuance:`Renegotiation can strengthen the union if it is bargained, and destabilize it if imposed. This is India's most important structural risk, and its most likely source of a new settlement.`,
+ sign:["The census timetable and the delimitation commission's terms","Whether the total number of seats rises","Southern states' joint actions","Changes to the Finance Commission formula"],
+ rp:["R12"], lib:["remapping india","why ethnic parties succeed"]},
+
+{id:"H8", fam:"mobilization", verdict:"unlikely", hz:"10 years",
+ t:"The youth bulge brings a Bangladesh-style rupture to Pakistan",
+ claim:`Pakistan's very young, underemployed and connected population will produce an uprising that topples the military-led order, as students toppled Hasina in 2024.`,
+ mech:`Goldstone's demographic-structural pressure: more educated aspirants than positions, rising prices and blocked mobility, mobilized through social media.`,
+ forv:`PTI's mass youth support and the May 2023 protests; graduate unemployment; Bangladesh's demonstration effect.`,
+ against:`In 1990 and 2024 Bangladesh's regimes fell because the army refused to defend them; Pakistan's army is the regime. The 2023 protests were crushed. Emigration drains the educated. Nonviolent discipline and cross-class coalitions (Chenoweth and Stephan) are absent outside the lawyers' movement precedent.`,
+ nuance:`The bulge raises the odds of unrest, not of democracy. A rupture is more plausible in Bangladesh again, if the new government repeats the old habits, than in Pakistan.`,
+ sign:["Divisions in the army","Cross-class alliances (lawyers, traders, students)","Economic shocks to the urban middle class in Punjab"],
+ rp:["R13","R14"], lib:["why civil resistance works","revolution and rebellion in the early modern world","a clash of generations"]},
+
+{id:"H9", fam:"critical", verdict:"interpretive", hz:"Explanatory",
+ t:"Dominance without hegemony",
+ claim:`The successor states, like the Raj, rule more through coercion and patronage than through consent to a shared project. Their elites have achieved dominance but not hegemony, so legitimacy crises recur.`,
+ mech:`Guha's analysis of colonial power, Chatterjee's passive revolution in which a new elite takes the state without transforming society, and Aasim Sajjad Akhtar's account of a Pakistani \"politics of common sense\" in which patronage substitutes for ideology.`,
+ forv:`The recurrence of crises of legitimacy; the use of religion and nationalism to manufacture consent (Pakistan's ideology, Hindu nationalism in India); Chatterjee's political society, in which most citizens deal with the state as populations to be managed.`,
+ against:`As a predictive claim it is weak: dominance without hegemony has lasted for decades. India's elections and Hindu nationalism's mass appeal suggest hegemony is achievable, if contested. The lens can make every state look illegitimate.`,
+ nuance:`Most useful for explaining why order needs constant force and patronage, and why ideological projects (Islamization, Hindutva) are attempts at hegemony. Use it as a lens, not a forecast.`,
+ sign:["Not a forecast; read alongside H5 and H6 for what coercion-based order implies"],
+ rp:["R15","R16"], lib:["dominance without hegemony","the politics of the governed","the politics of common sense"]},
+
+{id:"H10", fam:"institutional", verdict:"likely", hz:"Under way",
+ t:"Courts that become powerful get captured",
+ claim:`Where courts rise to check the executive, the executive and its allies answer by changing how judges are chosen and what courts may hear.`,
+ mech:`Kureshi's account of Pakistan: the court's alliance with the lawyers and the middle class let it challenge governments, which made it valuable to control. Similar dynamics appear in disputes over appointments in India and Bangladesh.`,
+ forv:`Pakistan's 26th and 27th Amendments; Bangladesh's 16th Amendment (2014) giving parliament power to remove judges, struck down by the court, whose Chief Justice then left office; disputes over India's collegium and the struck-down National Judicial Appointments Commission (2015).`,
+ against:`India's collegium has resisted change, and courts in all three have also been accused of overreach. Court-curbing can be a democratic correction as well as capture.`,
+ nuance:`The direction of capture matters: by elected majorities, by the army, or by the judges themselves.`,
+ sign:["Who appoints judges and constitutional benches","Cases transferred or withdrawn","Treatment of judges who rule against the executive"],
+ rp:["R17"], lib:["seeking supremacy","killing a constitution"]},
+
+{id:"H11", fam:"fiscal", verdict:"likely", hz:"Explanatory and predictive",
+ t:"Institutions follow the political settlement",
+ claim:`Formal reforms fail unless they match the distribution of holding power among organized groups. Pakistan's tax and governance reforms fail because the groups they would tax hold more power than the groups that would gain.`,
+ mech:`Mushtaq Khan's political settlements framework; Dercon's elite bargains; Slater's protection pacts, in which elites accept a strong, taxing state only when they fear disorder from below.`,
+ forv:`Repeated IMF-backed reforms in Pakistan that do not raise the tax ratio; Bangladesh's growth under competitive clientelism; India's 1991 reforms, which succeeded because business and political elites shared an interest in growth.`,
+ against:`The framework can explain any outcome after the fact. Some reforms succeed against powerful interests through crisis or leadership.`,
+ nuance:`Its predictive use is negative: expect reforms to stall where they threaten the strongest groups, and look for shifts in holding power, not new laws, as the sign of change.`,
+ sign:["Taxation of agricultural income and real estate actually collected","New entrants to the elite (exporters, tech) gaining political weight","Military business brought under audit"],
+ rp:["R9","R18"], lib:["political settlements","gambling on development","ordering power"]},
+
+{id:"H12", fam:"geopolitical", verdict:"plausible", hz:"Conditional",
+ t:"Peace would civilianize Pakistan",
+ claim:`A durable normalization of India–Pakistan relations would be the strongest force for civilian rule in Pakistan, because the threat from India is the army's central claim to primacy.`,
+ mech:`Lower threat reduces the army's budget share, its warrant and its control of foreign policy, and opens trade that strengthens business groups with an interest in peace.`,
+ forv:`The army's standing rose after the May 2025 conflict; periods of thaw (1999 Lahore, 2004–2007 backchannel) coincided with economic gains; trade studies show large potential gains.`,
+ against:`Normalization is unlikely: the 2025 conflict and India's suspension of the Indus Waters Treaty moved the other way. The western front with Afghanistan now supplies a threat of its own. The army could adapt its warrant to internal security.`,
+ nuance:`Plausible as a conditional, improbable as a forecast. The water question may become the next great source of hostility.`,
+ sign:["Resumption of trade and dialogue","The status of the Indus Waters Treaty","Defence budget share"],
+ rp:["R19"], lib:["army and nation","the army and democracy"]},
+
+{id:"H13", fam:"fiscal", verdict:"contested", hz:"5–10 years",
+ t:"The Bangladesh paradox continues",
+ claim:`Bangladesh will keep developing faster than its governance would predict, because the bargain behind its growth (garments, remittances, NGOs, elite fear of disorder) survives changes of government.`,
+ mech:`Hossain's \"aid lab\": elites accepted social provision to prevent disorder after the 1974 famine; competitive clientelism shared the rents of growth between parties.`,
+ forv:`Growth and social gains continued through military rule, two-party rule and Awami League dominance; the 2026 election's peaceful conduct.`,
+ against:`Graduation from Least Developed Country status removes trade preferences; garment automation and competition threaten jobs; graduate unemployment drove the 2024 uprising; banking sector losses under the previous government were large.`,
+ nuance:`The paradox may have depended on a growth model now reaching its limits. The next decade tests whether the bargain can be rebuilt around new sectors.`,
+ sign:["Export diversification","Banking reform","Treatment of the opposition","Youth unemployment"],
+ rp:["R20"], lib:["the aid lab","political settlement dynamics","bangladesh: politics, economy and civil society"]},
+
+{id:"H14", fam:"mobilization", verdict:"likely", hz:"Under way",
+ t:"Exit stabilizes the regime and weakens reform",
+ claim:`Mass emigration of the educated, especially from Pakistan, lowers the pressure for change while draining the constituency that would carry it.`,
+ mech:`Hirschman's exit, voice and loyalty: when exit is easy, voice weakens. Remittances also finance households and the balance of payments, cushioning crises.`,
+ forv:`Record emigration from Pakistan after 2022; remittances as a large source of foreign exchange in Pakistan and Bangladesh; diaspora politics that is loud abroad and weak at home.`,
+ against:`Diasporas can fund and amplify opposition (PTI's overseas base); return migration brings skills and expectations; remittances can finance independent media and civil society.`,
+ nuance:`Exit changes the form of voice rather than ending it. The net effect on reform is an open research question.`,
+ sign:["Emigration and remittance data","Diaspora voting rights","Restrictions on travel or speech of diaspora critics"],
+ rp:["R14"], lib:["exit, voice, and loyalty"]},
+
+{id:"H15", fam:"geopolitical", verdict:"plausible", hz:"10–25 years",
+ t:"Water and climate become the next driver of conflict",
+ claim:`Climate stress and water disputes will reshape the region's politics, through floods, heat, river disputes and migration, and will test states more than insurgencies do.`,
+ mech:`Disasters strain fiscal capacity and legitimacy; shared rivers (the Indus, the Ganges–Brahmaputra) become instruments of rivalry; displacement feeds urban pressure.`,
+ forv:`Pakistan's 2022 floods; India's holding of the Indus Waters Treaty in abeyance in 2025; Bangladesh's exposure to sea-level rise and cyclones.`,
+ against:`Disasters have also produced cooperation and state capacity (Bangladesh's cyclone preparedness); water wars have rarely occurred historically.`,
+ nuance:`Climate acts through existing institutions: it magnifies weak states' weaknesses. It is a multiplier, not a cause.`,
+ sign:["Treaty status and river data sharing","Disaster losses as a share of GDP","Climate finance flows"],
+ rp:["R19","R21"], lib:["unruly waters"]}
+];
+
+window.RP = [
+ {id:"R1", t:"Measuring the colonial legacy in law", q:"How often, by whom and against whom are colonial-era laws (sedition, preventive detention, Section 144) used in each country since 1947?", m:"Build a comparative dataset of cases and orders from court records, gazettes and news archives.", hy:["H1","H9"]},
+ {id:"R2", t:"The district as a unit of comparison", q:"Does the colonial district administration still govern differently from elected local government, and does that vary across the three states?", m:"Paired district studies across a border (Punjab–Punjab, Bengal–Bengal).", hy:["H1"]},
+ {id:"R3", t:"Founding moments compared", q:"Does Bangladesh after 2024 fit Tudor's founding-coalition model, and what does the new constitution-making process reveal about party commitment to competition?", m:"Process tracing of the July Charter and its implementation.", hy:["H2"]},
+ {id:"R4", t:"Why secessions fail", q:"What separated 1971 from the failed secessions in the region (Khalistan, Mizoram, Balochistan)?", m:"Structured comparison of cases on territory, sponsorship, elite splits and accommodation.", hy:["H3"]},
+ {id:"R5", t:"Subnational orders", q:"Where does the state govern directly, by bargain or not at all, and how has that map changed since 2001?", m:"Map governance types by district using Naseemullah's categories and violence data.", hy:["H3","H4"]},
+ {id:"R6", t:"The Baloch insurgency's social base", q:"How have the BLA's recruitment, the BYC's nonviolent movement and the state's response changed since 2004, and what would accommodation require?", m:"Event data, interviews, analysis of enforced-disappearance cases.", hy:["H3","H4"]},
+ {id:"R7", t:"Hollowing out, measured", q:"Can state retreat be measured: service delivery, tax collection, courts and security by district over time?", m:"Composite subnational state-capacity index.", hy:["H4","H5"]},
+ {id:"R8", t:"Emigration and the state", q:"Who leaves Pakistan, from where, with what skills, and what does it do to institutions they leave?", m:"Bureau of Emigration data, surveys of graduates, institutional case studies.", hy:["H4","H14"]},
+ {id:"R9", t:"Who is not taxed", q:"How large are the untaxed incomes of agriculture, real estate, retail and military enterprise, and who defends their exemption?", m:"Tax expenditure analysis; legislative and lobbying histories.", hy:["H5","H11"]},
+ {id:"R10", t:"Measuring democratic erosion without indices", q:"What indicators of democratic quality in India are robust to the disputes over V-Dem and Freedom House?", m:"Build indicators from court cases, election data, press cases and agency actions.", hy:["H6"]},
+ {id:"R11", t:"Dominant parties compared", q:"How do the BJP since 2014, the Awami League after 2009 and the BNP after 2026 compare in their treatment of opposition and institutions?", m:"Comparative institutional analysis.", hy:["H6"]},
+ {id:"R12", t:"Delimitation scenarios", q:"What are the political consequences of the possible delimitation formulas for India's federal balance?", m:"Simulation of seat allocations and coalition outcomes.", hy:["H7"]},
+ {id:"R13", t:"Why Pakistan's mobilizations fail", q:"Why did the lawyers' movement succeed and the PTI's mobilization of 2023 fail?", m:"Comparison on coalition breadth, nonviolence and security-force response.", hy:["H8"]},
+ {id:"R14", t:"Youth, graduates and politics", q:"How do graduate unemployment, emigration intentions and political participation relate among the young in the three countries?", m:"Comparable youth surveys.", hy:["H8","H14"]},
+ {id:"R15", t:"Hegemony projects", q:"Are Islamization in Pakistan and Hindu nationalism in India comparable attempts to turn dominance into hegemony?", m:"Gramscian comparative analysis of curricula, media and party organization.", hy:["H9"]},
+ {id:"R16", t:"Political society in practice", q:"How do the urban poor in Karachi, Delhi and Dhaka negotiate with the state, and through whom?", m:"Comparative ethnography.", hy:["H9"]},
+ {id:"R17", t:"Court-curbing compared", q:"How did each country's executive respond when courts became powerful, and with what effect on judicial behaviour?", m:"Judgment-level data before and after amendments.", hy:["H10"]},
+ {id:"R18", t:"Political settlements mapped", q:"How has the distribution of holding power among the army, landed families, business groups, religious parties and the urban middle class shifted in Pakistan since 2008?", m:"Elite mapping and network analysis.", hy:["H11"]},
+ {id:"R19", t:"Water and rivalry", q:"How will the Indus Waters Treaty's suspension affect Pakistan's agriculture, politics and civil-military balance?", m:"Hydrological and political-economic modelling.", hy:["H12","H15"]},
+ {id:"R20", t:"The Bangladesh paradox", q:"Which explanation of Bangladesh's development, aid, garments, women's work, elite fear of disorder or competitive clientelism, carries the most weight?", m:"Subnational and temporal comparison with Pakistan and West Bengal.", hy:["H13"]},
+ {id:"R21", t:"Disasters and legitimacy", q:"Do major disasters strengthen or weaken trust in the state and the army?", m:"Before-and-after surveys around the 2022 floods and cyclones in Bangladesh.", hy:["H15"]}
+];
+
+// Scenarios: [label, what it looks like, signposts, likelihood key]
+window.SCEN = {
+ india: {lead:`India's elections remain competitive, its economy grows, and its federation has absorbed more strain than any other in the region. The main risks lie in the steady weakening of checks and in north-south tension over power and money.`, rows:[
+  ["Competitive majoritarianism","Elections and growth continue; checks on the executive keep eroding","Further wins for the ruling party; pressure on courts, press and universities","likely"],
+  ["Federal renegotiation","Delimitation and fiscal transfers force a new federal bargain","Southern states coordinating; disputes over devolution","plausible"],
+  ["Democratic correction","A coalition era restores institutional independence","A hung parliament; voters punishing overreach, as in 1977","plausible"],
+  ["Fragmentation","A region seeks to leave the union","A regional consensus that the union is extractive, plus economic crisis","unlikely"]]},
+ pakistan: {lead:`Pakistan's future depends on whether its elite bargain changes. External money, army cohesion and a demobilized Punjab make collapse unlikely; low taxation and insurgency on two fronts make progress unlikely too.`, rows:[
+  ["Entrenched hybrid stagnation","Military primacy, recurring IMF programmes, slow growth, emigration","Tax ratio stuck near 10 per cent; repeated IMF reviews","likely"],
+  ["Hollowing out","Chronic insurgency in Balochistan and Khyber Pakhtunkhwa; the core holds","Rising attacks; unsecured highways and projects","likely"],
+  ["Crisis-driven bargain","A shock that patrons will not fund forces a genuine elite reform pact","Agricultural and property taxes collected; settlement in Balochistan; normalization with India or Kabul","contested"],
+  ["Fragmentation","A province breaks away","Ethnic splits in the army; unpaid soldiers; great-power sponsorship","unlikely"]]},
+ bangladesh: {lead:`Bangladesh's question is whether the 2024 uprising changed the rules of the game or only the players. The 2026 election produced a strong mandate; the test is how it is used.`, rows:[
+  ["Rotation without reconciliation","Elections continue, winner-take-all habits persist with new winners","Cases against opponents; pressure on press and courts","likely"],
+  ["Institutional reset","The July Charter's reforms take root","Reforms implemented; peaceful handover at the next election","plausible"],
+  ["Relapse","A new dominant-party regime or military-backed caretaker","Supermajority used against courts or term limits; army in politics","plausible"]]}
+};
+
+window.LENSES = `
+  <p>The hypotheses draw on a small number of theoretical lenses. Each sees something the others miss; none is sufficient alone.</p>
+  <h3>The postcolonial state</h3>
+  <p><b>Hamza Alavi</b>: the overdeveloped state, whose military-bureaucratic oligarchy mediates among landed, industrial and metropolitan interests. <b>Ayesha Jalal</b>: democracy and authoritarianism as variations on a shared structure, with the threat environment shaping Pakistan's priorities. <b>Adnan Naseemullah</b>: patchwork states that inherited uneven colonial rule.</p>
+  <h3>Revolution and regime collapse</h3>
+  <p><b>Theda Skocpol</b>: external pressure, fiscal crisis, elite division and mobilization from below. <b>Jack Goldstone</b>: demographic pressure and elite overproduction. <b>Erica Chenoweth and Maria Stephan</b>: nonviolent campaigns succeed more often and leave democracy behind.</p>
+  <h3>Elites, bargains and settlements</h3>
+  <p><b>Mushtaq Khan</b>: political settlements and holding power. <b>Dan Slater</b>: protection pacts and the elite collective action that builds strong states. <b>Stefan Dercon</b>: elite bargains for development. <b>Maya Tudor</b>: founding coalitions and parties.</p>
+  <h3>Regimes and institutions</h3>
+  <p><b>Steven Levitsky and Lucan Way</b>: competitive authoritarianism. <b>Daron Acemoglu and James Robinson</b>: the narrow corridor between a despotic and an absent state. <b>Steven Wilkinson</b>: how India coup-proofed its army. <b>Yasser Kureshi</b>: the pursuit of judicial power. <b>Paul Staniland</b>: how states order violence.</p>
+  <h3>Critical theory</h3>
+  <p><b>Ranajit Guha</b>: dominance without hegemony. <b>Partha Chatterjee</b>: passive revolution, and political society beside civil society. <b>Sudipta Kaviraj</b>: the trajectory of the Indian state. <b>Aasim Sajjad Akhtar</b>: the politics of common sense and the struggle for hegemony in Pakistan. <b>Frantz Fanon</b>: the pitfalls of a national bourgeoisie that inherits the colonial state. Critical theory asks whom the state serves and how consent is produced; it is strongest at explanation and weakest at forecasting.</p>
+  <h3>Older resources</h3>
+  <p><b>Ibn Khaldun</b>: the rise and decay of ruling groups through ʿaṣabiyya, group solidarity, a frame that suits dynastic parties and military corporatism. <b>Albert Hirschman</b>: exit, voice and loyalty. <b>Samuel Huntington</b>: political order and the gap between mobilization and institutions.</p>`;
