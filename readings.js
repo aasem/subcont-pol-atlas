@@ -88,4 +88,12 @@ window.READINGS = {
   "Bangladesh between Delhi and Beijing": ``,
   "The Saudi pact and the Islamabad talks": ``,
   "India's strategic autonomy under tariff pressure": ``,
+
+  // integration
+  "The Unionist Party and a united Punjab": ``,
+  "The United Bengal plan": ``,
+  "SAARC and the stalled region": ``,
+  "States Reorganisation after 2000: Telangana": ``,
+  "The Kartarpur Corridor": ``,
+  "Pakistan's new provinces debate": ``,
 };

@@ -15,7 +15,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 SRC = ROOT / "nonpaper" / "nonpaper.md"
 OUT = ROOT / "nonpaper.html"
 
-VERSION = "0.3"
+VERSION = "0.4"
 DATE = "7 December 2026"
 
 md_text = SRC.read_text(encoding="utf-8")
@@ -29,8 +29,8 @@ def link_refs(fragment):
     out, pos = [], 0
     for m in re.finditer(r"(<a\b.*?</a>|<h[1-3][^>]*>.*?</h[1-3]>|<[^>]+>)", fragment, flags=re.S):
         text = fragment[pos:m.start()]
-        text = re.sub(r"\b(H(1[0-9]|[1-9]))\b", r'<a class="ref" href="index.html#h-\1">\1</a>', text)
-        text = re.sub(r"\b(R(2[0-5]|1[0-9]|[1-9]))\b", r'<a class="ref" href="index.html#problems">\1</a>', text)
+        text = re.sub(r"\b(H(2[0-2]|1[0-9]|[1-9]))\b", r'<a class="ref" href="index.html#h-\1">\1</a>', text)
+        text = re.sub(r"\b(R(2[0-8]|1[0-9]|[1-9]))\b", r'<a class="ref" href="index.html#problems">\1</a>', text)
         out.append(text); out.append(m.group(0)); pos = m.end()
     out.append(fragment[pos:])
     return "".join(out)
@@ -56,7 +56,7 @@ page = f"""<!doctype html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>South Asia's Three Trajectories: A Non-Paper · Siyāsat and Samāj</title>
-<meta name="description" content="A non-paper, in progress: India, Pakistan and Bangladesh from one colonial inheritance to three trajectories, with institutions compared, the Great Game then and now, nineteen competing hypotheses, scenarios and a research agenda.">
+<meta name="description" content="A non-paper, in progress: India, Pakistan and Bangladesh from one colonial inheritance to three trajectories, with institutions compared, the Great Game then and now, futures beyond breakup, twenty-two competing hypotheses, scenarios and a research agenda.">
 <meta name="author" content="Asim D. Bakhshi">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -120,7 +120,7 @@ footer{{margin-top:70px;padding-top:18px;border-top:1px solid var(--rule);font-s
   <a class="brand" href="#top">South Asia's Three Trajectories</a>
   <div class="meta">Non-paper · v{VERSION}</div>
   <div class="lab">Companions</div>
-  <div class="links"><a href="index.html">The atlas: Siyāsat and Samāj</a><a href="index.html#hypotheses">The nineteen hypotheses</a><a href="index.html#big">The Big Picture</a></div>
+  <div class="links"><a href="index.html">The atlas: Siyāsat and Samāj</a><a href="index.html#hypotheses">The twenty-two hypotheses</a><a href="index.html#big">The Big Picture</a></div>
   <div class="lab">Contents</div>
   {toc}
 </nav>
@@ -129,7 +129,7 @@ footer{{margin-top:70px;padding-top:18px;border-top:1px solid var(--rule);font-s
   <header class="np">
     <span class="stamp">Non-paper · work in progress</span>
     <h1>South Asia's Three Trajectories</h1>
-    <p class="sub">One colonial inheritance, three states, nineteen hypotheses about where they are going</p>
+    <p class="sub">One colonial inheritance, three states, twenty-two hypotheses about where they are going</p>
     <div class="meta">Asim D. Bakhshi · Version {VERSION} · {DATE} · Companion to the atlas <a href="index.html">Siyāsat and Samāj: Politics and Society in the Subcontinent</a></div>
     <div class="note">
       <p><b>What a non-paper is.</b> In diplomatic usage, a non-paper is an informal text circulated to explore ideas without committing its author or anyone else to them. This one is offered in that spirit. Its verdicts are provisional judgements made in December 2026, its sources are partly cited from memory and marked for checking, and it will change as the signposts it names move.</p>

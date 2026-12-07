@@ -1,16 +1,16 @@
 # Siyāsat and Samāj: Politics and Society in the Subcontinent
 
-An atlas of politics and society in India, Pakistan and Bangladesh, from the Raj to the present, built as a research instrument. Sixty-one documents, institutions and episodes, in seven parts, are each read through one governing question:
+An atlas of politics and society in India, Pakistan and Bangladesh, from the Raj to the present, built as a research instrument. Sixty-seven documents, institutions and episodes, in eight parts, are each read through one governing question:
 
 > When the subcontinent's states were made and remade, who held power, by what claim, who paid, how the centre held its edges, who could call power to account, and what became of each settlement?
 
-Each entry answers six questions: power, warrant, who paid, periphery, check and fate. Each also sits at one of eight levels where the three states are compared directly: the military, the bureaucracy, the political class, the judiciary, civil society and the press, economic elites and the fisc, the centre and its periphery, and the world outside. A seventh part reads the Great Game, then and now: the Durand Line, Caroe's Wells of Power, Gilgit in 1947, Pakistan's alliances and patrons, India's non-alignment and strategic autonomy, and Bangladesh's balancing. The Big Picture sets the Raj and its three successors against each other at every level.
+Each entry answers six questions: power, warrant, who paid, periphery, check and fate. Each also sits at one of eight levels where the three states are compared directly: the military, the bureaucracy, the political class, the judiciary, civil society and the press, economic elites and the fisc, the centre and its periphery, and the world outside. A seventh part reads the Great Game, then and now: the Durand Line, Caroe's Wells of Power, Gilgit in 1947, Pakistan's alliances and patrons, India's non-alignment and strategic autonomy, and Bangladesh's balancing. An eighth part looks beyond breakup: the Unionists and the United Bengal plan, India's new states, Pakistan's new provinces debate, the Kartarpur Corridor and SAARC. The Big Picture sets the Raj and its three successors against each other at every level.
 
 Around the entries the atlas builds a research canvas:
 
-- **Competing Hypotheses**: nineteen claims about where the three states are going, from Balkanization and the strategic-partition thesis to geopolitical rent, religion, caste and dominance without hegemony, each with its mechanism, the evidence for and against, its nuances, a provisional verdict and the signposts that would change it
+- **Competing Hypotheses**: twenty-two claims about where the three states are going, from Balkanization and the strategic-partition thesis to geopolitical rent, religion, caste, new provinces, open corridors, reunification and dominance without hegemony, each with its mechanism, the evidence for and against, its nuances, a provisional verdict and the signposts that would change it
 - **Futures**: scenarios for each state, with signposts
-- **Research Problems**: twenty-five questions the hypotheses open, with methods
+- **Research Problems**: twenty-eight questions the hypotheses open, with methods
 - **Theoretical Lenses**: comparative, institutional and critical theory behind the hypotheses
 - **The Library**: sources graded essential, desirable and optional
 
@@ -18,7 +18,7 @@ The atlas is a companion to [Taʿlīm in the Subcontinent](https://github.com/aa
 
 ## The non-paper
 
-`nonpaper.html` is the atlas's companion in prose: *South Asia's Three Trajectories*, a non-paper in progress. In diplomatic usage a non-paper is an informal text that floats ideas for discussion without committing its author to them; its verdicts are provisional and will change as the signposts move. The source is `nonpaper/nonpaper.md`; after editing it, rebuild the page with `python3 tools/build_nonpaper.py` (needs `pip install markdown`). Hypothesis numbers (H1–H19) and research problems (R1–R25) link to the atlas automatically.
+`nonpaper.html` is the atlas's companion in prose: *South Asia's Three Trajectories*, a non-paper in progress. In diplomatic usage a non-paper is an informal text that floats ideas for discussion without committing its author to them; its verdicts are provisional and will change as the signposts move. The source is `nonpaper/nonpaper.md`; after editing it, rebuild the page with `python3 tools/build_nonpaper.py` (needs `pip install markdown`). Hypothesis numbers (H1–H22) and research problems (R1–R28) link to the atlas automatically.
 
 ## What is in the repository
 

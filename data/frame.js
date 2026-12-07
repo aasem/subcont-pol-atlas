@@ -151,6 +151,10 @@ window.PARTS.game = ["The Great Game, then and now", "1893–now", "The Great Ga
     <p>Two arguments follow, and this part keeps them apart. The first, made most forcefully by Narendra Singh Sarila in <i>The Shadow of the Great Game</i> (2005), is that strategic calculation shaped Partition itself: that Britain came to want a separate Pakistan as a reliable ally on the Soviet frontier. Critics such as Philip Ziegler answer that Mountbatten's instructions sought a united India, and Ayesha Jalal's account of Jinnah's bargaining and the Congress's choices explains Partition without a British design. The evidence supports a strategic mindset and its influence at the edges, in Gilgit and in the frontier, more than a plan for Partition (H16).</p>
     <p>The second argument is stronger and matters more for the future: whatever Britain intended, Pakistan learned to sell its geography. American alliances in the 1950s, the Afghan jihad of the 1980s, the war on terror after 2001, the China–Pakistan corridor from 2015, the Saudi defence pact of 2025 and the US–Iran mediation of 2026 are versions of one bargain, in which the army brokers the country's location for external rent, and the rent sustains the army's primacy and spares the elite from taxation (H17). India's answer, from non-alignment to strategic autonomy, was to refuse a single patron; Bangladesh, born in a war decided by great-power alignments, is learning to balance again.</p>`];
 
+window.PARTS.integration = ["Divided lands, shared futures", "1923–now", "Divided Lands, Shared Futures: Beyond Breakup", `
+    <p>Breakup is only one way the map of 1947 could change. This part gathers the others. Inside states, lines can be redrawn: India has created new states repeatedly without weakening the union, while Pakistan, which has never created a province, began in 2026 to debate several. Between states, borders can soften without moving: the Kartarpur Corridor of 2019 showed a visa-free crossing could work, and its closure from India's side in 2025 showed how fragile such openings are; SAARC, the region's one organization, has not held a summit since 2014.</p>
+    <p>And the partitions themselves had alternatives. Punjab's Unionist Party governed a united province across religious lines until March 1947, and in Bengal Suhrawardy and Sarat Chandra Bose proposed a united, independent Bengal. Both failed, and reunification today faces structural obstacles: the partition lines follow religious majorities and coincide with the cores of existing states. The entries test three hypotheses: that internal reorganization is the likeliest territorial change, with its direction the real question (H20); that functional reintegration is blocked now and possible later (H21); and that reunification is very unlikely, though the cultural bonds it draws on are real (H22).</p>`];
+
 window.MAPREAD = {
   power: `The colonial executive dominates the first part. After 1947 the colours separate by country: parties in India, the army in Pakistan, and in Bangladesh a mix of leaders, the army and the street. The courts appear late and mostly in Pakistan.`,
   warrant: `Order and necessity run through the Raj and Pakistan's military regimes. The mandate dominates India. Faith appears in Pakistan's founding and under Zia; nation and liberation in Bangladesh and the peripheries.`,
@@ -174,6 +178,8 @@ window.QUARRELS = `
   <p>Did Britain partition India by design, to keep a reliable ally on the Soviet frontier and near the Gulf's oil (Sarila, and in a different key Caroe's own writing), or did Partition follow from the failure of Congress and the League to agree, with Britain hurrying out (Jalal, Ziegler)? The quarrel matters because it shapes how each state tells its founding story, and how Pakistan understands its value to patrons.</p>
   <h3>Patron or autonomy</h3>
   <p>Pakistan's alliances with Washington, Beijing and Riyadh against India's non-alignment and strategic autonomy. The quarrel is whether a weak state should sell its geography or refuse to.</p>
+  <h3>Partition as final or provisional</h3>
+  <p>Whether the lines of 1947 are settled facts, to be softened at most by corridors and trade, or provisional arrangements that history may yet revise, whether by further division (Pashtunistan, Khalistan, Balochistan) or by reunion (Akhand Bharat, a united Bengal or Punjab). Each state's official answer is that its own borders are final; each has movements that dissent.</p>
   <h3>Courts as guardians or as players</h3>
   <p>Basic structure and public-interest litigation as protections of citizens, against the charge that unelected judges govern and, in Pakistan, that courts have served whichever power stood behind them.</p>
   <h3>Development or democracy</h3>
@@ -198,10 +204,11 @@ window.TIMELINE = [
   ["1906", "All-India Muslim League founded"],
   ["1909", "Morley-Minto reforms: separate electorates"],
   ["1919", "Montagu-Chelmsford reforms; Jallianwala Bagh massacre"],
+  ["1923", "Unionist Party founded in Punjab"],
   ["1935", "Government of India Act"],
   ["1940", "Lahore Resolution"],
   ["1943", "Bengal famine"],
-  ["1947", "Independence and Partition; first Kashmir war"],
+  ["1947", "United Bengal plan rejected (May–June); independence and Partition; first Kashmir war"],
   ["1947 (November)", "Gilgit Scouts under Major William Brown depose the Dogra governor and declare for Pakistan"],
   ["1948", "Death of Jinnah; first Baloch insurgency"],
   ["1951", "Olaf Caroe's Wells of Power"],
@@ -221,6 +228,7 @@ window.TIMELINE = [
   ["1977", "Indira Gandhi defeated; Zia-ul-Haq's coup"],
   ["1979", "Soviet invasion of Afghanistan; Pakistan becomes a frontline state"],
   ["1985", "Eighth Amendment in Pakistan; Punjab accord in India"],
+  ["1985", "SAARC founded in Dhaka"],
   ["1986", "Mizo accord"],
   ["1988", "Death of Zia; Islam made Bangladesh's state religion"],
   ["1989", "Eighth Amendment case in Bangladesh; coalition era begins in India; insurgency in Kashmir"],
@@ -230,27 +238,30 @@ window.TIMELINE = [
   ["1997", "Chittagong Hill Tracts accord"],
   ["1998", "Nuclear tests by India and Pakistan"],
   ["1999", "Kargil; Musharraf's coup"],
+  ["2000", "Uttarakhand, Jharkhand and Chhattisgarh created"],
   ["2004", "Current Baloch insurgency begins"],
   ["2007", "Lawyers' movement; military-backed caretaker in Bangladesh"],
   ["2008", "Musharraf resigns; Awami League wins Bangladesh election"],
   ["2010", "18th Amendment in Pakistan"],
   ["2011", "Bangladesh abolishes the caretaker system"],
   ["2014", "BJP wins a national majority; Bangladesh election boycotted by the opposition"],
+  ["2014 (June)", "Telangana created; the last SAARC summit had met in Kathmandu that year"],
   ["2015", "China–Pakistan Economic Corridor launched"],
+  ["2016", "Islamabad SAARC summit collapses after India withdraws"],
   ["2018", "PTI government; the hybrid arrangement"],
-  ["2019", "Article 370 revoked; citizenship law protests"],
+  ["2019", "Article 370 revoked; Pakistan suspends bilateral trade; Kartarpur Corridor opens; citizenship law protests"],
   ["2020–21", "Farmers' protests force repeal of three farm laws"],
   ["2022", "Imran Khan removed by a no-confidence vote"],
   ["2023", "9 May protests and crackdown in Pakistan"],
   ["2024", "Contested Pakistani election; July uprising in Bangladesh; 26th Amendment"],
-  ["2025", "Jaffar Express hijacking; India–Pakistan conflict; Indus Waters Treaty held in abeyance by India; US tariffs on India raised to 50 per cent; Saudi–Pakistan defence pact (September); Pakistan–Afghanistan border war and Doha ceasefire (October); 27th Amendment"],
-  ["2026", "Coordinated Baloch attacks; BNP wins Bangladesh election and July Charter referendum; US–India interim trade framework; US–Israeli war on Iran and Pakistan-hosted Islamabad talks; BJP wins West Bengal"]
+  ["2025", "Jaffar Express hijacking; India–Pakistan conflict; Indus Waters Treaty held in abeyance by India; Kartarpur suspended by India (May); US tariffs on India raised to 50 per cent; Saudi–Pakistan defence pact (September); Pakistan–Afghanistan border war and Doha ceasefire (October); 27th Amendment"],
+  ["2026", "Coordinated Baloch attacks; BNP wins Bangladesh election and July Charter referendum; US–India interim trade framework; US–Israeli war on Iran and Pakistan-hosted Islamabad talks; BJP wins West Bengal; federal proposal for new provinces in Pakistan (July), rejected by the Sindh Assembly (September)"]
 ];
 
 window.ABOUT = `
   <p><b>What this atlas is.</b> A digital survey of politics and society in India, Pakistan and Bangladesh from the Raj to the present, built as a research instrument rather than a narrative. Its name pairs <i>siyāsat</i>, politics, with <i>samāj</i>, society, because the atlas reads the state through the society it governs and the history that made both. It is a companion to <a href="https://aasem.github.io/subcont-edu/" target="_blank" rel="noopener">Taʿlīm in the Subcontinent</a>, which reads the region's arguments about schooling, and shares its reader and its method: entries read through a fixed set of questions, set side by side, and met with their strongest objection.</p>
-  <p><b>How it is built.</b> Sixty-one entries, documents, institutions and episodes, are read through six questions: who held power, by what warrant, who paid, how the periphery was held, who could check power, and what became of it. Each entry is also placed at one of eight levels of comparison: the military, the bureaucracy, the political class, the judiciary, civil society and the press, economic elites and the fisc, the centre and its periphery, and the world outside. <a href="#big">The Big Picture</a> compares the three states, and the Raj they inherited, at each level.</p>
-  <p><b>Hypotheses, not predictions.</b> The atlas states nineteen competing hypotheses about where the three states are going, each with its mechanism, the evidence for and against, its nuances, a provisional verdict and the signposts that would change it. The verdicts are judgements made in December 2026, and are meant to be revised. Each hypothesis opens research problems, listed on their own page.</p>
+  <p><b>How it is built.</b> Sixty-seven entries, documents, institutions and episodes, are read through six questions: who held power, by what warrant, who paid, how the periphery was held, who could check power, and what became of it. Each entry is also placed at one of eight levels of comparison: the military, the bureaucracy, the political class, the judiciary, civil society and the press, economic elites and the fisc, the centre and its periphery, and the world outside. <a href="#big">The Big Picture</a> compares the three states, and the Raj they inherited, at each level.</p>
+  <p><b>Hypotheses, not predictions.</b> The atlas states twenty-two competing hypotheses about where the three states are going, each with its mechanism, the evidence for and against, its nuances, a provisional verdict and the signposts that would change it. The verdicts are judgements made in December 2026, and are meant to be revised. Each hypothesis opens research problems, listed on their own page.</p>
   <p><b>The non-paper.</b> The argument of the atlas is set out as continuous prose in <a href="nonpaper.html"><i>South Asia's Three Trajectories</i></a>, a non-paper in progress: an informal text, in the diplomatic sense, that floats ideas for discussion without committing anyone to them. Its hypothesis numbers link back to the atlas.</p>
   <p><b>On sources and verification.</b> Arguments are paraphrased rather than quoted. Recent events were checked against news reports in December 2026; older dates and attributions follow the standard histories, and each entry lists under <i>To verify</i> what should be checked before citing. In the library, items are graded <i>essential</i>, <i>desirable</i> or <i>optional</i>; unless marked otherwise, every item is cited from memory and must be checked before it is cited.</p>
   <p><b>On the readings.</b> Each entry ends with an empty reading under the reader's name. The readings are the reader's own; none has been written for you.</p>
@@ -289,6 +300,10 @@ window.WORDS = [
   ["political settlement", "", "Theory", "Mushtaq Khan's term for the distribution of holding power among organized groups that any set of institutions must match to survive.", ""],
   ["overdeveloped state", "", "Theory", "Hamza Alavi's term for a postcolonial state whose army and bureaucracy are stronger than any domestic class.", ""],
   ["protection pact", "", "Theory", "Dan Slater's term for a coalition of elites who back a strong state because they fear disorder from below.", ""],
+  ["Akhand Bharat", "अखंड भारत", "Hindi", "\"Undivided India\": a Hindu nationalist idea of the subcontinent as one cultural nation, heard in Pakistan and Bangladesh as a threat.", "hi"],
+  ["Saraiki", "سرائیکی", "Saraiki", "The language of much of southern Punjab, and the name of the movement for a province there.", "ur"],
+  ["Unionist Party", "", "English", "Punjab's cross-communal party of Muslim, Hindu and Sikh landed interests (1923–47), the last government of a united Punjab.", ""],
+  ["SAARC", "", "English", "The South Asian Association for Regional Cooperation, founded in 1985; no summit since 2014.", ""],
   ["Great Game", "", "English", "The nineteenth-century rivalry between Britain and Russia for influence in Central Asia, fought through Afghanistan and the frontier; by extension, any great-power contest over the region.", ""],
   ["forward policy", "", "English", "The British school of frontier strategy that favoured pushing control up to the Hindu Kush, against the \"masterly inactivity\" of holding back.", ""],
   ["Durand Line", "", "English", "The 1893 boundary between British India and Afghanistan, inherited by Pakistan and never formally accepted by Afghan governments.", ""],

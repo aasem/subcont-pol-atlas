@@ -19,6 +19,7 @@ window.LIB_SECTIONS = [
   ["K", "Bangladesh", []],
   ["M", "The Great Game and the geopolitics of Partition", []],
   ["N", "Religion, caste and class", []],
+  ["O", "Divided lands and regional integration", []],
   ["L", "Recent reports (checked December 2026)", []]
 ];
 window.LIB = [
@@ -154,5 +155,14 @@ window.LIB = [
 {s:"L", t:"Al Jazeera, \"'Watershed': How Saudi-Pakistan defence pact reshapes region's geopolitics\" (September 2025)", n:"https://www.aljazeera.com/news/2025/9/18/watershed-how-saudi-pakistan-defence-pact-reshapes-regions-geopolitics", tier:"o", hy:["H17"], m:"seen"},
 {s:"L", t:"CSIS, \"Minerals Diplomacy Meets Market Reality: The Case of Pakistan\" (2026)", n:"https://www.csis.org/analysis/minerals-diplomacy-meets-market-reality-case-pakistan", tier:"o", hy:["H17"], m:"seen"},
 {s:"L", t:"Dawn, \"From spiralling war to ceasefire: How Pakistan emerged as peacemaker between US and Iran\" (April 2026)", n:"https://www.dawn.com/news/1989828", tier:"o", hy:["H17"], m:"seen"},
-{s:"L", t:"Chatham House, \"Despite reset in India–US relations, New Delhi retains commitment to strategic hedging\" (February 2026)", n:"https://www.chathamhouse.org/2026/02/despite-reset-india-us-relations-new-delhi-retains-commitment-strategic-hedging", tier:"o", hy:["H17"], m:"seen"}
+{s:"L", t:"Chatham House, \"Despite reset in India–US relations, New Delhi retains commitment to strategic hedging\" (February 2026)", n:"https://www.chathamhouse.org/2026/02/despite-reset-india-us-relations-new-delhi-retains-commitment-strategic-hedging", tier:"o", hy:["H17"], m:"seen"},
+{s:"O", t:"Ian Talbot, <i>Khizr Tiwana, the Punjab Unionist Party and the Partition of India</i> (1996)", tier:"d", hy:["H22"], m:"memory"},
+{s:"O", t:"Joya Chatterji, <i>Bengal Divided: Hindu Communalism and Partition, 1932–1947</i> (1994)", tier:"d", hy:["H22"], m:"memory"},
+{s:"O", t:"Ishtiaq Ahmed, <i>The Punjab Bloodied, Partitioned and Cleansed</i> (2011)", tier:"d", hy:["H22","H3"], m:"memory"},
+{s:"O", t:"World Bank, <i>A Glass Half Full: The Promise of Regional Trade in South Asia</i> (2018)", tier:"d", hy:["H21"], m:"memory"},
+{s:"O", t:"Ram Manohar Lohia, <i>Guilty Men of India's Partition</i> (1960)", tier:"o", hy:["H22"], m:"memory"},
+{s:"O", t:"Harun-or-Rashid, <i>The Foreshadowing of Bangladesh: Bengal Muslim League and Muslim Politics, 1906–1947</i> (1987)", tier:"o", hy:["H22"], m:"memory"},
+{s:"L", t:"Al Jazeera, \"Is Pakistan about to carve out new provinces? Inside the controversial plan\" (November 2026)", n:"https://www.aljazeera.com/amp/news/2026/11/17/is-pakistan-about-to-carve-out-new-provinces-inside-the-controversial-plan", tier:"d", hy:["H20"], m:"seen"},
+{s:"L", t:"ThePrint, \"Extant security scenario compels Kartarpur corridor to remain suspended\" (July 2026)", n:"https://theprint.in/india/extant-security-scenario-compels-kartarpur-corridor-to-remain-suspended-govt-tells-parl/3002494/", tier:"o", hy:["H21"], m:"seen"},
+{s:"L", t:"Kathmandu Post, \"Members push to revive SAARC but India holds firm\" (October 2026)", n:"https://kathmandupost.com/national/2026/10/28/members-push-to-revive-saarc-but-india-holds-firm-1793201957", tier:"o", hy:["H21"], m:"seen"}
 ];

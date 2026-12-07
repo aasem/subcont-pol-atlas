@@ -17,7 +17,8 @@ window.FAMILIES = {
   critical: "Critical theory",
   mobilization: "Demographic and mobilization",
   geopolitical: "Geopolitical and ecological",
-  social: "Religion, caste and class"
+  social: "Religion, caste and class",
+  territorial: "Territorial and integrative futures"
 };
 
 window.HYP = [
@@ -209,7 +210,37 @@ window.HYP = [
  against:`Lower-caste empowerment in India coexists with majoritarian consolidation, as the BJP has absorbed many lower-caste voters. Pakistan's urban middle class, not peasants, has driven its recent politics.`,
  nuance:`The variable is organization, not numbers. India's caste count in the coming census will reopen the question of representation.`,
  sign:["India's caste enumeration and any demand to lift the reservation ceiling","Land reform or agricultural taxation in Pakistan","Representation of the poor in Bangladesh's new parliament"],
- rp:["R25","R16"], lib:["india's silent revolution","annihilation of caste","pakistan: the economy of an elitist state"]}
+ rp:["R25","R16"], lib:["india's silent revolution","annihilation of caste","pakistan: the economy of an elitist state"]},
+
+{id:"H20", fam:"territorial", verdict:"plausible", hz:"5–25 years",
+ t:"Internal reorganization: new provinces and states",
+ claim:`The next changes to the map will be inside existing borders: new provinces in Pakistan, new states in India, and a settled constitutional status for Gilgit-Baltistan.`,
+ mech:`Large provinces deliver services poorly and contain regions that feel neglected (Saraiki south Punjab, Bahawalpur, Hazara, Karachi). Parties court their voters. India's practice shows that new units can be created without weakening the union.`,
+ forv:`India's reorganizations of 1956, 2000 and 2014; Pakistan's merger of the tribal areas in 2018; the federal government's proposal of new provinces in July 2026, with ministers speaking of several by the New Year.`,
+ against:`Pakistan has never created a province. Article 239 requires the affected province's assembly to agree, and the Sindh Assembly rejected division in September 2026. The NFC formula, Senate parity and the 1991 water accord would all have to be reopened.`,
+ nuance:`The decisive question is direction. Bargained with the provinces, reorganization deepens federalism; imposed from the centre, it can dilute the provinces strengthened by the 18th Amendment and serve centralisation under the name of devolution.`,
+ sign:["A published map or draft amendment","Votes in the affected provincial assemblies","How the NFC award and Senate seats are reallocated","Gilgit-Baltistan's constitutional status"],
+ rp:["R26"], lib:["remapping india","is pakistan about to carve out"]},
+
+{id:"H21", fam:"territorial", verdict:"unlikely", hz:"Within 10 years; plausible over 25",
+ t:"Functional reintegration: corridors, trade and a revived region",
+ claim:`The borders of 1947 will soften before they move: corridors, trade, water and power sharing, and a revived regional organization.`,
+ mech:`Economic gains, religious and family ties, and climate pressures push toward cooperation; security establishments and nationalist politics push against it. Small, functional openings can build trust if they survive crises.`,
+ forv:`The Kartarpur Corridor showed a visa-free crossing could work; Bangladesh's new government and the Maldives pressed for SAARC's revival in 2026; the World Bank estimates regional trade far below its potential.`,
+ against:`Kartarpur has been shut from India's side since May 2025; there has been no SAARC summit since 2014 and India's position has not changed; bilateral trade has been largely suspended since 2019; the Indus Waters Treaty is in abeyance.`,
+ nuance:`Reintegration is the companion of H12: it depends on India–Pakistan normalization and would reinforce it. Sub-regional links that exclude Pakistan, with Bangladesh, Bhutan and Nepal, may advance while the wider region stays frozen.`,
+ sign:["Kartarpur reopened from India's side","Trade through Wagah resumed","A SAARC summit convened","Indus Waters Treaty restored"],
+ rp:["R27"], lib:["a glass half full","members push to revive saarc","extant security scenario"]},
+
+{id:"H22", fam:"territorial", verdict:"unlikely", hz:"25 years and beyond",
+ t:"Reunification of a partitioned province, or a subcontinental union",
+ claim:`The partitions of Punjab and Bengal, or of the subcontinent itself, will be undone in some form: a united Punjab, a united Bengal, a confederation or a South Asian union.`,
+ mech:`Shared language, culture and memory across the partition lines, and the economic logic of a single region, would eventually overcome the political logic of separation.`,
+ forv:`Deep shared culture across both lines; the unity projects of 1947 (the Unionists in Punjab, the Suhrawardy–Bose plan in Bengal); proposals by Lohia and Jayaprakash Narayan for an India–Pakistan confederation; the European Union as a model.`,
+ against:`The partition lines follow religious majorities and coincide with the cores of existing states: a united Punjab would require Pakistan's dissolution. Bangladesh's nationhood rests on an identity distinct from West Bengal's. Historical reunifications of divided nations came through war (Vietnam), a bloc's collapse (Germany) or a fragile merger later broken (Yemen), and none involved nuclear states. \"Akhand Bharat\" rhetoric makes the idea threatening to neighbours.`,
+ nuance:`The cultural bonds are real, and they are a resource for H21, not a path to merger. Reintegration is thinkable only as voluntary cooperation among sovereign states.`,
+ sign:["Political movements, not only cultural ones, for cross-border union","Official use of Akhand Bharat or confederation language","Opinion surveys in both Punjabs and both Bengals"],
+ rp:["R28"], lib:["khizr tiwana","bengal divided","guilty men of india's partition"]}
 ];
 
 window.RP = [
@@ -237,6 +268,9 @@ window.RP = [
  {id:"R23", t:"Pricing geography", q:"How closely have external inflows to Pakistan tracked geopolitical events, and how did each surge affect civil-military balance and the tax ratio?", m:"Time series of aid, loans and deposits against alliances, wars and regime type, 1950–2026.", hy:["H17","H5"]},
  {id:"R24", t:"Religion and the vote", q:"How much does religious identity explain voting in the three states once caste, class, region and candidate are controlled for?", m:"Comparable post-election surveys; analysis of Jamaat's 2026 vote and the TLP's.", hy:["H18"]},
  {id:"R25", t:"Caste, class and representation", q:"How will India's caste enumeration change claims to representation, and why has nothing comparable happened with class in Pakistan?", m:"Census analysis; comparison of legislators' social backgrounds across the three parliaments.", hy:["H19"]},
+ {id:"R26", t:"Provinces and power", q:"Would new provinces in Pakistan devolve power or recentralise it, and what did India's new states (Jharkhand, Telangana) do to governance and growth?", m:"Fiscal and Senate simulations; comparison with India's reorganizations.", hy:["H20"]},
+ {id:"R27", t:"The cost of a closed border", q:"What do trade, pilgrimage and water cooperation forgone between India and Pakistan cost, and who bears it?", m:"Natural experiments: Kartarpur 2019–25, the 2019 trade suspension.", hy:["H21","H12"]},
+ {id:"R28", t:"Identities across the line", q:"How do Punjabis and Bengalis on each side of the partition lines see each other, and what do ideas of reunification or Akhand Bharat mean to them?", m:"Matched surveys in both Punjabs and both Bengals; diaspora studies.", hy:["H22"]},
  {id:"R21", t:"Disasters and legitimacy", q:"Do major disasters strengthen or weaken trust in the state and the army?", m:"Before-and-after surveys around the 2022 floods and cyclones in Bangladesh.", hy:["H15"]}
 ];
 

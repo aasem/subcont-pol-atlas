@@ -7,7 +7,7 @@ This non-paper argues that the differences sit on a common foundation. All three
 
 The non-paper then turns to the questions that matter for the future. Will any of these states break apart? Can their young populations force democratic change? What conditions actually bring a regime down? It ends with scenarios, indicators to watch, and a reading list.
 
-**How to read it.** Parts 1 to 3 cover history and the present. Part 4 compares the three states, and the Raj they inherited, at eight levels: the military, the bureaucracy, the political class, the judiciary, civil society and the press, economic elites and the fisc, the centre and its periphery, and the world outside. Part 5 reads the Great Game, then and now: the frontier mindset of the Raj, Olaf Caroe's *Wells of Power*, the thesis that Britain partitioned India with strategy in mind, and the great-power contest that surrounds the region today. Parts 6 and 7 supply theory about how regimes fall and how movements succeed. Part 8, the core of the non-paper, sets out nineteen competing hypotheses about where the three states are going, each with its mechanism, evidence for and against, nuances, a provisional verdict and signposts; Part 9 names the theoretical lenses behind them, including critical theory. Parts 10 to 12 look forward through indicators, scenarios and research problems, and Part 13 concludes. The appendices hold a timeline, a glossary and a reading list graded essential, desirable and optional. A companion web atlas, *Siyāsat and Samāj: Politics and Society in the Subcontinent* ([github.com/aasem/subcont-pol-atlas](https://github.com/aasem/subcont-pol-atlas)), holds sixty-one entries read through six questions, linked to the same hypotheses. Facts about current events are as of early December 2026; verdicts are reasoned judgements, not probabilities.
+**How to read it.** Parts 1 to 3 cover history and the present. Part 4 compares the three states, and the Raj they inherited, at eight levels: the military, the bureaucracy, the political class, the judiciary, civil society and the press, economic elites and the fisc, the centre and its periphery, and the world outside. Part 5 reads the Great Game, then and now: the frontier mindset of the Raj, Olaf Caroe's *Wells of Power*, the thesis that Britain partitioned India with strategy in mind, and the great-power contest that surrounds the region today. Parts 6 and 7 supply theory about how regimes fall and how movements succeed. Part 8, the core of the non-paper, sets out twenty-two competing hypotheses about where the three states are going, each with its mechanism, evidence for and against, nuances, a provisional verdict and signposts; Part 9 names the theoretical lenses behind them, including critical theory. Parts 10 and 11 look forward through indicators and scenarios; Part 12 looks beyond breakup to the other ways the map of 1947 could change, from new provinces and open corridors to the old dreams of a united Punjab or Bengal; Part 13 sets out research problems, and Part 14 concludes. The appendices hold a timeline, a glossary and a reading list graded essential, desirable and optional. A companion web atlas, *Siyāsat and Samāj: Politics and Society in the Subcontinent* ([github.com/aasem/subcont-pol-atlas](https://github.com/aasem/subcont-pol-atlas)), holds sixty-seven entries read through six questions, linked to the same hypotheses. Facts about current events are as of early December 2026; verdicts are reasoned judgements, not probabilities.
 
 ## Part 1. The Colonial Inheritance
 
@@ -291,7 +291,7 @@ Young people make democratic change possible; nonviolent discipline, broad allia
 
 ## Part 8. Competing Hypotheses
 
-The question "will they break apart?" is one hypothesis among many, and not the most likely. This part sets out nineteen competing claims about where the three states are going and why, grouped by the kind of explanation they offer. Each is stated, given its mechanism, tested against evidence for and against, qualified, and given a provisional verdict with signposts that would revise it. The verdicts are judgements made in December 2026.
+The question "will they break apart?" is one hypothesis among many, and not the most likely. This part sets out twenty-two competing claims about where the three states are going and why, grouped by the kind of explanation they offer. Each is stated, given its mechanism, tested against evidence for and against, qualified, and given a provisional verdict with signposts that would revise it. The verdicts are judgements made in December 2026.
 
 | # | Hypothesis | Family | Verdict | Horizon |
 | --- | --- | --- | --- | --- |
@@ -314,6 +314,9 @@ The question "will they break apart?" is one hypothesis among many, and not the 
 | H17 | Geopolitical rent: Pakistan's geography pays for its garrison | Geopolitical | Likely | Under way |
 | H18 | Religion becomes the master variable | Religion, caste and class | Plausible | 10–25 years |
 | H19 | Revolution from below: caste and class decide democratic depth | Religion, caste and class | Plausible | Explanatory and predictive |
+| H20 | Internal reorganization: new provinces and states | Territorial and integrative | Plausible | 5–25 years |
+| H21 | Functional reintegration: corridors, trade and a revived region | Territorial and integrative | Unlikely within 10 years; plausible over 25 | Conditional |
+| H22 | Reunification of a partitioned province, or a subcontinental union | Territorial and integrative | Unlikely | 25 years and beyond |
 
 ### Structural and historical hypotheses
 
@@ -367,6 +370,14 @@ The question "will they break apart?" is one hypothesis among many, and not the 
 
 **H19. Revolution from below: caste and class decide democratic depth.** *Claim:* democracy deepens where subordinate castes and classes gain power through elections, as in India's "silent revolution" of lower-caste parties, and stays shallow where landed elites keep their hold, as in much of rural Pakistan. *For:* Jaffrelot's account of lower-caste empowerment in north India; the coalition era; the persistence of landed "electables" in Pakistan's parliaments; Bangladesh's flatter agrarian structure and NGO-mobilized poor. *Against:* lower-caste empowerment in India coexists with majoritarian consolidation; Pakistan's recent politics has been driven by the urban middle class, not peasants. *Nuance:* the variable is organization, not numbers; India's caste enumeration in its coming census will reopen the question of representation. *Verdict:* plausible.
 
+### Territorial and integrative futures
+
+**H20. Internal reorganization: new provinces and states.** *Claim:* the next changes to the map will be inside existing borders: new provinces in Pakistan, new states in India, and a settled status for Gilgit-Baltistan. *Mechanism:* large provinces deliver services poorly and contain neglected regions (Saraiki south Punjab, Hazara, Bahawalpur, Karachi); parties court their voters; India's practice shows new units can be created without weakening the union. *For:* India's reorganizations of 1956, 2000 and 2014; Pakistan's FATA merger of 2018; the federal government's proposal of new provinces in July 2026, with ministers speaking of several by the New Year. *Against:* Pakistan has never created a province; Article 239 requires the affected province's assembly to agree, and Sindh's assembly has refused; the NFC formula, Senate parity and the water accord would all have to be reopened. *Nuance:* the decisive question is direction. Bargained with provinces, reorganization deepens federalism; imposed from the centre, it can dilute the provinces strengthened by the 18th Amendment. *Verdict:* plausible. *Signposts:* a published map or draft amendment; votes in provincial assemblies; the treatment of the NFC award.
+
+**H21. Functional reintegration.** *Claim:* the borders of 1947 will soften before they move: corridors, trade, water and power sharing, and a revived regional organization. *For:* Kartarpur showed a visa-free crossing could work; Bangladesh and the Maldives pushed for SAARC's revival in 2026; the economic gains from regional trade are large. *Against:* Kartarpur has been shut from India's side since May 2025; there has been no SAARC summit since 2014 and India's position has not changed; bilateral trade has been largely suspended since 2019; the Indus Waters Treaty is in abeyance. *Nuance:* reintegration is the companion of H12; it depends on normalization and would reinforce it. Sub-regional links that exclude Pakistan (with Bangladesh, Bhutan and Nepal) may advance while the wider region stays frozen. *Verdict:* unlikely within ten years; plausible over twenty-five, conditional on peace. *Signposts:* Kartarpur reopened; Wagah trade resumed; a SAARC summit convened.
+
+**H22. Reunification of a partitioned province, or a subcontinental union.** *Claim:* the partitions of Punjab and Bengal, or of the subcontinent itself, will be undone in some form. *For:* deep shared language and culture across both lines; the unity projects of 1947 (the Unionists in Punjab, the Suhrawardy–Bose plan in Bengal); proposals for an India–Pakistan confederation in the 1960s. *Against:* the partition lines follow religious majorities and coincide with state cores; a united Punjab would require Pakistan's dissolution; Bangladesh's nationhood rests on a distinct identity; historical reunifications needed war or a bloc's collapse, and none involved nuclear states; "Akhand Bharat" rhetoric makes the idea threatening to neighbours. *Nuance:* the cultural bonds are real and are a resource for H21, not a path to merger. *Verdict:* unlikely.
+
 ### Weighing the hypotheses
 
 Taken together, the likely hypotheses describe continuity under strain rather than rupture. Pakistan is most likely to stagnate and hollow out (H4, H5, H11, H14) rather than break apart (H3) or transform (H8). India's open questions are federal (H7) and institutional (H6, H10), not territorial. Bangladesh's are whether its new government changes the rules of the game (H2, H6) and whether its growth model holds (H13). The hypotheses that would change everything, an army split in Pakistan, a crisis patrons will not fund, a durable India–Pakistan peace, are the signposts most worth watching. The newest of them is geopolitical: with Washington, Riyadh and Beijing all bidding for Pakistan's location in 2025 and 2026, H17 predicts a stronger army and a weaker push to tax its elites, at least until the bidding stops.
@@ -389,7 +400,7 @@ The hypotheses draw on seven families of theory. Each sees something the others 
 
 **Older resources.** Ibn Khaldun's ʿaṣabiyya, the group solidarity by which ruling groups rise and decay, which suits both dynastic parties and a corporate army; Albert Hirschman's exit, voice and loyalty; Samuel Huntington on the gap between mobilization and institutions.
 
-**Using the lenses together.** A useful discipline for any research problem in Part 12 is to ask three questions in turn: what structure made this outcome possible (the structural lens), which actors and bargains chose it (the institutional and settlement lenses), and whose interests and whose consent it reproduces (the critical lens).
+**Using the lenses together.** A useful discipline for any research problem in Part 13 is to ask three questions in turn: what structure made this outcome possible (the structural lens), which actors and bargains chose it (the institutional and settlement lenses), and whose interests and whose consent it reproduces (the critical lens).
 
 ## Part 10. What to Watch
 
@@ -450,9 +461,53 @@ Beyond politics, Bangladesh faces wildcards: climate stress in a low-lying delta
 
 India-Pakistan hostility keeps military budgets high and civilian space narrow on both sides, and gives Pakistan's army its central justification. Even modest normalization of trade and borders would be one of the strongest pro-democracy forces in Pakistan. The May 2025 conflict moved the region the other way.
 
-## Part 12. Research Problems
+## Part 12. Beyond Breakup: Territorial and Integrative Futures
 
-Each of the nineteen hypotheses opens questions that no one has yet answered well; together they form a research programme on the region, suitable for theses, papers and collaborative projects. The method column suggests one way in.
+Breakup is only one end of a spectrum. The map of 1947 can change in five ways, and the most likely are the least dramatic: redrawing lines inside states, and softening the lines between them. Reunification of the partitioned provinces, or a subcontinental union, belongs in the analysis because the ideas recur and how each state reacts to them is revealing, but on the evidence it is the least likely outcome of all.
+
+| Outcome | Precedent | What it would need | Signs in 2026 | Verdict |
+| --- | --- | --- | --- | --- |
+| Fragmentation (H3) | East Pakistan, 1971 | An intervening power or a dissolving centre | Insurgency in Balochistan and Khyber Pakhtunkhwa; no sponsor | Unlikely |
+| Internal reorganization (H20) | India's linguistic states (1956) and new states (2000, 2014); Pakistan's FATA merger (2018) | Constitutional amendments with provincial consent | Pakistan's government floats new provinces; Sindh refuses | Plausible |
+| Functional reintegration (H21) | Kartarpur Corridor (2019); SAARC (1985); trade through Wagah | India–Pakistan normalization; security guarantees | Kartarpur shut from India's side since May 2025; no SAARC summit since 2014 | Unlikely within 10 years; plausible over 25 |
+| Confederation or South Asian union | Lohia's and Jayaprakash Narayan's proposals; the European Union as model | Peace, trust and shared institutions over decades | None; "Akhand Bharat" rhetoric alarms neighbours | Unlikely |
+| Reunification of a partitioned province (H22) | Germany (1990), Vietnam (1975, by war), Yemen (1990, later broken) | The dissolution of an existing state | Shared Punjabi and Bengali culture, without political movements to unite | Unlikely |
+
+### Redrawing inside: new provinces and states
+
+India redraws its internal map routinely. It created states by language in 1956, carved out Uttarakhand, Jharkhand and Chhattisgarh in 2000 and Telangana in 2014, and none of these weakened the union. Louise Tillin's *Remapping India* explains why: new states were created when regional elites and national parties both stood to gain.
+
+Pakistan has never created a province. It renamed one (Khyber Pakhtunkhwa, 2010) and merged the tribal areas into it (2018). Demands for a Saraiki or South Punjab province, a Bahawalpur province and a Hazara province are decades old: the Punjab Assembly passed resolutions for South Punjab and Bahawalpur in May 2012, a Senate bill lapsed in 2013, and the PTI promised a South Punjab province in 2018 and created only a secretariat.
+
+In 2026 the idea moved to the centre of government. Interior Minister Mohsin Naqvi proposed new provinces at an Islamabad summit on 30 July 2026, Defence Minister Khawaja Asif said several could come by the New Year, and Planning Minister Ahsan Iqbal spoke of twelve to fifteen. No map or draft amendment has been published. The Sindh Assembly rejected any division of Sindh in September 2026, and the PPP opposes it. The obstacles are constitutional and fiscal: under Article 239 a boundary change needs two-thirds of both houses and two-thirds of the affected province's assembly; the constitution does not say how a divided province's share of the 57.5 per cent provincial pool would be split; equal Senate representation would enlarge the Senate; and the 1991 water accord would have to be reopened ([Al Jazeera](https://www.aljazeera.com/amp/news/2026/11/17/is-pakistan-about-to-carve-out-new-provinces-inside-the-controversial-plan)).
+
+The critical question is direction. New provinces can devolve power to regions long neglected by Lahore or Peshawar, as Saraiki and Hazara activists want. They can also recentralise, by breaking up the provinces strengthened by the 18th Amendment into smaller units less able to bargain with the centre. Some supporters say openly that smaller provinces would dilute the provinces' powers. The same reform could deepen federalism or hollow it out, and the signposts are who drafts the map, whether provincial assemblies consent, and what happens to the NFC award.
+
+Bangladesh, a unitary state, has no comparable debate; its territorial question is the half-kept Hill Tracts Accord. Gilgit-Baltistan's constitutional status is Pakistan's other unfinished internal arrangement.
+
+### Reaching across: corridors, trade and a stalled region
+
+The second outcome is reintegration without changing any map: open corridors, trade, shared rivers and power grids. The Kartarpur Corridor shows both its promise and its fragility. Opened in November 2019, it let Indian Sikh pilgrims visit Guru Nanak's shrine in Pakistan without a visa. India suspended it on 7 May 2025 after the Pahalgam attack and told parliament in July 2026 that the security situation required it to stay closed, while Pakistan reopened its side for Guru Nanak's birth anniversary and Indian Punjab's assembly and chief minister pressed for reopening. Bilateral trade has been largely suspended since 2019.
+
+Regional institutions are stalled for the same reason. SAARC, founded in Dhaka in 1985, has held no summit since Kathmandu in 2014; the Islamabad summit of 2016 collapsed after India withdrew following the Uri attack. In 2026 Bangladesh's new government and the Maldives pressed for revival, but a summit needs every member's consent and India's position has not changed ([Kathmandu Post](https://kathmandupost.com/national/2026/10/28/members-push-to-revive-saarc-but-india-holds-firm-1793201957)). India has shifted its regional energy to BIMSTEC and to sub-regional links with Bangladesh, Bhutan and Nepal, which exclude Pakistan.
+
+South Asia remains one of the least integrated regions in the world. The World Bank's *A Glass Half Full* (2018) estimated that intra-regional trade could be several times its actual level. Reintegration of this kind is the natural companion of H12: it depends on India–Pakistan normalization and would in turn reinforce it.
+
+### Uniting the divided: Punjab, Bengal and one subcontinent
+
+Both partitioned provinces had serious unity projects in 1947. Punjab's Unionist Party, founded in 1923 by Fazl-i-Husain and Chhotu Ram, governed through a cross-communal alliance of Muslim, Hindu and Sikh landed interests until Khizr Hayat Tiwana resigned in March 1947; Ian Talbot's biography of Khizr tells its story. In Bengal, Huseyn Shaheed Suhrawardy, Sarat Chandra Bose and Abul Hashim proposed a united, independent Bengal in May 1947. The Congress leadership and the Hindu Mahasabha rejected it, and the province's legislators voted for partition in June; Joya Chatterji's *Bengal Divided* explains why Hindu Bengal's elites preferred partition.
+
+Reunification today faces structural obstacles. The partition lines followed religious majorities, so undoing them means undoing the principle on which they were drawn. West Punjab is the core of Pakistan, holding about half its people and most of its army, so a united Punjab would require Pakistan's dissolution. Indian Punjab's history of Khalistani separatism makes New Delhi wary of any cross-border Punjabi politics. Bangladesh's nationhood rests on a Bengali-Muslim identity distinct from West Bengal's. Historical reunifications of divided nations came through war (Vietnam), the collapse of a bloc (Germany) or a fragile merger that later broke (Yemen), and none involved nuclear-armed states.
+
+What survives is a shared cultural space: Punjabi music, language and pilgrimage across the line, the Bengali language that both Bengals celebrate, and diasporas that mix freely abroad. At the level of the whole subcontinent, two very different ideas circulate. Ram Manohar Lohia and Jayaprakash Narayan proposed an India–Pakistan confederation in the 1960s; Hindu nationalists speak of "Akhand Bharat", undivided India, which Pakistanis and Bangladeshis hear as a threat to their existence. The contrast is itself evidence: reintegration is thinkable only as voluntary, functional cooperation among sovereign states.
+
+### What this adds to the forecast
+
+Three hypotheses follow (Part 8): internal reorganization (H20) is the likeliest territorial change, with its direction, devolution or recentralisation, the real question; functional reintegration (H21) is blocked now and possible later, if H12's peace arrives; reunification (H22) is very unlikely, but the cultural bonds it draws on are a resource for H21.
+
+## Part 13. Research Problems
+
+Each of the twenty-two hypotheses opens questions that no one has yet answered well; together they form a research programme on the region, suitable for theses, papers and collaborative projects. The method column suggests one way in.
 
 | # | Problem | The question | A way in | Tests |
 | --- | --- | --- | --- | --- |
@@ -481,8 +536,11 @@ Each of the nineteen hypotheses opens questions that no one has yet answered wel
 | R23 | Pricing geography | How closely have external inflows to Pakistan tracked geopolitical events, and how did each surge affect civil-military balance and the tax ratio? | Time series of aid, loans and deposits against alliances, wars and regime type, 1950–2026 | H17, H5 |
 | R24 | Religion and the vote | How much does religious identity explain voting once caste, class, region and candidate are controlled for? | Comparable post-election surveys; Jamaat's 2026 vote and the TLP's | H18 |
 | R25 | Caste, class and representation | How will India's caste enumeration change claims to representation, and why has nothing comparable happened with class in Pakistan? | Census analysis; legislators' social backgrounds across the three parliaments | H19 |
+| R26 | Provinces and power | Would new provinces in Pakistan devolve power or recentralise it, and what did India's new states (Jharkhand, Telangana) do to governance and growth? | Fiscal and Senate simulations; comparison with India's reorganizations | H20 |
+| R27 | The cost of a closed border | What do trade, pilgrimage and water cooperation forgone between India and Pakistan cost, and who bears it? | Natural experiments: Kartarpur 2019–25, the 2019 trade suspension | H21, H12 |
+| R28 | Identities across the line | How do Punjabis and Bengalis on each side of the partition lines see each other, and what do ideas of reunification or Akhand Bharat mean to them? | Matched surveys in both Punjabs and both Bengals; diaspora studies | H22 |
 
-## Part 13. Conclusion: A Note on Hope
+## Part 14. Conclusion: A Note on Hope
 
 The subcontinent's shared problem may not be too little state but too much of the wrong kind: a state strong enough to suppress and not strong enough to tax its elites or serve its citizens. That diagnosis is sobering, but it also locates the remedy. The issue is not whether South Asians can govern themselves; it is whether the coalitions that benefit from the inherited state can be outweighed by those that do not.
 
@@ -490,23 +548,30 @@ History offers grounds for hope as well as caution. Indian voters removed the Em
 
 Each generation that understands why the state behaves as it does is harder to govern by fear. That is the case for studying the region closely and for keeping young people engaged with the ideals of rule of law, democracy and human rights. This non-paper can also serve as a reading seminar: one part per session, ending with participants writing their own scenarios and signposts for the next decade.
 
-## Appendix A. Timeline, 1857–2026
+## Appendix A. Timeline, 1839–2026
 
 | Year | Event |
 | --- | --- |
+| 1839–42 | First Anglo-Afghan War; the Great Game with Russia under way |
 | 1857 | Uprising against East India Company rule; Crown rule follows in 1858 |
+| 1878–80 | Second Anglo-Afghan War |
 | 1885 | Indian National Congress founded |
+| 1893 | The Durand Line agreed with Afghanistan |
 | 1905 | First partition of Bengal (reversed 1911) |
 | 1906 | All-India Muslim League founded |
+| 1907 | Anglo-Russian Convention fixes spheres in Persia, Afghanistan and Tibet |
 | 1909 | Morley-Minto reforms introduce separate electorates |
 | 1919 | Montagu-Chelmsford reforms; Jallianwala Bagh massacre in Amritsar |
+| 1923 | Unionist Party founded in Punjab by Fazl-i-Husain and Chhotu Ram |
 | 1935 | Government of India Act, later the template for both constitutions |
 | 1940 | Lahore Resolution calls for Muslim-majority states |
 | 1943 | Bengal famine; two to three million die |
-| 1947 | Independence and Partition; first war over Kashmir |
+| 1947 | United Bengal plan (May) rejected; independence and Partition; Gilgit Scouts declare for Pakistan (November); first war over Kashmir |
 | 1948 | Death of Jinnah; first Baloch insurgency |
 | 1950 | Indian Constitution in force |
 | 1951 | Assassination of Liaquat Ali Khan |
+| 1951 | Olaf Caroe's Wells of Power |
+| 1954–55 | Pakistan's defence agreement with the United States; SEATO and the Baghdad Pact |
 | 1956 | Pakistan's first constitution; India reorganizes states by language |
 | 1958 | Ayub Khan's coup in Pakistan |
 | 1964 | Death of Nehru |
@@ -517,8 +582,10 @@ Each generation that understands why the state behaves as it does is harder to g
 | 1973 | Pakistan's current constitution adopted |
 | 1975 | Emergency in India; assassination of Sheikh Mujibur Rahman |
 | 1977 | Indira Gandhi defeated in elections; Zia-ul-Haq's coup in Pakistan |
+| 1979 | Soviet invasion of Afghanistan; Pakistan becomes a frontline state |
 | 1982 | Ershad takes power in Bangladesh |
 | 1984 | Operation Blue Star; assassination of Indira Gandhi |
+| 1985 | SAARC founded in Dhaka |
 | 1986 | Mizo accord ends insurgency in Mizoram |
 | 1988 | Death of Zia; elections return in Pakistan |
 | 1990 | Mass uprising ends Ershad's rule |
@@ -526,20 +593,23 @@ Each generation that understands why the state behaves as it does is harder to g
 | 1996 | Bangladesh adopts caretaker governments for elections |
 | 1998 | India and Pakistan test nuclear weapons |
 | 1999 | Kargil conflict; Musharraf's coup |
+| 2000 | Uttarakhand, Jharkhand and Chhattisgarh created |
 | 2004 | Current Baloch insurgency begins |
 | 2007 | Lawyers' movement in Pakistan; military-backed caretaker in Bangladesh |
 | 2008 | Musharraf resigns; Awami League wins Bangladesh election |
 | 2011 | Bangladesh abolishes the caretaker system |
-| 2014 | BJP wins a national majority in India |
+| 2014 | BJP wins a national majority in India; Telangana created; last SAARC summit, in Kathmandu |
+| 2015 | China–Pakistan Economic Corridor launched |
+| 2016 | Islamabad SAARC summit collapses after India withdraws |
 | 2018 | Imran Khan becomes prime minister |
-| 2019 | Article 370 revoked in Kashmir; citizenship law protests begin |
+| 2019 | Article 370 revoked in Kashmir; Pakistan suspends bilateral trade; Kartarpur Corridor opens (November); citizenship law protests begin |
 | 2020–21 | Farmers' protests force repeal of three laws in India |
 | 2021 | Taliban return to power in Afghanistan; TTP attacks rise |
 | 2022 | Imran Khan removed by a no-confidence vote |
 | 2023 | 9 May protests in Pakistan and the crackdown that follows |
 | 2024 | Contested Pakistani election; July uprising ends Hasina's rule; Yunus leads interim government |
-| 2025 | Jaffar Express hijacking (March); India-Pakistan conflict (May); 27th Amendment creates Chief of Defence Forces (November) |
-| 2026 | Coordinated Baloch attacks (January); BNP wins Bangladesh election (February); BJP wins West Bengal (May); continued violence in Balochistan and Khyber Pakhtunkhwa |
+| 2025 | Jaffar Express hijacking (March); India-Pakistan conflict (May); 27th Amendment creates Chief of Defence Forces (November); Kartarpur suspended by India (May); US tariffs on India raised to 50 per cent; Saudi–Pakistan defence pact (September); Pakistan–Afghanistan border war and Doha ceasefire (October) |
+| 2026 | Coordinated Baloch attacks (January); BNP wins Bangladesh election (February); BJP wins West Bengal (May); continued violence in Balochistan and Khyber Pakhtunkhwa; US–India interim trade framework (February); US–Israeli war on Iran and Pakistan-hosted Islamabad talks (April); federal proposal for new provinces (July); Sindh Assembly rejects division (September) |
 
 ## Appendix B. Glossary
 
@@ -574,6 +644,12 @@ Each generation that understands why the state behaves as it does is harder to g
 | Protection pact | Dan Slater's term for a coalition of elites who back a strong, taxing state because they fear disorder from below |
 | July Charter | Bangladesh's post-2024 reform agenda, backed in a referendum alongside the February 2026 election |
 | Siyāsat and samāj | Urdu for politics and society; the name of the companion web atlas |
+| Akhand Bharat | "Undivided India": a Hindu nationalist idea of the subcontinent as one cultural nation, heard in Pakistan and Bangladesh as a threat |
+| Kartarpur Corridor | The visa-free crossing for Sikh pilgrims to Guru Nanak's shrine in Pakistan, opened in 2019 and suspended by India in May 2025 |
+| SAARC | The South Asian Association for Regional Cooperation, founded in 1985; no summit since 2014 |
+| Saraiki | The language of much of southern Punjab, and the name of the movement for a province there |
+| Unionist Party | Punjab's cross-communal party of Muslim, Hindu and Sikh landed interests (1923–47), the last government of a united Punjab |
+| United Bengal plan | The proposal of May 1947 by Suhrawardy, Sarat Chandra Bose and Abul Hashim for an independent, undivided Bengal |
 | Great Game | The nineteenth-century rivalry between Britain and Russia for influence in Central Asia, fought through Afghanistan and the frontier; by extension, any great-power contest over the region |
 | Durand Line | The 1893 boundary between British India and Afghanistan, inherited by Pakistan and never formally accepted by Afghan governments |
 | Forward policy | The British school of frontier strategy that favoured pushing control toward the Hindu Kush, against the "masterly inactivity" of holding back |
@@ -663,6 +739,10 @@ The essential list gives the argument of the non-paper in twenty-five works: sta
 | Patrons | Srinath Raghavan, *Fierce Enigmas: A History of the United States in South Asia* (2018) | H16, H17 |
 | Religion | Venkat Dhulipala, *Creating a New Medina* (2015) | H16, H18 |
 | Caste and class | Christophe Jaffrelot, *India's Silent Revolution: The Rise of the Lower Castes in North India* (2003) | H19 |
+| Divided lands | Ian Talbot, *Khizr Tiwana, the Punjab Unionist Party and the Partition of India* (1996) | H22 |
+| Divided lands | Joya Chatterji, *Bengal Divided: Hindu Communalism and Partition, 1932–1947* (1994) | H22 |
+| Divided lands | Ishtiaq Ahmed, *The Punjab Bloodied, Partitioned and Cleansed* (2011) | H22, H3 |
+| Regional integration | World Bank, *A Glass Half Full: The Promise of Regional Trade in South Asia* (2018) | H21 |
 
 ### Optional
 
@@ -710,6 +790,8 @@ The essential list gives the argument of the non-paper in twenty-five works: sta
 | Religion | Thomas Blom Hansen, *The Saffron Wave* (1999) | H18 |
 | Religion | Ali Riaz, *God Willing: The Politics of Islamism in Bangladesh* (2004) | H18 |
 | Caste and class | B.R. Ambedkar, *Annihilation of Caste* (1936) | H19 |
+| Divided lands | Ram Manohar Lohia, *Guilty Men of India's Partition* (1960) | H22 |
+| Divided lands | Harun-or-Rashid, *The Foreshadowing of Bangladesh: Bengal Muslim League and Muslim Politics, 1906–1947* (1987) | H22 |
 
 ## Sources for Recent Events
 
@@ -725,3 +807,10 @@ The essential list gives the argument of the non-paper in twenty-five works: sta
 - [What does BNP's landslide mean for Bangladesh's post-uprising order?](https://www.aljazeera.com/features/2026/2/13/what-does-bnps-landslide-mean-for-bangladeshs-post-uprising-order), Al Jazeera, February 2026
 - [Bangladesh's BNP wins two-thirds majority in landmark election](https://www.thestar.com.my/news/world/2026/02/13/bangladesh039s-bnp-wins-two-thirds-majority-in-landmark-election), Reuters via The Star, February 2026
 - [EU observers call Bangladesh polls credible](https://www.thedailystar.net/news/national-election-2026), The Daily Star
+- [Is Pakistan about to carve out new provinces? Inside the controversial plan](https://www.aljazeera.com/amp/news/2026/11/17/is-pakistan-about-to-carve-out-new-provinces-inside-the-controversial-plan), Al Jazeera, November 2026
+- [Extant security scenario compels Kartarpur corridor to remain suspended](https://theprint.in/india/extant-security-scenario-compels-kartarpur-corridor-to-remain-suspended-govt-tells-parl/3002494/), ThePrint, July 2026
+- [Members push to revive SAARC but India holds firm](https://kathmandupost.com/national/2026/10/28/members-push-to-revive-saarc-but-india-holds-firm-1793201957), Kathmandu Post, October 2026
+- [Riyadh-Islamabad defence becomes a shared concern](https://www.dawn.com/news/1942814), Dawn, September 2025
+- [From spiralling war to ceasefire: How Pakistan emerged as peacemaker between US and Iran](https://www.dawn.com/news/1989828), Dawn, April 2026
+- [Minerals Diplomacy Meets Market Reality: The Case of Pakistan](https://www.csis.org/analysis/minerals-diplomacy-meets-market-reality-case-pakistan), CSIS, 2026
+- [Not so duplicitous as painted](https://spectator.com/article/not-so-duplicitous-as-painted/?edition=us), Philip Ziegler, The Spectator, 2006
